@@ -1,0 +1,10 @@
+/* ep01.css — colour world for episode 1, The Desk (a desk at dawn: screens lighting up one by one). */
+
+[data-world="ep01"] {
+  --colour-deep-water: #13294B;
+  --colour-teal: #3DB8C9;
+  --colour-amber: #F6B042;
+  --colour-ember: #F0563C;
+  --colour-plum: #A57BE0;
+  --colour-lime-gold: #C9E265;
+}

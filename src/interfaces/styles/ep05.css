@@ -1,0 +1,10 @@
+/* ep05.css — colour world for episode 5, The Price Board (a departure board of prices; two lines and a squeezed margin). */
+
+[data-world="ep05"] {
+  --colour-deep-water: #4A1426;
+  --colour-teal: #48C6B8;
+  --colour-amber: #FFBE3D;
+  --colour-ember: #FF6F61;
+  --colour-plum: #C99BFF;
+  --colour-lime-gold: #CFEA63;
+}

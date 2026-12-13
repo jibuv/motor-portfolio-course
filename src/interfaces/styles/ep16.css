@@ -1,0 +1,10 @@
+/* ep16.css — colour world for episode 16, The Horizon (a horizon at dusk and repair tickets). */
+
+[data-world="ep16"] {
+  --colour-deep-water: #1D1442;
+  --colour-teal: #41CAD0;
+  --colour-amber: #FFC14C;
+  --colour-ember: #FF6556;
+  --colour-plum: #B898FF;
+  --colour-lime-gold: #CDF06A;
+}

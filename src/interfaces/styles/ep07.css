@@ -1,0 +1,10 @@
+/* ep07.css — colour world for episode 7, The Claims Floor (a claims bar splitting into covers). */
+
+[data-world="ep07"] {
+  --colour-deep-water: #33241A;
+  --colour-teal: #3FBFB3;
+  --colour-amber: #F5B03E;
+  --colour-ember: #F2553F;
+  --colour-plum: #B88BE6;
+  --colour-lime-gold: #CDE45E;
+}

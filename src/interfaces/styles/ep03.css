@@ -1,0 +1,10 @@
+/* ep03.css — colour world for episode 3, The Control Room (a wall of glowing tiles and noise bands). */
+
+[data-world="ep03"] {
+  --colour-deep-water: #0B1E2D;
+  --colour-teal: #2FD0E0;
+  --colour-amber: #FFB547;
+  --colour-ember: #FF4F5E;
+  --colour-plum: #9D8CFF;
+  --colour-lime-gold: #B8F25A;
+}

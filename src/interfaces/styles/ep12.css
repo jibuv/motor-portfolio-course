@@ -1,0 +1,10 @@
+/* ep12.css — colour world for episode 12, The Planning Table (a waterfall from plan to actual). */
+
+[data-world="ep12"] {
+  --colour-deep-water: #123D3A;
+  --colour-teal: #3CCBB8;
+  --colour-amber: #F6B746;
+  --colour-ember: #F05A45;
+  --colour-plum: #B593EB;
+  --colour-lime-gold: #D0EA62;
+}

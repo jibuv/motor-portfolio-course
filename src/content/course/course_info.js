@@ -1,10 +1,9 @@
 /**
  * course_info.js — the course's name and one-line promise, shown on the map.
- * Change these first when starting a new course.
  */
 
 /** The course title, top left of the map. */
-export const courseTitle = "Your course title";
+export const courseTitle = "Motor Portfolio Management";
 
 /** One line under it: the story or promise of the course. */
-export const courseSubtitle = "Follow one running example from start to finish.";
+export const courseSubtitle = "A year on the trading floor with the Tiny Book: 8,500 policies, four segments, one manager.";

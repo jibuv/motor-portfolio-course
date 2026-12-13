@@ -1,0 +1,10 @@
+/* ep13.css — colour world for episode 13, The Customer Lounge (renewal doors and accumulating value). */
+
+[data-world="ep13"] {
+  --colour-deep-water: #4B1C3F;
+  --colour-teal: #44C8BD;
+  --colour-amber: #FFC34E;
+  --colour-ember: #FF6A5E;
+  --colour-plum: #D295FF;
+  --colour-lime-gold: #CDEE69;
+}

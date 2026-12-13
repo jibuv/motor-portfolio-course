@@ -1,0 +1,10 @@
+/* ep04.css — colour world for episode 4, The Funnel (a funnel filling and leaking). */
+
+[data-world="ep04"] {
+  --colour-deep-water: #3A1450;
+  --colour-teal: #46C9C0;
+  --colour-amber: #FFC24A;
+  --colour-ember: #FF6B57;
+  --colour-plum: #D08CFF;
+  --colour-lime-gold: #C6F06A;
+}

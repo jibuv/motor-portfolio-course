@@ -1,0 +1,10 @@
+/* ep15.css — colour world for episode 15, The Committee Room (a committee table, papers challenged one by one). */
+
+[data-world="ep15"] {
+  --colour-deep-water: #3D1A1A;
+  --colour-teal: #47C4B5;
+  --colour-amber: #F8BD4A;
+  --colour-ember: #FF6B5B;
+  --colour-plum: #C49AF2;
+  --colour-lime-gold: #D2EC66;
+}

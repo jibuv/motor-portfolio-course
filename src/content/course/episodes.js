@@ -19,15 +19,28 @@
  * @property {number} height Kept for the old shelf (unused by the map).
  */
 
-/** [number, id, title, background, accent]. Placeholders: replace with your own. */
+/** [number, id, title, background, accent]: the 16 episodes (design/worlds.json). */
 const courseEpisodeRows = [
-  [1, "demo", "The engine demo", "#1B2F6B", "#7FC8FF"],
-  [2, "ep02", "Your second episode", "#0F4A3C", "#FF7A59"],
-  [3, "ep03", "Your third episode", "#5A1748", "#FFC23D"],
+  [1, "ep01", "The portfolio manager's job", "#13294B", "#F6B042"],
+  [2, "ep02", "The motor P&L and its KPIs", "#0F3B2E", "#F2B84B"],
+  [3, "ep03", "Management information and dashboards", "#0B1E2D", "#FFB547"],
+  [4, "ep04", "Volume: the funnel", "#3A1450", "#FFC24A"],
+  [5, "ep05", "Rate monitoring", "#4A1426", "#FFBE3D"],
+  [6, "ep06", "Mix and segmentation", "#0E4A52", "#F7B547"],
+  [7, "ep07", "Claims trends from the portfolio view", "#33241A", "#F5B03E"],
+  [8, "ep08", "Market and competitors", "#1C3557", "#FFC04D"],
+  [9, "ep09", "Underwriting appetite, rules and fraud", "#2B3512", "#F5BC45"],
+  [10, "ep10", "Distribution and partners", "#23205A", "#FFBF47"],
+  [11, "ep11", "Taking action and testing it", "#262B33", "#FFB93F"],
+  [12, "ep12", "Planning, forecasting and variance", "#123D3A", "#F6B746"],
+  [13, "ep13", "Customer value and retention", "#4B1C3F", "#FFC34E"],
+  [14, "ep14", "Reinsurance, capital and risk appetite", "#1E2A38", "#F7BA48"],
+  [15, "ep15", "Conduct, regulation and governance", "#3D1A1A", "#F8BD4A"],
+  [16, "ep16", "What is changing, and the classic failures", "#1D1442", "#FFC14C"],
 ];
 
 /** Episodes that have been built and can be played. */
-export const courseBuiltIds = ["demo"];
+export const courseBuiltIds = ["ep01"];
 
 /** @type {Episode[]} */
 export const courseEpisodes = courseEpisodeRows.map(([number, id, title, colour, accent]) => (

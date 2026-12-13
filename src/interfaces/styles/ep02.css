@@ -1,0 +1,10 @@
+/* ep02.css — colour world for episode 2, The Ledger (a conveyor belt of premium and a stack of claims). */
+
+[data-world="ep02"] {
+  --colour-deep-water: #0F3B2E;
+  --colour-teal: #3FC1A5;
+  --colour-amber: #F2B84B;
+  --colour-ember: #EE5A3C;
+  --colour-plum: #B08AE8;
+  --colour-lime-gold: #D4E86A;
+}

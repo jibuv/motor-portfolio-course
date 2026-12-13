@@ -1,0 +1,10 @@
+/* ep14.css — colour world for episode 14, The Vault (a huge claim falling through layers). */
+
+[data-world="ep14"] {
+  --colour-deep-water: #1E2A38;
+  --colour-teal: #3CC6D4;
+  --colour-amber: #F7BA48;
+  --colour-ember: #F45B48;
+  --colour-plum: #AC97F2;
+  --colour-lime-gold: #C6EA62;
+}

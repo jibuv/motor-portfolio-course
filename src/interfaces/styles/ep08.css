@@ -1,0 +1,10 @@
+/* ep08.css — colour world for episode 8, The Window (a window onto rival shopfronts and a live ranking). */
+
+[data-world="ep08"] {
+  --colour-deep-water: #1C3557;
+  --colour-teal: #3CC8D6;
+  --colour-amber: #FFC04D;
+  --colour-ember: #FF6550;
+  --colour-plum: #AE96FF;
+  --colour-lime-gold: #C8EE66;
+}

@@ -13,6 +13,9 @@ from spine import SPINE  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 SKIP_HEADING = re.compile(r"^#+\s*Hands on to later episodes", re.I)
+# Engine field names that share a spelling with a spine term (e.g. a question's `tolerance:`);
+# in JavaScript files these keys are code, not prose, so they are removed before matching.
+ENGINE_KEYS = re.compile(r"\b(tolerance)\s*:")
 
 
 def episode_of(path):
@@ -41,6 +44,8 @@ def check(path, compiled):
                 skipping = bool(SKIP_HEADING.match(line))
             if skipping:
                 continue
+            if path.endswith(".js"):
+                line = ENGINE_KEYS.sub("", line)
             for term, intro, rx in compiled:
                 if intro > ep and rx.search(line):
                     problems.append("%s:%d: '%s' is introduced in episode %d" % (path, number, term, intro))

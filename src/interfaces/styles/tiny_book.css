@@ -1,0 +1,22 @@
+/* tiny_book.css — the course-wide meaning of colour for the Tiny Book. These tones mean the
+   same thing in every episode (each episode's world only changes the background and accents):
+   the four segments, and premium, claims, expenses and profit. Used as var(--tone-NAME). */
+
+:root {
+  --tone-young: #FF7A59;     /* young drivers */
+  --tone-mature: #3DDBB5;    /* mature drivers */
+  --tone-families: #FFC23D;  /* families */
+  --tone-prestige: #B79CFF;  /* prestige cars */
+  --tone-premium: #7FC8FF;   /* premium (money in) */
+  --tone-claims: #FF4F6D;    /* claims (money out) */
+  --tone-expense: #C9B8A6;   /* expenses and commission */
+  --tone-profit: #C8F25A;    /* profit, the underwriting result */
+  --tone-plan: #FFF4D6;      /* plan, expected, the reference line */
+  --tone-noise: rgba(127, 200, 255, 0.18); /* control-limit bands, noise */
+}
+
+.tb-panel { fill: rgba(255, 255, 255, 0.06); stroke: rgba(251, 241, 220, 0.25); stroke-width: 2; }
+.tb-axis { stroke: rgba(251, 241, 220, 0.5); stroke-width: 2; fill: none; }
+.tb-grid { stroke: rgba(251, 241, 220, 0.12); stroke-width: 1; fill: none; }
+.tb-tile-label { font-family: var(--font-figure); fill: var(--colour-paper); opacity: 0.8; }
+.tb-tile-value { font-family: var(--font-figure); fill: var(--colour-paper); font-weight: 700; font-variant-numeric: tabular-nums; }

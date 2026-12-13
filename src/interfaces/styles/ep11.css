@@ -1,0 +1,10 @@
+/* ep11.css — colour world for episode 11, The Lever Room (a panel of levers and gauges). */
+
+[data-world="ep11"] {
+  --colour-deep-water: #262B33;
+  --colour-teal: #3FCFC8;
+  --colour-amber: #FFB93F;
+  --colour-ember: #FF5C55;
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;
+}

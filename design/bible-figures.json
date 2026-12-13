@@ -218,5 +218,50 @@
   "book_check": {
    "exact_claims": 3114000.0
   }
+ },
+ "ep01": {
+  "segments": [
+   {
+    "key": "young",
+    "name": "Young drivers",
+    "premium": 1200000,
+    "costs": 360000,
+    "claims": 800000,
+    "left": 40000,
+    "left_per_100": 3.3
+   },
+   {
+    "key": "mature",
+    "name": "Mature drivers",
+    "premium": 1800000,
+    "costs": 540000,
+    "claims": 1024000,
+    "left": 236000,
+    "left_per_100": 13.1
+   },
+   {
+    "key": "families",
+    "name": "Families",
+    "premium": 1650000,
+    "costs": 495000,
+    "claims": 1020000,
+    "left": 135000,
+    "left_per_100": 8.2
+   },
+   {
+    "key": "prestige",
+    "name": "Prestige cars",
+    "premium": 500000,
+    "costs": 150000,
+    "claims": 270000,
+    "left": 80000,
+    "left_per_100": 16.0
+   }
+  ],
+  "book_costs": 1545000,
+  "book_left": 491000,
+  "book_left_per_100": 9.5,
+  "closest_to_loss": "young",
+  "earns_most": "mature"
  }
 }

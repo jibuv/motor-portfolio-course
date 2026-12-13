@@ -1,0 +1,10 @@
+/* ep10.css — colour world for episode 10, The Partners' Room (pipes feeding the book, each with a cost tap). */
+
+[data-world="ep10"] {
+  --colour-deep-water: #23205A;
+  --colour-teal: #40C9D2;
+  --colour-amber: #FFBF47;
+  --colour-ember: #FF6A5A;
+  --colour-plum: #C29CFF;
+  --colour-lime-gold: #CBEE68;
+}

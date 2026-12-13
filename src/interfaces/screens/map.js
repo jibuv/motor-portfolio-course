@@ -59,7 +59,7 @@ export function mapRender(options) {
 
   const legend = svgEl("g", { class: "map-legend" }, room);
   mapLegend.forEach(([tone, text], i) => {
-    const y = 650 + i * 30;
+    const y = 690 + i * 28;
     svgEl("line", { class: `map-track map-track-${tone}`, x1: 80, y1: y, x2: 120, y2: y }, legend);
     svgText(text, { class: "map-legend-text", x: 134, y: y + 7 }, legend);
   });

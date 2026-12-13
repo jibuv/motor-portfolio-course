@@ -1,0 +1,10 @@
+/* ep06.css — colour world for episode 6, The Mixing Room (coloured blocks reshuffling). */
+
+[data-world="ep06"] {
+  --colour-deep-water: #0E4A52;
+  --colour-teal: #38D1C2;
+  --colour-amber: #F7B547;
+  --colour-ember: #F25F4C;
+  --colour-plum: #B994F0;
+  --colour-lime-gold: #D2EC66;
+}

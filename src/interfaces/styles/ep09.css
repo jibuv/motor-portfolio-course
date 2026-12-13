@@ -1,0 +1,10 @@
+/* ep09.css — colour world for episode 9, The Gate (a gate that opens, loads or closes). */
+
+[data-world="ep09"] {
+  --colour-deep-water: #2B3512;
+  --colour-teal: #48C7AE;
+  --colour-amber: #F5BC45;
+  --colour-ember: #F2583F;
+  --colour-plum: #B892EC;
+  --colour-lime-gold: #D9EC5E;
+}
