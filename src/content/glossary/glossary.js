@@ -10,6 +10,7 @@ import { ep03Glossary } from "../ep03/sheet.js";
 import { ep04Glossary } from "../ep04/sheet.js";
 import { ep05Glossary } from "../ep05/sheet.js";
 import { ep06Glossary } from "../ep06/sheet.js";
+import { ep07Glossary } from "../ep07/sheet.js";
 import { ep08Glossary } from "../ep08/sheet.js";
 import { ep09Glossary } from "../ep09/sheet.js";
 import { ep10Glossary } from "../ep10/sheet.js";
@@ -30,6 +31,7 @@ const glossaryByEpisode = [
   [4, ep04Glossary],
   [5, ep05Glossary],
   [6, ep06Glossary],
+  [7, ep07Glossary],
   [8, ep08Glossary],
   [9, ep09Glossary],
   [10, ep10Glossary],
