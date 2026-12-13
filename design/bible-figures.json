@@ -1119,6 +1119,487 @@
    "achieved_pct": 6.14
   }
  },
+ "ep06": {
+  "blend": {
+   "rows": [
+    {
+     "key": "young",
+     "name": "Young drivers",
+     "pif_before": 1000,
+     "pif_after": 1500,
+     "premium_before": 1200000,
+     "premium_after": 1800000,
+     "claims_before": 800000,
+     "claims_after": 1200000,
+     "loss_ratio_pct": 66.7,
+     "loss_ratio_after_pct": 66.7,
+     "share_before_pct": 23.3,
+     "share_after_pct": 31.3
+    },
+    {
+     "key": "mature",
+     "name": "Mature drivers",
+     "pif_before": 4000,
+     "pif_after": 4000,
+     "premium_before": 1800000,
+     "premium_after": 1800000,
+     "claims_before": 1024000,
+     "claims_after": 1024000,
+     "loss_ratio_pct": 56.9,
+     "loss_ratio_after_pct": 56.9,
+     "share_before_pct": 35.0,
+     "share_after_pct": 31.3
+    },
+    {
+     "key": "families",
+     "name": "Families",
+     "pif_before": 3000,
+     "pif_after": 3000,
+     "premium_before": 1650000,
+     "premium_after": 1650000,
+     "claims_before": 1020000,
+     "claims_after": 1020000,
+     "loss_ratio_pct": 61.8,
+     "loss_ratio_after_pct": 61.8,
+     "share_before_pct": 32.0,
+     "share_after_pct": 28.7
+    },
+    {
+     "key": "prestige",
+     "name": "Prestige cars",
+     "pif_before": 500,
+     "pif_after": 500,
+     "premium_before": 500000,
+     "premium_after": 500000,
+     "claims_before": 270000,
+     "claims_after": 270000,
+     "loss_ratio_pct": 54.0,
+     "loss_ratio_after_pct": 54.0,
+     "share_before_pct": 9.7,
+     "share_after_pct": 8.7
+    }
+   ],
+   "before": {
+    "pif": 8500,
+    "gwp": 5150000,
+    "claims": 3114000,
+    "claim_count": 865,
+    "avg_premium": 605.88,
+    "frequency": 0.1018,
+    "loss_ratio_pct": 60.5,
+    "expense_ratio_pct": 30.0,
+    "combined_ratio_pct": 90.5,
+    "underwriting_result": 491000
+   },
+   "after": {
+    "pif": 9000,
+    "gwp": 5750000,
+    "claims": 3514000,
+    "claim_count": 965,
+    "avg_premium": 638.89,
+    "frequency": 0.1072,
+    "loss_ratio_pct": 61.1,
+    "expense_ratio_pct": 30.0,
+    "combined_ratio_pct": 91.1,
+    "underwriting_result": 511000
+   },
+   "weighted_before_pct": 60.5,
+   "weighted_after_pct": 61.1,
+   "rise_pts": 0.6,
+   "avg_premium_change_pct": 5.45,
+   "avg_premium_factor": 1.05448
+  },
+  "slider": {
+   "rows": [
+    {
+     "young_pif": 500,
+     "loss_ratio_pct": 59.6,
+     "avg_premium": 568.75,
+     "young_share_pct": 13.2,
+     "shares_pct": [
+      13.2,
+      39.6,
+      36.3,
+      11.0
+     ]
+    },
+    {
+     "young_pif": 600,
+     "loss_ratio_pct": 59.8,
+     "avg_premium": 576.54,
+     "young_share_pct": 15.4,
+     "shares_pct": [
+      15.4,
+      38.5,
+      35.3,
+      10.7
+     ]
+    },
+    {
+     "young_pif": 700,
+     "loss_ratio_pct": 60.0,
+     "avg_premium": 584.15,
+     "young_share_pct": 17.5,
+     "shares_pct": [
+      17.5,
+      37.6,
+      34.4,
+      10.4
+     ]
+    },
+    {
+     "young_pif": 800,
+     "loss_ratio_pct": 60.2,
+     "avg_premium": 591.57,
+     "young_share_pct": 19.6,
+     "shares_pct": [
+      19.6,
+      36.7,
+      33.6,
+      10.2
+     ]
+    },
+    {
+     "young_pif": 900,
+     "loss_ratio_pct": 60.3,
+     "avg_premium": 598.81,
+     "young_share_pct": 21.5,
+     "shares_pct": [
+      21.5,
+      35.8,
+      32.8,
+      9.9
+     ]
+    },
+    {
+     "young_pif": 1000,
+     "loss_ratio_pct": 60.5,
+     "avg_premium": 605.88,
+     "young_share_pct": 23.3,
+     "shares_pct": [
+      23.3,
+      35.0,
+      32.0,
+      9.7
+     ]
+    },
+    {
+     "young_pif": 1100,
+     "loss_ratio_pct": 60.6,
+     "avg_premium": 612.79,
+     "young_share_pct": 25.0,
+     "shares_pct": [
+      25.0,
+      34.2,
+      31.3,
+      9.5
+     ]
+    },
+    {
+     "young_pif": 1200,
+     "loss_ratio_pct": 60.7,
+     "avg_premium": 619.54,
+     "young_share_pct": 26.7,
+     "shares_pct": [
+      26.7,
+      33.4,
+      30.6,
+      9.3
+     ]
+    },
+    {
+     "young_pif": 1300,
+     "loss_ratio_pct": 60.9,
+     "avg_premium": 626.14,
+     "young_share_pct": 28.3,
+     "shares_pct": [
+      28.3,
+      32.7,
+      29.9,
+      9.1
+     ]
+    },
+    {
+     "young_pif": 1400,
+     "loss_ratio_pct": 61.0,
+     "avg_premium": 632.58,
+     "young_share_pct": 29.8,
+     "shares_pct": [
+      29.8,
+      32.0,
+      29.3,
+      8.9
+     ]
+    },
+    {
+     "young_pif": 1500,
+     "loss_ratio_pct": 61.1,
+     "avg_premium": 638.89,
+     "young_share_pct": 31.3,
+     "shares_pct": [
+      31.3,
+      31.3,
+      28.7,
+      8.7
+     ]
+    },
+    {
+     "young_pif": 1600,
+     "loss_ratio_pct": 61.2,
+     "avg_premium": 645.05,
+     "young_share_pct": 32.7,
+     "shares_pct": [
+      32.7,
+      30.7,
+      28.1,
+      8.5
+     ]
+    },
+    {
+     "young_pif": 1700,
+     "loss_ratio_pct": 61.3,
+     "avg_premium": 651.09,
+     "young_share_pct": 34.1,
+     "shares_pct": [
+      34.1,
+      30.1,
+      27.5,
+      8.3
+     ]
+    },
+    {
+     "young_pif": 1800,
+     "loss_ratio_pct": 61.4,
+     "avg_premium": 656.99,
+     "young_share_pct": 35.4,
+     "shares_pct": [
+      35.4,
+      29.5,
+      27.0,
+      8.2
+     ]
+    },
+    {
+     "young_pif": 1900,
+     "loss_ratio_pct": 61.5,
+     "avg_premium": 662.77,
+     "young_share_pct": 36.6,
+     "shares_pct": [
+      36.6,
+      28.9,
+      26.5,
+      8.0
+     ]
+    },
+    {
+     "young_pif": 2000,
+     "loss_ratio_pct": 61.6,
+     "avg_premium": 668.42,
+     "young_share_pct": 37.8,
+     "shares_pct": [
+      37.8,
+      28.3,
+      26.0,
+      7.9
+     ]
+    }
+   ],
+   "young_loss_ratio_pct": 66.7
+  },
+  "pvm": {
+   "premium": {
+    "before": 5150000,
+    "after_mix": 5750000,
+    "after": 6210000,
+    "pif_before": 8500,
+    "pif_after": 9000,
+    "pif_change": 500,
+    "volume": 302941,
+    "mix": 297059,
+    "price": 460000,
+    "rate_pct": 8,
+    "total": 1060000
+   },
+   "result": {
+    "before": 491000,
+    "after": 511000,
+    "volume": 28882,
+    "mix": -8882,
+    "total": 20000,
+    "costs_after": 1725000,
+    "claims_after": 3514000,
+    "premium_after": 5750000,
+    "young_left_per_policy": 40.0,
+    "book_left_per_policy": 57.76
+   },
+   "growth": {
+    "pif_pct": 5.9,
+    "premium_pct": 11.7,
+    "result_pct": 4.1
+   }
+  },
+  "map": {
+   "cells": [
+    {
+     "segment": "young",
+     "name": "Young drivers",
+     "channel": "direct",
+     "pif": 250,
+     "premium": 300000,
+     "claims": 170000,
+     "loss_ratio_pct": 56.7,
+     "expected_claims": 50,
+     "thin": false
+    },
+    {
+     "segment": "young",
+     "name": "Young drivers",
+     "channel": "pcw",
+     "pif": 750,
+     "premium": 900000,
+     "claims": 630000,
+     "loss_ratio_pct": 70.0,
+     "expected_claims": 150,
+     "thin": false
+    },
+    {
+     "segment": "mature",
+     "name": "Mature drivers",
+     "channel": "direct",
+     "pif": 2400,
+     "premium": 1080000,
+     "claims": 576000,
+     "loss_ratio_pct": 53.3,
+     "expected_claims": 192,
+     "thin": false
+    },
+    {
+     "segment": "mature",
+     "name": "Mature drivers",
+     "channel": "pcw",
+     "pif": 1600,
+     "premium": 720000,
+     "claims": 448000,
+     "loss_ratio_pct": 62.2,
+     "expected_claims": 128,
+     "thin": false
+    },
+    {
+     "segment": "families",
+     "name": "Families",
+     "channel": "direct",
+     "pif": 1400,
+     "premium": 770000,
+     "claims": 448000,
+     "loss_ratio_pct": 58.2,
+     "expected_claims": 140,
+     "thin": false
+    },
+    {
+     "segment": "families",
+     "name": "Families",
+     "channel": "pcw",
+     "pif": 1600,
+     "premium": 880000,
+     "claims": 572000,
+     "loss_ratio_pct": 65.0,
+     "expected_claims": 160,
+     "thin": false
+    },
+    {
+     "segment": "prestige",
+     "name": "Prestige cars",
+     "channel": "direct",
+     "pif": 200,
+     "premium": 200000,
+     "claims": 96000,
+     "loss_ratio_pct": 48.0,
+     "expected_claims": 18,
+     "thin": true
+    },
+    {
+     "segment": "prestige",
+     "name": "Prestige cars",
+     "channel": "pcw",
+     "pif": 300,
+     "premium": 300000,
+     "claims": 174000,
+     "loss_ratio_pct": 58.0,
+     "expected_claims": 27,
+     "thin": true
+    }
+   ],
+   "channels": {
+    "direct": {
+     "pif": 4250,
+     "premium": 2350000,
+     "claims": 1290000,
+     "loss_ratio_pct": 54.9,
+     "name": "Direct (web and phone)"
+    },
+    "pcw": {
+     "pif": 4250,
+     "premium": 2800000,
+     "claims": 1824000,
+     "loss_ratio_pct": 65.1,
+     "name": "Price-comparison sites"
+    }
+   },
+   "order": [
+    "direct",
+    "pcw"
+   ],
+   "thin_claims": 30,
+   "hottest": [
+    "young",
+    "pcw"
+   ],
+   "coolest": [
+    "prestige",
+    "direct"
+   ],
+   "grow": [
+    "mature",
+    "direct"
+   ]
+  },
+  "selection": {
+   "months": [
+    {
+     "month": 1,
+     "young_share_pct": 14
+    },
+    {
+     "month": 2,
+     "young_share_pct": 15
+    },
+    {
+     "month": 3,
+     "young_share_pct": 14
+    },
+    {
+     "month": 4,
+     "young_share_pct": 22
+    },
+    {
+     "month": 5,
+     "young_share_pct": 27
+    },
+    {
+     "month": 6,
+     "young_share_pct": 31
+    }
+   ],
+   "cut_month": 4,
+   "before_pct": 14,
+   "after_pct": 31,
+   "frequency": {
+    "book": 0.2,
+    "new_since_cut": 0.24
+   }
+  },
+  "book_check": 3114000.0
+ },
  "ep08": {
   "matching": {
    "premium": 1200,
@@ -1976,47 +2457,50 @@
   "scenarios": [
    {
     "name": "Base plan",
-    "note": "10% inflation, 8% rate",
     "loss_ratio_pct": 64.0,
     "result": 331418,
     "change": 0,
     "claims": 3506013,
     "premium": 5482044,
     "loss_cost_vy": 402.99,
-    "premium_vy": 630.12
+    "premium_vy": 630.12,
+    "inflation_factor": 1.1
    },
    {
     "name": "Inflation shock",
-    "note": "15% inflation",
+    "inflation_pct": 15,
     "loss_ratio_pct": 66.9,
     "result": 172121,
     "change": -159297,
     "claims": 3665310,
     "premium": 5482044,
     "loss_cost_vy": 421.3,
-    "premium_vy": 630.12
+    "premium_vy": 630.12,
+    "inflation_factor": 1.15
    },
    {
     "name": "Price war",
-    "note": "rate held at 0%",
+    "rate_pct": 0,
     "loss_ratio_pct": 66.5,
     "result": 183796,
     "change": -147622,
     "claims": 3506013,
     "premium": 5271156,
     "loss_cost_vy": 402.99,
-    "premium_vy": 605.88
+    "premium_vy": 605.88,
+    "inflation_factor": 1.1
    },
    {
     "name": "Weather year",
-    "note": "a storm adds 150,000",
+    "storm": 150000,
     "loss_ratio_pct": 66.7,
     "result": 181418,
     "change": -150000,
     "claims": 3656013,
     "premium": 5482044,
     "loss_cost_vy": 402.99,
-    "premium_vy": 630.12
+    "premium_vy": 630.12,
+    "inflation_factor": 1.1
    }
   ],
   "sensitivity": {
@@ -2182,7 +2666,8 @@
     -8200,
     -8200
    ]
-  }
+  },
+  "optimistic_inflation_pct": 6
  },
  "ep14": {
   "claims": {
@@ -2500,6 +2985,8 @@
    "quote": 645,
    "loaded": 670.8,
    "enbp": 586,
+   "gap_before": 59,
+   "gap_after": 84.8,
    "diff_before_pct": 10.1,
    "diff_after_pct": 14.5
   },

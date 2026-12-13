@@ -43,15 +43,21 @@ def plan_line(inflation_pct=None, earned_factor=None, end_policies=None, extra_c
             "result": premium - costs - claims}
 
 
+SHOCK_INFLATION_PCT = 15
+STORM_CLAIMS = 150000
+OPTIMISTIC_INFLATION_PCT = 6
+
+
 def scenario_table():
     base = plan_line()
-    rows = [("Base plan", base, "10% inflation, 8% rate"),
-            ("Inflation shock", plan_line(inflation_pct=15), "15% inflation"),
-            ("Price war", plan_line(earned_factor=1.0), "rate held at 0%"),
-            ("Weather year", plan_line(extra_claims=150000), "a storm adds 150,000")]
-    return [{"name": n, "note": note, "loss_ratio_pct": p["loss_ratio_pct"], "result": p["result"],
+    rows = [("Base plan", base, {}),
+            ("Inflation shock", plan_line(inflation_pct=SHOCK_INFLATION_PCT), {"inflation_pct": SHOCK_INFLATION_PCT}),
+            ("Price war", plan_line(earned_factor=1.0), {"rate_pct": 0}),
+            ("Weather year", plan_line(extra_claims=STORM_CLAIMS), {"storm": STORM_CLAIMS})]
+    return [{"name": n, **change, "loss_ratio_pct": p["loss_ratio_pct"], "result": p["result"],
              "change": p["result"] - base["result"], "claims": p["claims"], "premium": p["premium"],
-             "loss_cost_vy": p["loss_cost_vy"], "premium_vy": p["premium_vy"]} for n, p, note in rows]
+             "loss_cost_vy": p["loss_cost_vy"], "premium_vy": p["premium_vy"],
+             "inflation_factor": p["inflation_factor"]} for n, p, change in rows]
 
 
 def sensitivity():
@@ -98,4 +104,5 @@ def extra():
             "earned_rate_pct": earned_rate()["year1_pct"], "inflation_pct": rate_adequacy()["inflation_pct"],
             "rate_lr1_pct": rate_adequacy()["lr1_pct"],
             "scenarios": scenario_table(), "sensitivity": sensitivity(),
-            "bridge": month_bridge(), "year": year_so_far()}
+            "bridge": month_bridge(), "year": year_so_far(),
+            "optimistic_inflation_pct": OPTIMISTIC_INFLATION_PCT}

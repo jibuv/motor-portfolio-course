@@ -19,7 +19,7 @@ export const ep03Rag = { green: "var(--colour-lime-gold)", amber: "var(--colour-
 export function ep03Wall(ctx) {
   const group = ctx.el("g", { class: "ep03-wall", style: "opacity: 0.1" });
   for (let i = 0; i < 16; i += 1) {
-    ctx.el("rect", { x: 20 + i * 100, y: 14, width: 84, height: 50, rx: 4, style: "fill: none; stroke: var(--colour-teal); stroke-width: 2" }, group);
+    ctx.el("rect", { x: 20 + i * 97, y: 14, width: 84, height: 50, rx: 4, style: "fill: none; stroke: var(--colour-teal); stroke-width: 2" }, group);
   }
   return group;
 }

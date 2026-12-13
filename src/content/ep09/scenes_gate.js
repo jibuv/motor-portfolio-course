@@ -14,7 +14,7 @@ const ep09Tones = ["mature", "families", "young", "mature", "prestige", "familie
 
 /** Where the k-th accepted risk sits in the book on the right. */
 function ep09BookSpot(k) {
-  return [1120 + (k % 6) * 60, 300 + Math.floor(k / 6) * 60];
+  return [1150 + (k % 6) * 58, 310 + Math.floor(k / 6) * 64];
 }
 
 /** Scene 1 picture: lane, gate (open), ten risks waiting on the left, an empty book. */
@@ -33,8 +33,8 @@ function ep09S1Setup(ctx) {
   ctx.el("rect", { x: 430, y: 90, width: 660, height: 120, rx: 16, class: "tb-panel" }, ep09S1State.card);
   sceneText(ctx, ep09S1State.card, "Rule: two or more fault claims in three years", 760, 140, { anchor: "middle", size: 28 });
   sceneText(ctx, ep09S1State.card, "→ refer to an underwriter", 760, 184, { anchor: "middle", size: 26 }).style.fill = "var(--colour-amber)";
-  ep09S1State.outcomes = [["accept", "teal"], ["refer", "plan"], ["load", "families"], ["decline", "claims"]].map(([text, tone], i) => {
-    const pill = scenePill(ctx, ctx.root, text, 1170 + i * 100, 140, { size: 22, tone });
+  ep09S1State.outcomes = [["accept", "mature", 1181], ["refer", "plan", 1286], ["load", "families", 1378], ["decline", "claims", 1484]].map(([text, tone, x]) => {
+    const pill = scenePill(ctx, ctx.root, text, x, 140, { size: 22, tone });
     pill.style.opacity = "0";
     return pill;
   });
@@ -66,7 +66,7 @@ export const ep09Scene1 = {
         await sceneFadeIn(ctx, ep09S1State.card, 500);
         for (const pill of ep09S1State.outcomes) await sceneFadeIn(ctx, pill, 250);
       },
-      more: "A referral sends the quote to an underwriter, who decides by judgement (episode 4 counted referrals in the funnel). A decline refuses to quote. Load and decline are the two outcomes this episode adds: a rule can also change the cover offered or the excess. Every rule should say why it exists and what it is expected to do.",
+      more: "A referral sends the quote to an underwriter, who decides by judgement (referral and decline were named in episode 4). A decline refuses to quote. Load and decline are the two outcomes this episode adds: a rule can also change the cover offered or the excess. Every rule should say why it exists and what it is expected to do.",
     },
     {
       caption: "A loading is an extra charge for a risk feature the price does not fully reflect. A decline closes the gate altogether.",

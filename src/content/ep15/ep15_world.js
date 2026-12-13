@@ -8,7 +8,7 @@
 
 import { sceneText } from "../shared/scene_draw.js";
 
-/** The world's colours by meaning, also set as --tone-paper15 etc. on the scene root. */
+/** The world's colours by meaning, also set as --tone-proposal, --tone-evidence etc. on the scene root. */
 export const ep15Tone = { proposal: "var(--colour-amber)", evidence: "var(--colour-teal)", challenge: "var(--colour-ember)",
   approved: "var(--colour-lime-gold)", rule: "var(--colour-plum)" };
 
@@ -76,4 +76,24 @@ export function ep15Card(ctx, o) {
     return node;
   });
   return { g, lines, plate };
+}
+
+/**
+ * A rounded label (proportional font) centred on (0, 0), placed with a CSS transform so it can
+ * be moved with `ctx.animate`.
+ *
+ * @param {Object} ctx The scene context.
+ * @param {Element} parent Where to draw.
+ * @param {string} text The label.
+ * @param {number} x Centre x.
+ * @param {number} y Centre y.
+ * @param {string} colour A CSS colour for the outline and text.
+ * @returns {Element} Its group.
+ */
+export function ep15Pill(ctx, parent, text, x, y, colour) {
+  const g = ctx.el("g", { style: `transform: translate(${x}px, ${y}px)` }, parent);
+  const w = text.length * 14 + 44;
+  ctx.el("rect", { x: -w / 2, y: -26, width: w, height: 52, rx: 26, style: `fill: #2A1210; stroke: ${colour}; stroke-width: 3` }, g);
+  sceneText(ctx, g, text, 0, 9, { anchor: "middle", size: 26 }).style.fill = colour;
+  return g;
 }

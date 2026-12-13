@@ -72,6 +72,7 @@ def loading():
     quote, enbp = TENURE[3][3], TENURE[3][4]
     loaded = rnd(quote * (1 + extra), 2)
     return {"extra_pct": pct(extra, 0), "quote": quote, "loaded": loaded, "enbp": enbp,
+            "gap_before": quote - enbp, "gap_after": rnd(loaded - enbp, 2),
             "diff_before_pct": pct(quote / enbp - 1), "diff_after_pct": pct(loaded / enbp - 1)}
 
 

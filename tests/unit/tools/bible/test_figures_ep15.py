@@ -28,6 +28,7 @@ class TestEp15(unittest.TestCase):
         lo = self.f["loading"]
         self.assertEqual(lo["loaded"], rnd(lo["quote"] * 1.04, 2))
         self.assertEqual(lo["diff_after_pct"], rnd((lo["loaded"] / lo["enbp"] - 1) * 100, 1))
+        self.assertEqual(lo["gap_after"], rnd(lo["loaded"] - lo["enbp"], 2))
 
     def test_complaints_and_paper(self):
         c = self.f["complaints"]
