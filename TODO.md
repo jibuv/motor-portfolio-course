@@ -36,10 +36,10 @@ schemas,content}`, `tests/` mirroring `src/`, `tools/{bible,checks,probes}`, `de
 ## Tasks
 
 ### 0. Keeping the work safe
-- [ ] GitHub repository (owner's choice): set it up, commit and push after each task.
+- [x] GitHub repository (owner's choice): set it up, commit and push after each task.
   - [x] Local git repository and first commit.
-  - [ ] **Blocked:** this session cannot create repositories (GitHub API 403). Owner creates an
-        empty private repo `jibuv/motor-portfolio-course`; then attach and push.
+  - [x] Owner created `jibuv/motor-portfolio-course`; attached and pushed 2026-12-13.
+        Note: each push needs the owner's permission in this session.
 
 ### 1. Decisions and syllabus
 - [x] Fill `COURSE-DESIGN.md` Part 2 with the decisions above.
