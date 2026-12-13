@@ -744,6 +744,306 @@
    "january_premium": 436000
   }
  },
+ "ep04": {
+  "funnel": {
+   "quotes": 70000,
+   "sales": 2100,
+   "invited": 8500,
+   "renewed": 6800,
+   "conversion_pct": 3.0,
+   "retention_pct": 80.0,
+   "lapse_pct": 20.0,
+   "pif_next": 8900,
+   "pif_change_pct": 4.7,
+   "standstill_sales": 1700,
+   "standstill_conversion_pct": 2.4,
+   "requests": 74000,
+   "declined": 3000,
+   "referred": 1000,
+   "lapsed": 1700,
+   "mid_term": 170,
+   "pif_after_mid_term": 8730,
+   "after_mid_term_change_pct": 2.7
+  },
+  "channels": {
+   "direct": {
+    "name": "Direct (web and phone)",
+    "quotes": 10000,
+    "sales": 700,
+    "invited": 4250,
+    "renewed": 3570,
+    "cost_per_sale": 90,
+    "conversion_pct": 7.0,
+    "retention_pct": 84.0,
+    "acquisition_total": 63000
+   },
+   "pcw": {
+    "name": "Price-comparison sites",
+    "quotes": 60000,
+    "sales": 1400,
+    "invited": 4250,
+    "renewed": 3230,
+    "cost_per_sale": 55,
+    "conversion_pct": 2.33,
+    "retention_pct": 76.0,
+    "acquisition_total": 77000
+   },
+   "order": [
+    "direct",
+    "pcw"
+   ]
+  },
+  "site": {
+   "our_price": 1200,
+   "cut_pct": 5,
+   "cutters": [
+    "Rival C",
+    "Rival D"
+   ],
+   "before": [
+    {
+     "name": "Rival A",
+     "price": 1180,
+     "rank": 1
+    },
+    {
+     "name": "You",
+     "price": 1200,
+     "rank": 2
+    },
+    {
+     "name": "Rival B",
+     "price": 1215,
+     "rank": 3
+    },
+    {
+     "name": "Rival C",
+     "price": 1240,
+     "rank": 4
+    },
+    {
+     "name": "Rival D",
+     "price": 1260,
+     "rank": 5
+    },
+    {
+     "name": "Rival E",
+     "price": 1300,
+     "rank": 6
+    }
+   ],
+   "after": [
+    {
+     "name": "Rival C",
+     "price": 1178,
+     "rank": 1
+    },
+    {
+     "name": "Rival A",
+     "price": 1180,
+     "rank": 2
+    },
+    {
+     "name": "Rival D",
+     "price": 1197,
+     "rank": 3
+    },
+    {
+     "name": "You",
+     "price": 1200,
+     "rank": 4
+    },
+    {
+     "name": "Rival B",
+     "price": 1215,
+     "rank": 5
+    },
+    {
+     "name": "Rival E",
+     "price": 1300,
+     "rank": 6
+    }
+   ],
+   "rank_before": 2,
+   "rank_after": 4,
+   "rank_by_day": [
+    2,
+    2,
+    2,
+    3,
+    4,
+    4,
+    4
+   ],
+   "gap_to_first": 22
+  },
+  "slider": {
+   "elasticity": -3,
+   "base_conversion_pct": 3.0,
+   "quotes": 70000,
+   "avg_premium": 605.88,
+   "loss_cost": 366.35,
+   "stops": [
+    {
+     "change_pct": -5,
+     "factor": 1.166,
+     "conversion_pct": 3.5,
+     "sales": 2450,
+     "price": 575.59,
+     "after_costs": 402.91,
+     "margin_per_policy": 36.56,
+     "margin": 89572
+    },
+    {
+     "change_pct": -4,
+     "factor": 1.13,
+     "conversion_pct": 3.39,
+     "sales": 2373,
+     "price": 581.64,
+     "after_costs": 407.15,
+     "margin_per_policy": 40.8,
+     "margin": 96818
+    },
+    {
+     "change_pct": -3,
+     "factor": 1.096,
+     "conversion_pct": 3.29,
+     "sales": 2303,
+     "price": 587.7,
+     "after_costs": 411.39,
+     "margin_per_policy": 45.04,
+     "margin": 103727
+    },
+    {
+     "change_pct": -2,
+     "factor": 1.062,
+     "conversion_pct": 3.19,
+     "sales": 2233,
+     "price": 593.76,
+     "after_costs": 415.63,
+     "margin_per_policy": 49.28,
+     "margin": 110042
+    },
+    {
+     "change_pct": -1,
+     "factor": 1.031,
+     "conversion_pct": 3.09,
+     "sales": 2163,
+     "price": 599.82,
+     "after_costs": 419.87,
+     "margin_per_policy": 53.52,
+     "margin": 115764
+    },
+    {
+     "change_pct": 0,
+     "factor": 1.0,
+     "conversion_pct": 3.0,
+     "sales": 2100,
+     "price": 605.88,
+     "after_costs": 424.12,
+     "margin_per_policy": 57.77,
+     "margin": 121317
+    },
+    {
+     "change_pct": 1,
+     "factor": 0.971,
+     "conversion_pct": 2.91,
+     "sales": 2037,
+     "price": 611.94,
+     "after_costs": 428.36,
+     "margin_per_policy": 62.01,
+     "margin": 126314
+    },
+    {
+     "change_pct": 2,
+     "factor": 0.942,
+     "conversion_pct": 2.83,
+     "sales": 1981,
+     "price": 618.0,
+     "after_costs": 432.6,
+     "margin_per_policy": 66.25,
+     "margin": 131241
+    },
+    {
+     "change_pct": 3,
+     "factor": 0.915,
+     "conversion_pct": 2.75,
+     "sales": 1925,
+     "price": 624.06,
+     "after_costs": 436.84,
+     "margin_per_policy": 70.49,
+     "margin": 135693
+    },
+    {
+     "change_pct": 4,
+     "factor": 0.889,
+     "conversion_pct": 2.67,
+     "sales": 1869,
+     "price": 630.12,
+     "after_costs": 441.08,
+     "margin_per_policy": 74.73,
+     "margin": 139670
+    },
+    {
+     "change_pct": 5,
+     "factor": 0.864,
+     "conversion_pct": 2.59,
+     "sales": 1813,
+     "price": 636.17,
+     "after_costs": 445.32,
+     "margin_per_policy": 78.97,
+     "margin": 143173
+    }
+   ],
+   "extra_sales_at_cut": 350,
+   "margin_lost_at_cut": 31745
+  },
+  "seasonality": {
+   "months": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ],
+   "quotes": [
+    5800,
+    5400,
+    7000,
+    5600,
+    5500,
+    5400,
+    5300,
+    5200,
+    7300,
+    6000,
+    5700,
+    5800
+   ],
+   "total": 70000,
+   "peaks": [
+    "Mar",
+    "Sep"
+   ],
+   "apr_vs_mar_pct": -20.0
+  },
+  "week": {
+   "usual": 1400,
+   "this_week": 1190,
+   "change_pct": -15.0,
+   "market_index": 85,
+   "market_change_pct": -15.0,
+   "rank": 2,
+   "conversion_pct": 3.0
+  }
+ },
  "ep05": {
   "like_for_like": {
    "before": 1200,

@@ -6,10 +6,30 @@
  */
 
 import { ep01Questions } from "../ep01/questions.js";
+import { ep02Questions } from "../ep02/questions.js";
+import { ep03Questions } from "../ep03/questions.js";
+import { ep05Questions } from "../ep05/questions.js";
+import { ep06Questions } from "../ep06/questions.js";
+import { ep08Questions } from "../ep08/questions.js";
+import { ep09Questions } from "../ep09/questions.js";
+import { ep11Questions } from "../ep11/questions.js";
+import { ep12Questions } from "../ep12/questions.js";
+import { ep14Questions } from "../ep14/questions.js";
+import { ep15Questions } from "../ep15/questions.js";
 
 /** Question banks by episode number. */
 const courseQuestionBanks = {
   1: ep01Questions,
+  2: ep02Questions,
+  3: ep03Questions,
+  5: ep05Questions,
+  6: ep06Questions,
+  8: ep08Questions,
+  9: ep09Questions,
+  11: ep11Questions,
+  12: ep12Questions,
+  14: ep14Questions,
+  15: ep15Questions,
 };
 
 /**

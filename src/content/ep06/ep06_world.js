@@ -25,7 +25,7 @@ export function ep06Blend(ctx, o) {
   const blocks = tbSegments().map((seg, i) => {
     const h = o.lrs[i] * o.scale;
     const rect = ctx.el("rect", { x: o.x, y: o.base - h, width: 10, height: h, style: `fill: var(--tone-${seg.tone}); stroke: var(--colour-deep-water); stroke-width: 3` }, group);
-    const lr = sceneText(ctx, group, tbPct(o.lrs[i]), o.x, o.base - h + 36, { anchor: "middle", size: 26 });
+    const lr = sceneText(ctx, group, tbPct(o.lrs[i]), o.x, o.base - h * 0.45, { anchor: "middle", size: 26 });
     const share = sceneText(ctx, group, "", o.x, o.base - 20, { anchor: "middle", size: 20 });
     lr.style.fill = "#14232B";
     share.style.fill = "#14232B";

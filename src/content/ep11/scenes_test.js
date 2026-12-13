@@ -75,7 +75,7 @@ export const ep11Scene6 = {
     {
       caption: `A control group fixes this. Quotes are split at random: the control group keeps today's price, the treated group pays +${ep11Rate}%. Season and rivals hit both alike.`,
       run: async (ctx) => { await sceneFadeIn(ctx, ep11TestState.buckets, 400); await ep11TestRain(ctx); },
-      more: "Random means each quote has the same chance of going either way, like a coin toss, so the two groups contain the same mix of customers, the same week, the same rivals and the same weather. The only systematic difference left is the price. Any gap in conversion between them is the price's effect, plus chance; the next scene measures the chance.",
+      more: "Random means each quote has the same chance of going either way, like a coin toss, so the two groups contain the same mix of customers, the same week, the same rivals and the same weather. The only systematic difference left is the price. Any gap in conversion between them is the price's effect, plus chance; what follows measures the chance.",
     },
     {
       caption: "This is a price test, often called an A/B test. Run one only where the rules allow, agreed with compliance: every customer must still be treated fairly.",

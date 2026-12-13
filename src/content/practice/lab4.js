@@ -10,6 +10,7 @@ import { formatFixed } from "../../domain/format.js";
 import { labAsk, labOptions, labR } from "./lab_draw.js";
 
 const lab4P = bibleFigures.lab.plan;
+const lab4Earned = bibleFigures.ep12 ? bibleFigures.ep12.plan : null;
 const lab4Book = bibleFigures.tiny_book.book;
 const lab4State = { lines: [], group: null };
 
@@ -33,9 +34,10 @@ function lab4Setup(ctx) {
 }
 
 export const lab4Scene1 = {
-  id: "lab4-s1", title: "Next year's plan", kind: "film", setup: lab4Setup,
+  id: "lab4-s1", title: "Next year's plan, written view", kind: "film", setup: lab4Setup,
   beats: [
-    { caption: `Policies next year: ${tbMoney(bibleFigures.scenarios.funnel.renewed)} renewed plus ${tbMoney(bibleFigures.scenarios.funnel.sales)} new. Average premium up by the 8% rate, mix unchanged.`,
+    { caption: `A quick written view: ${tbMoney(bibleFigures.scenarios.funnel.renewed)} renewed plus ${tbMoney(bibleFigures.scenarios.funnel.sales)} new policies, each at the full 8% rate, mix unchanged.`,
+      more: lab4Earned ? `This exercise is the quick written view: every policy at the full new price, counted at the year-end policy count. Episode 12 builds the careful earned plan: only half of the 8% earns in the first year (×${tbNum(lab4Earned.earned_factor, 2)}), and claims and premium follow the average ${tbMoney(lab4Earned.exposure)} policies over the year. That plan's result is ${tbMoney(lab4Earned.result)}. Both views agree on the message: rate below claims inflation squeezes the margin.` : "This exercise is the quick written view: every policy at the full new price.",
       run: async (ctx) => { for (const l of lab4State.lines.slice(0, 3)) await sceneFadeIn(ctx, l, 300); } },
     { caption: "Claims: this year's loss cost per policy, up 10% for claims inflation, times next year's policies.",
       run: async (ctx) => { for (const l of lab4State.lines.slice(3, 5)) await sceneFadeIn(ctx, l, 300); },
