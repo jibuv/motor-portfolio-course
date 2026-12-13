@@ -84,7 +84,6 @@ export const ep05Scene3 = {
     {
       caption: "Policies are written evenly through the year. Each one earns its premium a twelfth a month over the twelve months that follow.",
       run: async (ctx) => { for (const bar of ep05EarnState.bars) await sceneFadeIn(ctx, bar, 160); },
-      more: "Each bar is the policies written in one month, drawn from the middle of that month for twelve months. Premium is earned as cover is given, so a policy written in March earns its premium from March to the following March.",
     },
     {
       caption: "By 31 December a January policy has earned almost all its year. A December policy has earned almost none.",

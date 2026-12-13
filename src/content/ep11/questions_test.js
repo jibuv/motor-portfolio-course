@@ -17,11 +17,13 @@ const ep11Nq = (v, p) => formatFixed(v, p);
 export function ep11Q06(rng) {
   const steps = [["diagnose", "Diagnose the cause"], ["options", "List the levers that reach it"], ["impact", "Estimate each lever's impact"],
     ["decide", "Decide, with the team that holds the lever"], ["implement", "Implement through change control"], ["measure", "Measure against the estimate"]];
-  let items = rng.shuffle(steps.map(([id, text]) => ({ id, text })));
+  const drop = rng.int(1, 4);
+  const kept = steps.filter((_, i) => i !== drop);
+  let items = rng.shuffle(kept.map(([id, text]) => ({ id, text })));
   if (items[0].id === "diagnose") items = [...items.slice(1), items[0]];
   return { id: "ep11-q06", concept: "The action cycle", fromEpisode: 11, format: "order",
     prompt: "Put the steps of the action cycle in order, first to last.",
-    items, answer: steps.map(([id]) => id),
+    items, answer: kept.map(([id]) => id),
     explain: "Diagnose, list the options, estimate the impact, decide, implement, measure. The estimate comes before the decision, and the measurement is checked against the estimate written down beforehand." };
 }
 
@@ -59,11 +61,11 @@ export function ep11Q08(rng) {
 }
 
 const ep11Cases = [
-  { id: "young", row: ["Young drivers", "+3.1", "frequency up, every channel"], answer: "relativity",
+  { id: "young", row: ["Young drivers", "+3.1"], answer: "relativity",
     text: "Young drivers explain most of the gap: their claim frequency rose in every channel." },
-  { id: "partner", row: ["One partner's customers", "+2.8", "claims twice the book's rate"], answer: "rule",
+  { id: "partner", row: ["One partner's customers", "+2.8"], answer: "rule",
     text: "One partner's new customers explain most of the gap: they claim twice as often as the book's." },
-  { id: "repair", row: ["Every segment", "+1.0 each", "average claim up, repair costs"], answer: "base",
+  { id: "repair", row: ["Every segment", "+1.0 each"], answer: "base",
     text: "Every segment is up by a similar amount: the average claim rose with repair costs." },
 ];
 
@@ -78,7 +80,7 @@ export function ep11Q09(rng) {
   };
   return { id: "ep11-q09", concept: "Choosing the lever from a diagnosis", fromEpisode: 11, format: "choice",
     prompt: `The loss ratio is 4 points above plan. ${c.text} Which lever do you pull first?`,
-    picture: { kind: "table", title: "Where the 4 points come from", header: ["Where", "Points", "Cause"], rows: [c.row] },
+    picture: { kind: "table", title: "Where the 4 points come from", header: ["Where", "Points"], rows: [c.row] },
     options: rng.shuffle([
       { id: "relativity", text: "A rate change for one segment (its relativity)" },
       { id: "rule", text: "An underwriting rule, or new terms, for one source" },

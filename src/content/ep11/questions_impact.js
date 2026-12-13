@@ -38,7 +38,7 @@ export function ep11Q02(rng) {
   const nb = ep11R(fresh * nbFactor, 0);
   const ren = ep11R(renewals * renFactor, 0);
   return { id: "ep11-q02", concept: "Policies after a rate change", fromEpisode: 11, format: "table",
-    prompt: `${ep11M(pif)} policies stand still: ${ep11M(renewals)} renewals and ${ep11M(fresh)} new sales. After a rate rise, new sales move by × ${ep11N(nbFactor, 3)} and renewals by × ${ep11N(renFactor, 3)}. Fill in each figure, to the nearest whole policy.`,
+    prompt: `${ep11M(renewals)} renewals and ${ep11M(fresh)} new sales. A rate rise moves new sales × ${ep11N(nbFactor, 3)} and renewals × ${ep11N(renFactor, 3)}. Fill in, to the nearest policy.`,
     rows: [{ id: "nb", label: "New sales after", value: null }, { id: "ren", label: "Renewals after", value: null }, { id: "total", label: "Policies after", value: null }],
     answer: { nb, ren, total: nb + ren }, tolerance: 0.5,
     explain: `New sales ${ep11M(fresh)} × ${ep11N(nbFactor, 3)} = ${ep11M(nb)}. Renewals ${ep11M(renewals)} × ${ep11N(renFactor, 3)} = ${ep11M(ren)}. Policies ${ep11M(nb)} + ${ep11M(ren)} = ${ep11M(nb + ren)}, down ${ep11M(pif - nb - ren)} from ${ep11M(pif)}.` };

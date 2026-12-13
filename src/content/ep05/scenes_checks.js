@@ -125,7 +125,6 @@ export const ep05Scene6 = {
     {
       caption: "Each customer's own risk changes too: a year older, a claim, a new car. Same rate change, different renewal price changes.",
       run: (ctx) => sceneFadeIn(ctx, ep05RenState.notes, 500),
-      more: "A renewal price change = the rate change combined with that customer's own risk change. A driver with another claim-free year may see less than the rate; one with a claim or a dearer car more. Large rises are where renewing customers leave, so many books cap them.",
     },
     {
       caption: "Rules can limit renewal prices. Dated example, UK, 2022: a renewal price may not exceed the equivalent new-business price for that customer.",

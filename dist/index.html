@@ -4036,7 +4036,7 @@ const courseEpisodes = courseEpisodeRows.map(([number, id, title, colour, accent
  */
 
 /** Every figure in the course bible. */
-const bibleFigures = Object.freeze({"as_of":"2026-12","tiny_book":{"expense_ratio_pct":30.0,"segments":{"young":{"name":"Young drivers","pif":1000,"premium":1200,"frequency":0.2,"severity":4000,"loss_cost":800,"gwp":1200000,"claims":800000,"claim_count":200,"loss_ratio_pct":66.7,"combined_ratio_pct":96.7},"mature":{"name":"Mature drivers","pif":4000,"premium":450,"frequency":0.08,"severity":3200,"loss_cost":256,"gwp":1800000,"claims":1024000,"claim_count":320,"loss_ratio_pct":56.9,"combined_ratio_pct":86.9},"families":{"name":"Families","pif":3000,"premium":550,"frequency":0.1,"severity":3400,"loss_cost":340,"gwp":1650000,"claims":1020000,"claim_count":300,"loss_ratio_pct":61.8,"combined_ratio_pct":91.8},"prestige":{"name":"Prestige cars","pif":500,"premium":1000,"frequency":0.09,"severity":6000,"loss_cost":540,"gwp":500000,"claims":270000,"claim_count":45,"loss_ratio_pct":54.0,"combined_ratio_pct":84.0}},"segment_order":["young","mature","families","prestige"],"book":{"pif":8500,"gwp":5150000,"claims":3114000,"claim_count":865,"avg_premium":605.88,"frequency":0.1018,"loss_ratio_pct":60.5,"expense_ratio_pct":30.0,"combined_ratio_pct":90.5,"underwriting_result":491000}},"scenarios":{"mix_shift":{"young_pif_after":1500,"before":{"pif":8500,"gwp":5150000,"claims":3114000,"claim_count":865,"avg_premium":605.88,"frequency":0.1018,"loss_ratio_pct":60.5,"expense_ratio_pct":30.0,"combined_ratio_pct":90.5,"underwriting_result":491000},"after":{"pif":9000,"gwp":5750000,"claims":3514000,"claim_count":965,"avg_premium":638.89,"frequency":0.1072,"loss_ratio_pct":61.1,"expense_ratio_pct":30.0,"combined_ratio_pct":91.1,"underwriting_result":511000},"avg_premium_factor":1.05448,"avg_premium_change_pct":5.45},"price_walk":{"rate_pct":8.0,"rate_factor":1.08,"mix_factor":1.05448,"mix_pct":5.45,"combined_factor":1.13884,"combined_pct":13.88,"added_wrongly_pct":13.45,"avg_before":605.88,"avg_after":690.0},"earned_rate":{"written_pct":8.0,"year1_share":0.5,"year1_pct":4.0,"year2_pct":8.0},"rate_adequacy":{"inflation_pct":10.0,"lr0_pct":60.5,"earned_factor_y1":1.04,"inflation_factor":1.1,"lr1_pct":64.0,"lr2_pct":67.8,"rate_needed_pct":10.0,"gap_pct":1.85},"funnel":{"quotes":70000,"sales":2100,"invited":8500,"renewed":6800,"conversion_pct":3.0,"retention_pct":80.0,"lapse_pct":20.0,"pif_next":8900,"pif_change_pct":4.7,"standstill_sales":1700,"standstill_conversion_pct":2.4},"elasticity":{"elasticity":-3,"base_conversion_pct":3.0,"moves":[{"price_change_pct":-5,"factor":1.166,"conversion_pct":3.5},{"price_change_pct":5,"factor":0.864,"conversion_pct":2.59}]},"customer_value":{"premium":500,"loss_ratio_pct":62,"expense_ratio_pct":20,"acquisition_cost":80,"margin":90,"cases":[{"retention_pct":80,"expected_years":5.0,"margin_stream":450,"value":370},{"retention_pct":85,"expected_years":6.67,"margin_stream":600,"value":520}],"stream_uplift_pct":33,"value_uplift_pct":41},"plan_vs_actual":{"plan_gwp":430000,"actual_gwp":410000,"gwp_gap":-20000,"gwp_gap_pct":-4.7,"plan_lr_pct":62.0,"actual_lr_pct":65.5,"lr_gap_pts":3.5,"plan_result":34400,"actual_result":18450,"shortfall":-15950,"volume_effect":-1600,"loss_ratio_effect":-14350},"noise":{"policies_per_month":83.33,"expected":16.67,"sd":4.08,"upper_2sd":24.83,"upper_3sd":28.91,"high_month":25,"high_month_sds":2.04},"reinsurance":{"claim":2500000,"retention":1000000,"limit":1000000,"recovery":1000000,"net":1500000,"above_layer":500000},"book_check":{"exact_claims":3114000.0}},"tiny_more":{"channels":{"direct":{"name":"Direct (web and phone)","quotes":10000,"sales":700,"invited":4250,"renewed":3570,"cost_per_sale":90,"conversion_pct":7.0,"retention_pct":84.0,"acquisition_total":63000},"pcw":{"name":"Price-comparison sites","quotes":60000,"sales":1400,"invited":4250,"renewed":3230,"cost_per_sale":55,"conversion_pct":2.33,"retention_pct":76.0,"acquisition_total":77000},"order":["direct","pcw"]},"covers":{"total":3114000,"rows":[{"key":"accidental_damage","name":"Accidental damage","share_pct":40,"claims":1245600},{"key":"tp_property","name":"Third-party property damage","share_pct":25,"claims":778500},{"key":"tp_injury","name":"Third-party bodily injury","share_pct":25,"claims":778500},{"key":"theft","name":"Theft","share_pct":5,"claims":155700},{"key":"windscreen","name":"Windscreen","share_pct":5,"claims":155700}]}},"lab":{"mi":{"months":[{"month":1,"claims":14,"sds":-0.65,"status":"green"},{"month":2,"claims":19,"sds":0.57,"status":"green"},{"month":3,"claims":17,"sds":0.08,"status":"green"},{"month":4,"claims":12,"sds":-1.14,"status":"green"},{"month":5,"claims":21,"sds":1.06,"status":"green"},{"month":6,"claims":16,"sds":-0.16,"status":"green"},{"month":7,"claims":25,"sds":2.04,"status":"amber"},{"month":8,"claims":15,"sds":-0.41,"status":"green"},{"month":9,"claims":18,"sds":0.33,"status":"green"},{"month":10,"claims":13,"sds":-0.9,"status":"green"},{"month":11,"claims":30,"sds":3.27,"status":"red"},{"month":12,"claims":17,"sds":0.08,"status":"green"}],"expected":16.67,"sd":4.08,"upper_2sd":24.83,"upper_3sd":28.91,"lower_2sd":8.51},"bridge":{"gwp0":5150000,"gwp_mixed":5750000,"gwp1":6210000,"pif0":8500,"pif1":9000,"change":1060000,"volume":302941,"mix":297059,"rate":460000},"action":{"new_before":900,"renewals":2100,"factor":0.864,"new_after":778,"loss_cost":340,"before":{"pif":3000,"premium":550,"gwp":1650000,"claims":1020000,"costs":495000,"left":135000,"loss_ratio_pct":61.8},"after":{"pif":2878,"premium":577.5,"gwp":1662045,"claims":978520,"costs":498614,"left":184911,"loss_ratio_pct":58.9},"left_change":49911},"plan":{"pif":8900,"avg_premium":654.35,"loss_cost":402.99,"gwp":5823715,"claims":3586611,"costs":1747115,"result":489989,"loss_ratio_pct":61.6,"avg_now":605.88,"loss_cost_now":366.35}},"ep01":{"segments":[{"key":"young","name":"Young drivers","premium":1200000,"costs":360000,"claims":800000,"left":40000,"left_per_100":3.3},{"key":"mature","name":"Mature drivers","premium":1800000,"costs":540000,"claims":1024000,"left":236000,"left_per_100":13.1},{"key":"families","name":"Families","premium":1650000,"costs":495000,"claims":1020000,"left":135000,"left_per_100":8.2},{"key":"prestige","name":"Prestige cars","premium":500000,"costs":150000,"claims":270000,"left":80000,"left_per_100":16.0}],"book_costs":1545000,"book_left":491000,"book_left_per_100":9.5,"closest_to_loss":"young","earns_most":"mature"},"ep02":{"written_earned":{"gwp":5150000,"earned_in_year":2575000,"unearned_year_end":2575000,"steady_from_last_year":2575000,"steady_earned":5150000,"policy_premium":1200,"july_earned":600,"july_unearned":600,"april_months":9,"april_earned":900},"first_year":{"claims":1557000,"lr_on_written_pct":30.2,"lr_on_earned_pct":60.5},"claims_split":{"total":3114000,"paid":1800000,"case_reserves":800000,"ibnr":514000,"large":300000,"catastrophe":150000,"attritional":2664000},"pnl":{"premium":5150000,"claims":3114000,"commission":618000,"other_expenses":927000,"costs":1545000,"result":491000,"loss_ratio_pct":60.5,"commission_ratio_pct":12.0,"expense_ratio_pct":18.0,"combined_ratio_pct":90.5,"commission_pct":12,"other_expense_pct":18},"per_policy":{"policies":8500,"avg_premium":605.88,"claim_count":865,"avg_claim":3600,"loss_cost":366.35,"loss_ratio_pct":60.5},"mix":{"rows":[{"key":"young","name":"Young drivers","premium":1200000,"share_pct":23.3,"combined_ratio_pct":96.7},{"key":"mature","name":"Mature drivers","premium":1800000,"share_pct":35.0,"combined_ratio_pct":86.9},{"key":"families","name":"Families","premium":1650000,"share_pct":32.0,"combined_ratio_pct":91.8},{"key":"prestige","name":"Prestige cars","premium":500000,"share_pct":9.7,"combined_ratio_pct":84.0}],"weighted_combined_pct":90.5},"years":{"premium":5150000,"last_booked":3050000,"last_lr_pct":59.2,"last_restated":2900000,"last_restated_lr_pct":56.3,"release":150000,"this_ay_claims":3114000,"this_ay_lr_pct":60.5,"calendar_claims":2964000,"calendar_lr_pct":57.6,"calendar_change_pts":-1.6,"ay_change_pts":1.3,"calendar_combined_pct":87.6,"calendar_result":641000},"gross_net":{"gross_premium":5150000,"reinsurance_premium":150000,"net_premium":5000000,"gross_claims":3114000,"reinsurer_pays":50000,"net_claims":3064000,"net_lr_pct":61.3,"costs":1545000,"gross_result":491000,"net_result":391000,"reinsurance_cost":100000}},"ep05":{"like_for_like":{"before":1200,"factor":1.08,"after":1296.0},"walk":{"before":605.88,"mix_factor":1.05448,"mix_pct":5.45,"after_mix":638.89,"risk_factor":1.0,"after_risk":638.89,"rate_factor":1.08,"rate_pct":8.0,"after":690.0,"combined_factor":1.13884,"combined_pct":13.88,"check_factor":1.13884,"added_wrongly_pct":13.45},"earned":{"written_pct":8.0,"year1_share_pct":50,"year1_pct":4.0,"year2_pct":8.0,"months":[{"month":1,"written_pct":8.0,"earned_pct":0.33},{"month":2,"written_pct":8.0,"earned_pct":1.0},{"month":3,"written_pct":8.0,"earned_pct":1.67},{"month":4,"written_pct":8.0,"earned_pct":2.33},{"month":5,"written_pct":8.0,"earned_pct":3.0},{"month":6,"written_pct":8.0,"earned_pct":3.67},{"month":7,"written_pct":8.0,"earned_pct":4.33},{"month":8,"written_pct":8.0,"earned_pct":5.0},{"month":9,"written_pct":8.0,"earned_pct":5.67},{"month":10,"written_pct":8.0,"earned_pct":6.33},{"month":11,"written_pct":8.0,"earned_pct":7.0},{"month":12,"written_pct":8.0,"earned_pct":7.67},{"month":13,"written_pct":8.0,"earned_pct":8.0},{"month":14,"written_pct":8.0,"earned_pct":8.0},{"month":15,"written_pct":8.0,"earned_pct":8.0},{"month":16,"written_pct":8.0,"earned_pct":8.0},{"month":17,"written_pct":8.0,"earned_pct":8.0},{"month":18,"written_pct":8.0,"earned_pct":8.0},{"month":19,"written_pct":8.0,"earned_pct":8.0},{"month":20,"written_pct":8.0,"earned_pct":8.0},{"month":21,"written_pct":8.0,"earned_pct":8.0},{"month":22,"written_pct":8.0,"earned_pct":8.0},{"month":23,"written_pct":8.0,"earned_pct":8.0},{"month":24,"written_pct":8.0,"earned_pct":8.0}],"year1_monthly_average_pct":4.0},"squeeze":{"rows":[{"year":0,"premium":100.0,"claims":60.5,"costs":30.0,"outgo":90.5,"margin":9.5,"inflation_factor":1.0,"loss_ratio_pct":60.5},{"year":1,"premium":104.0,"claims":66.6,"costs":31.2,"outgo":97.8,"margin":6.2,"inflation_factor":1.1,"loss_ratio_pct":64.0},{"year":2,"premium":108.0,"claims":73.2,"costs":32.4,"outgo":105.6,"margin":2.4,"inflation_factor":1.21,"loss_ratio_pct":67.8}],"inflation_pct":10.0,"rate_needed_pct":10.0,"gap_factor":1.0185,"gap_pct":1.85,"lr1_pct":64.0,"lr2_pct":67.8,"two_year_factor":1.21},"slider":{"rows":[{"rate_pct":0,"premium":100,"lr2_pct":73.2},{"rate_pct":1,"premium":101,"lr2_pct":72.5},{"rate_pct":2,"premium":102,"lr2_pct":71.8},{"rate_pct":3,"premium":103,"lr2_pct":71.1},{"rate_pct":4,"premium":104,"lr2_pct":70.4},{"rate_pct":5,"premium":105,"lr2_pct":69.7},{"rate_pct":6,"premium":106,"lr2_pct":69.1},{"rate_pct":7,"premium":107,"lr2_pct":68.4},{"rate_pct":8,"premium":108,"lr2_pct":67.8},{"rate_pct":9,"premium":109,"lr2_pct":67.2},{"rate_pct":10,"premium":110,"lr2_pct":66.5},{"rate_pct":11,"premium":111,"lr2_pct":65.9},{"rate_pct":12,"premium":112,"lr2_pct":65.4},{"rate_pct":13,"premium":113,"lr2_pct":64.8},{"rate_pct":14,"premium":114,"lr2_pct":64.2},{"rate_pct":15,"premium":115,"lr2_pct":63.7},{"rate_pct":16,"premium":116,"lr2_pct":63.1},{"rate_pct":17,"premium":117,"lr2_pct":62.6},{"rate_pct":18,"premium":118,"lr2_pct":62.0},{"rate_pct":19,"premium":119,"lr2_pct":61.5},{"rate_pct":20,"premium":120,"lr2_pct":61.0},{"rate_pct":21,"premium":121,"lr2_pct":60.5},{"rate_pct":22,"premium":122,"lr2_pct":60.0}],"claims":73.2,"two_year_factor":1.21,"hold_rate_pct":21},"renewals":{"bands":[{"change_pct":0,"customers":425},{"change_pct":4,"customers":1700},{"change_pct":8,"customers":4250},{"change_pct":12,"customers":1700},{"change_pct":16,"customers":425}],"total":8500,"average_pct":8.0},"check":{"intended_pct":8.0,"rows":[{"key":"young","name":"Young drivers","premium":1200000,"share_pct":23.3,"achieved_if_missed_pct":6.14},{"key":"mature","name":"Mature drivers","premium":1800000,"share_pct":35.0,"achieved_if_missed_pct":5.2},{"key":"families","name":"Families","premium":1650000,"share_pct":32.0,"achieved_if_missed_pct":5.44},{"key":"prestige","name":"Prestige cars","premium":500000,"share_pct":9.7,"achieved_if_missed_pct":7.22}],"missed":"young","achieved_pct":6.14}},"ep08":{"matching":{"premium":1200,"loss_cost":800,"costs":360,"margin":40,"margin_pct":3.33,"elasticity":-3,"base_conversion_pct":3.0,"match_conversion_pct":3.5,"keep_share_pct":70,"hold":{"price":1200,"costs":360,"margin":40,"sales":100,"total_margin":4000,"loss_ratio_pct":66.7,"combined_ratio_pct":96.7},"match":{"cut_pct":5.0,"price":1140,"costs":342,"margin":-2,"given_up":42,"factor":1.166,"sales":116.6,"loss_ratio_pct":70.2,"combined_ratio_pct":100.2,"total_margin":-233,"breakeven_sales":null,"breakeven_gain_pct":null,"predicted_gain_pct":16.6},"half":{"cut_pct":2.5,"price":1170,"costs":351,"margin":19,"given_up":21,"factor":1.079,"sales":107.9,"loss_ratio_pct":68.4,"combined_ratio_pct":98.4,"total_margin":2050,"breakeven_sales":210.5,"breakeven_gain_pct":110.5,"predicted_gain_pct":7.9}},"ranking":{"rows":[{"key":"us","name":"Us","before":1200,"after":1200},{"key":"a","name":"Rival A","before":1220,"after":1159},{"key":"b","name":"Rival B","before":1185,"after":1185},{"key":"c","name":"Rival C","before":1260,"after":1260},{"key":"d","name":"Rival D","before":1310,"after":1310}],"cutter":"a","cutter_after":1159,"rank_before":2,"rank_after":3,"rank_half":2,"rank_match":1},"steps":[{"cut_pct":0.0,"price":1200,"margin":40,"factor":1.0,"sales":100.0,"total_margin":4000,"rank":3},{"cut_pct":0.5,"price":1194,"margin":36,"factor":1.015,"sales":101.5,"total_margin":3654,"rank":3},{"cut_pct":1.0,"price":1188,"margin":32,"factor":1.031,"sales":103.1,"total_margin":3299,"rank":3},{"cut_pct":1.5,"price":1182,"margin":27,"factor":1.046,"sales":104.6,"total_margin":2824,"rank":2},{"cut_pct":2.0,"price":1176,"margin":23,"factor":1.062,"sales":106.2,"total_margin":2443,"rank":2},{"cut_pct":2.5,"price":1170,"margin":19,"factor":1.079,"sales":107.9,"total_margin":2050,"rank":2},{"cut_pct":3.0,"price":1164,"margin":15,"factor":1.096,"sales":109.6,"total_margin":1644,"rank":2},{"cut_pct":3.5,"price":1158,"margin":11,"factor":1.113,"sales":111.3,"total_margin":1224,"rank":1},{"cut_pct":4.0,"price":1152,"margin":6,"factor":1.13,"sales":113.0,"total_margin":678,"rank":1},{"cut_pct":4.5,"price":1146,"margin":2,"factor":1.148,"sales":114.8,"total_margin":230,"rank":1},{"cut_pct":5.0,"price":1140,"margin":-2,"factor":1.166,"sales":116.6,"total_margin":-233,"rank":1}],"position":{"rows":[{"key":"young","name":"Young drivers","ours":1200,"market":1150,"index":104.3,"gap_pct":4.3},{"key":"mature","name":"Mature drivers","ours":450,"market":465,"index":96.8,"gap_pct":-3.2},{"key":"families","name":"Families","ours":550,"market":540,"index":101.9,"gap_pct":1.9},{"key":"prestige","name":"Prestige cars","ours":1000,"market":1050,"index":95.2,"gap_pct":-4.8}],"book_premium":5150000},"shares":{"our_premium":5150000,"market_premium":515000000,"market_share_pct":1.0,"our_quotes":60000,"site_searches":1200000,"quote_share_pct":5.0},"market_index":{"months":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug"],"values":[100.0,100.4,100.9,101.1,100.8,100.6,98.2,97.5],"start":100.0,"peak":101.1,"latest":97.5,"fall_from_june_pct":-3.1}},"ep11":{"impact":{"rate_pct":5,"nb_factor":0.864,"ren_factor":0.952,"new_before":200,"renewals_before":800,"new_after":173,"renewals_after":762,"policies":935,"policies_change":-65,"policies_change_pct":-6.5,"premium":1260.0,"gwp":1178100,"gwp_change":-21900,"gwp_change_pct":-1.8,"costs":353430,"claims":748000,"loss_ratio_pct":63.5,"result":76670,"base":{"rate_pct":0,"nb_factor":1.0,"ren_factor":1.0,"new_before":200,"renewals_before":800,"new_after":200,"renewals_after":800,"policies":1000,"policies_change":0,"policies_change_pct":0.0,"premium":1200.0,"gwp":1200000,"gwp_change":0,"gwp_change_pct":0.0,"costs":360000,"claims":800000,"loss_ratio_pct":66.7,"result":40000},"loss_cost":800,"nb_elasticity":-3,"renewal_elasticity":-1,"retention_pct":80.0,"nb_change_pct":-13.5,"lr_change_pts":-3.2,"result_change":36670,"claims_change":-52000,"book_gwp_after":5128100,"book_claims_after":3062000,"book_lr_before_pct":60.5,"book_lr_after_pct":59.7},"panel":[{"rate_pct":-5,"nb_factor":1.166,"ren_factor":1.053,"new_before":200,"renewals_before":800,"new_after":233,"renewals_after":842,"policies":1075,"policies_change":75,"policies_change_pct":7.5,"premium":1140.0,"gwp":1225500,"gwp_change":25500,"gwp_change_pct":2.1,"costs":367650,"claims":860000,"loss_ratio_pct":70.2,"result":-2150},{"rate_pct":-4,"nb_factor":1.13,"ren_factor":1.042,"new_before":200,"renewals_before":800,"new_after":226,"renewals_after":834,"policies":1060,"policies_change":60,"policies_change_pct":6.0,"premium":1152.0,"gwp":1221120,"gwp_change":21120,"gwp_change_pct":1.8,"costs":366336,"claims":848000,"loss_ratio_pct":69.4,"result":6784},{"rate_pct":-3,"nb_factor":1.096,"ren_factor":1.031,"new_before":200,"renewals_before":800,"new_after":219,"renewals_after":825,"policies":1044,"policies_change":44,"policies_change_pct":4.4,"premium":1164.0,"gwp":1215216,"gwp_change":15216,"gwp_change_pct":1.3,"costs":364565,"claims":835200,"loss_ratio_pct":68.7,"result":15451},{"rate_pct":-2,"nb_factor":1.062,"ren_factor":1.02,"new_before":200,"renewals_before":800,"new_after":212,"renewals_after":816,"policies":1028,"policies_change":28,"policies_change_pct":2.8,"premium":1176.0,"gwp":1208928,"gwp_change":8928,"gwp_change_pct":0.7,"costs":362678,"claims":822400,"loss_ratio_pct":68.0,"result":23850},{"rate_pct":-1,"nb_factor":1.031,"ren_factor":1.01,"new_before":200,"renewals_before":800,"new_after":206,"renewals_after":808,"policies":1014,"policies_change":14,"policies_change_pct":1.4,"premium":1188.0,"gwp":1204632,"gwp_change":4632,"gwp_change_pct":0.4,"costs":361390,"claims":811200,"loss_ratio_pct":67.3,"result":32042},{"rate_pct":0,"nb_factor":1.0,"ren_factor":1.0,"new_before":200,"renewals_before":800,"new_after":200,"renewals_after":800,"policies":1000,"policies_change":0,"policies_change_pct":0.0,"premium":1200.0,"gwp":1200000,"gwp_change":0,"gwp_change_pct":0.0,"costs":360000,"claims":800000,"loss_ratio_pct":66.7,"result":40000},{"rate_pct":1,"nb_factor":0.971,"ren_factor":0.99,"new_before":200,"renewals_before":800,"new_after":194,"renewals_after":792,"policies":986,"policies_change":-14,"policies_change_pct":-1.4,"premium":1212.0,"gwp":1195032,"gwp_change":-4968,"gwp_change_pct":-0.4,"costs":358510,"claims":788800,"loss_ratio_pct":66.0,"result":47722},{"rate_pct":2,"nb_factor":0.942,"ren_factor":0.98,"new_before":200,"renewals_before":800,"new_after":188,"renewals_after":784,"policies":972,"policies_change":-28,"policies_change_pct":-2.8,"premium":1224.0,"gwp":1189728,"gwp_change":-10272,"gwp_change_pct":-0.9,"costs":356918,"claims":777600,"loss_ratio_pct":65.4,"result":55210},{"rate_pct":3,"nb_factor":0.915,"ren_factor":0.971,"new_before":200,"renewals_before":800,"new_after":183,"renewals_after":777,"policies":960,"policies_change":-40,"policies_change_pct":-4.0,"premium":1236.0,"gwp":1186560,"gwp_change":-13440,"gwp_change_pct":-1.1,"costs":355968,"claims":768000,"loss_ratio_pct":64.7,"result":62592},{"rate_pct":4,"nb_factor":0.889,"ren_factor":0.962,"new_before":200,"renewals_before":800,"new_after":178,"renewals_after":770,"policies":948,"policies_change":-52,"policies_change_pct":-5.2,"premium":1248.0,"gwp":1183104,"gwp_change":-16896,"gwp_change_pct":-1.4,"costs":354931,"claims":758400,"loss_ratio_pct":64.1,"result":69773},{"rate_pct":5,"nb_factor":0.864,"ren_factor":0.952,"new_before":200,"renewals_before":800,"new_after":173,"renewals_after":762,"policies":935,"policies_change":-65,"policies_change_pct":-6.5,"premium":1260.0,"gwp":1178100,"gwp_change":-21900,"gwp_change_pct":-1.8,"costs":353430,"claims":748000,"loss_ratio_pct":63.5,"result":76670},{"rate_pct":6,"nb_factor":0.84,"ren_factor":0.943,"new_before":200,"renewals_before":800,"new_after":168,"renewals_after":754,"policies":922,"policies_change":-78,"policies_change_pct":-7.8,"premium":1272.0,"gwp":1172784,"gwp_change":-27216,"gwp_change_pct":-2.3,"costs":351835,"claims":737600,"loss_ratio_pct":62.9,"result":83349},{"rate_pct":7,"nb_factor":0.816,"ren_factor":0.935,"new_before":200,"renewals_before":800,"new_after":163,"renewals_after":748,"policies":911,"policies_change":-89,"policies_change_pct":-8.9,"premium":1284.0,"gwp":1169724,"gwp_change":-30276,"gwp_change_pct":-2.5,"costs":350917,"claims":728800,"loss_ratio_pct":62.3,"result":90007},{"rate_pct":8,"nb_factor":0.794,"ren_factor":0.926,"new_before":200,"renewals_before":800,"new_after":159,"renewals_after":741,"policies":900,"policies_change":-100,"policies_change_pct":-10.0,"premium":1296.0,"gwp":1166400,"gwp_change":-33600,"gwp_change_pct":-2.8,"costs":349920,"claims":720000,"loss_ratio_pct":61.7,"result":96480},{"rate_pct":9,"nb_factor":0.772,"ren_factor":0.917,"new_before":200,"renewals_before":800,"new_after":154,"renewals_after":734,"policies":888,"policies_change":-112,"policies_change_pct":-11.2,"premium":1308.0,"gwp":1161504,"gwp_change":-38496,"gwp_change_pct":-3.2,"costs":348451,"claims":710400,"loss_ratio_pct":61.2,"result":102653},{"rate_pct":10,"nb_factor":0.751,"ren_factor":0.909,"new_before":200,"renewals_before":800,"new_after":150,"renewals_after":727,"policies":877,"policies_change":-123,"policies_change_pct":-12.3,"premium":1320.0,"gwp":1157640,"gwp_change":-42360,"gwp_change_pct":-3.5,"costs":347292,"claims":701600,"loss_ratio_pct":60.6,"result":108748}],"small_test":{"n":4000,"control_sales":120,"treated_sales":104,"control_pct":3.0,"treated_pct":2.6,"gap_pts":0.4,"control_se":0.27,"treated_se":0.25,"se":0.37,"ses":1.1,"significant":false},"big_test":{"n":20000,"control_sales":600,"treated_sales":518,"control_pct":3.0,"treated_pct":2.59,"gap_pts":0.41,"control_se":0.12,"treated_se":0.11,"se":0.16,"ses":2.6,"significant":true},"predicted_conversion_pct":2.59,"noise_sds":2.04,"slip":{"intended_factor":1.05,"keyed_factor":1.5,"expected_factor":0.864,"new_before":200,"expected_new":173,"expected_change_pct":-13.5,"keyed_nb_factor":0.296,"seen_new":59,"seen_change_pct":-70.5},"above_plan":{"plan_lr_pct":60.5,"actual_lr_pct":64.5,"gap_pts":4.0,"young_pts":3.1,"other_pts":0.9,"young_freq_before":0.2,"young_freq_now":0.24,"young_cost_before":800,"young_cost_now":960,"young_lr_now_pct":80.0,"young_extra":160000,"other_extra":46000,"gwp":5150000}},"ep14":{"claims":{"rows":[{"claim":1400000,"recovery":400000,"net":1000000},{"claim":600000,"recovery":0,"net":600000}],"total_claims":2000000,"total_recovery":400000,"total_net":1600000},"tower":{"second_retention":2000000,"second_limit":3000000,"second_recovery":500000,"total_recovery":1500000,"net":1000000},"ppo":{"lump_sum":1000000,"yearly":50000,"years":30,"payments":1500000,"total":2500000},"quota_share":{"share_pct":30,"commission_pct":30,"gross_premium":5150000,"gross_claims":3114000,"gross_costs":1545000,"gross_result":491000,"ceded_premium":1545000,"ceded_claims":934200,"commission":463500,"net_premium":3605000,"net_claims":2179800,"net_costs":1081500,"net_result":343700,"ceded_result":147300,"kept_pct":70},"xl_cost":{"price":103000,"price_pct":2.0,"expected_recoveries":60000,"net_cost":43000,"net_cost_pct":0.8,"gross_result":491000,"net_result":448000},"capital":{"before":{"rows":[{"key":"young","name":"Young drivers","premium":1200000,"per_100":60,"capital":720000},{"key":"mature","name":"Mature drivers","premium":1800000,"per_100":35,"capital":630000},{"key":"families","name":"Families","premium":1650000,"per_100":35,"capital":577500},{"key":"prestige","name":"Prestige cars","premium":500000,"per_100":35,"capital":175000}],"capital":2102500,"result":491000,"premium":5150000,"roc_pct":23.4},"after":{"rows":[{"key":"young","name":"Young drivers","premium":1800000,"per_100":60,"capital":1080000},{"key":"mature","name":"Mature drivers","premium":1800000,"per_100":35,"capital":630000},{"key":"families","name":"Families","premium":1650000,"per_100":35,"capital":577500},{"key":"prestige","name":"Prestige cars","premium":500000,"per_100":35,"capital":175000}],"capital":2462500,"result":511000,"premium":5750000,"roc_pct":20.8},"young_pif_after":1500,"result_change":20000,"capital_change":360000},"hail":{"damage_pct":10,"avg_claim":2500,"cover_retention":250000,"cover_limit":250000,"region_limit_pct":25,"event_limit":300000,"claim_limit":1500000,"extra_pif":1000,"now":{"region_pif":2000,"book_pif":8500,"share_pct":23.5,"claims":200,"gross":500000,"recovery":250000,"net":250000},"grown":{"region_pif":3000,"book_pif":9500,"share_pct":31.6,"claims":300,"gross":750000,"recovery":250000,"net":500000}},"retention_offer":{"retention":1500000,"limit":500000,"price":63000,"old_price":103000,"saving":40000,"expected_recoveries":30000,"old_expected_recoveries":60000,"extra_expected_kept":30000,"average_gain":10000,"big_recovery":500000,"big_net":2000000,"big_extra_kept":500000,"bad_year_change":-460000}}});
+const bibleFigures = Object.freeze({"as_of":"2026-12","tiny_book":{"expense_ratio_pct":30.0,"segments":{"young":{"name":"Young drivers","pif":1000,"premium":1200,"frequency":0.2,"severity":4000,"loss_cost":800,"gwp":1200000,"claims":800000,"claim_count":200,"loss_ratio_pct":66.7,"combined_ratio_pct":96.7},"mature":{"name":"Mature drivers","pif":4000,"premium":450,"frequency":0.08,"severity":3200,"loss_cost":256,"gwp":1800000,"claims":1024000,"claim_count":320,"loss_ratio_pct":56.9,"combined_ratio_pct":86.9},"families":{"name":"Families","pif":3000,"premium":550,"frequency":0.1,"severity":3400,"loss_cost":340,"gwp":1650000,"claims":1020000,"claim_count":300,"loss_ratio_pct":61.8,"combined_ratio_pct":91.8},"prestige":{"name":"Prestige cars","pif":500,"premium":1000,"frequency":0.09,"severity":6000,"loss_cost":540,"gwp":500000,"claims":270000,"claim_count":45,"loss_ratio_pct":54.0,"combined_ratio_pct":84.0}},"segment_order":["young","mature","families","prestige"],"book":{"pif":8500,"gwp":5150000,"claims":3114000,"claim_count":865,"avg_premium":605.88,"frequency":0.1018,"loss_ratio_pct":60.5,"expense_ratio_pct":30.0,"combined_ratio_pct":90.5,"underwriting_result":491000}},"scenarios":{"mix_shift":{"young_pif_after":1500,"before":{"pif":8500,"gwp":5150000,"claims":3114000,"claim_count":865,"avg_premium":605.88,"frequency":0.1018,"loss_ratio_pct":60.5,"expense_ratio_pct":30.0,"combined_ratio_pct":90.5,"underwriting_result":491000},"after":{"pif":9000,"gwp":5750000,"claims":3514000,"claim_count":965,"avg_premium":638.89,"frequency":0.1072,"loss_ratio_pct":61.1,"expense_ratio_pct":30.0,"combined_ratio_pct":91.1,"underwriting_result":511000},"avg_premium_factor":1.05448,"avg_premium_change_pct":5.45},"price_walk":{"rate_pct":8.0,"rate_factor":1.08,"mix_factor":1.05448,"mix_pct":5.45,"combined_factor":1.13884,"combined_pct":13.88,"added_wrongly_pct":13.45,"avg_before":605.88,"avg_after":690.0},"earned_rate":{"written_pct":8.0,"year1_share":0.5,"year1_pct":4.0,"year2_pct":8.0},"rate_adequacy":{"inflation_pct":10.0,"lr0_pct":60.5,"earned_factor_y1":1.04,"inflation_factor":1.1,"lr1_pct":64.0,"lr2_pct":67.8,"rate_needed_pct":10.0,"gap_pct":1.85},"funnel":{"quotes":70000,"sales":2100,"invited":8500,"renewed":6800,"conversion_pct":3.0,"retention_pct":80.0,"lapse_pct":20.0,"pif_next":8900,"pif_change_pct":4.7,"standstill_sales":1700,"standstill_conversion_pct":2.4},"elasticity":{"elasticity":-3,"base_conversion_pct":3.0,"moves":[{"price_change_pct":-5,"factor":1.166,"conversion_pct":3.5},{"price_change_pct":5,"factor":0.864,"conversion_pct":2.59}]},"customer_value":{"premium":500,"loss_ratio_pct":62,"expense_ratio_pct":20,"acquisition_cost":80,"margin":90,"cases":[{"retention_pct":80,"expected_years":5.0,"margin_stream":450,"value":370},{"retention_pct":85,"expected_years":6.67,"margin_stream":600,"value":520}],"stream_uplift_pct":33,"value_uplift_pct":41},"plan_vs_actual":{"plan_gwp":430000,"actual_gwp":410000,"gwp_gap":-20000,"gwp_gap_pct":-4.7,"plan_lr_pct":62.0,"actual_lr_pct":65.5,"lr_gap_pts":3.5,"plan_result":34400,"actual_result":18450,"shortfall":-15950,"volume_effect":-1600,"loss_ratio_effect":-14350},"noise":{"policies_per_month":83.33,"expected":16.67,"sd":4.08,"upper_2sd":24.83,"upper_3sd":28.91,"high_month":25,"high_month_sds":2.04},"reinsurance":{"claim":2500000,"retention":1000000,"limit":1000000,"recovery":1000000,"net":1500000,"above_layer":500000},"book_check":{"exact_claims":3114000.0}},"tiny_more":{"channels":{"direct":{"name":"Direct (web and phone)","quotes":10000,"sales":700,"invited":4250,"renewed":3570,"cost_per_sale":90,"conversion_pct":7.0,"retention_pct":84.0,"acquisition_total":63000},"pcw":{"name":"Price-comparison sites","quotes":60000,"sales":1400,"invited":4250,"renewed":3230,"cost_per_sale":55,"conversion_pct":2.33,"retention_pct":76.0,"acquisition_total":77000},"order":["direct","pcw"]},"covers":{"total":3114000,"rows":[{"key":"accidental_damage","name":"Accidental damage","share_pct":40,"claims":1245600},{"key":"tp_property","name":"Third-party property damage","share_pct":25,"claims":778500},{"key":"tp_injury","name":"Third-party bodily injury","share_pct":25,"claims":778500},{"key":"theft","name":"Theft","share_pct":5,"claims":155700},{"key":"windscreen","name":"Windscreen","share_pct":5,"claims":155700}]}},"lab":{"mi":{"months":[{"month":1,"claims":14,"sds":-0.65,"status":"green"},{"month":2,"claims":19,"sds":0.57,"status":"green"},{"month":3,"claims":17,"sds":0.08,"status":"green"},{"month":4,"claims":12,"sds":-1.14,"status":"green"},{"month":5,"claims":21,"sds":1.06,"status":"green"},{"month":6,"claims":16,"sds":-0.16,"status":"green"},{"month":7,"claims":25,"sds":2.04,"status":"amber"},{"month":8,"claims":15,"sds":-0.41,"status":"green"},{"month":9,"claims":18,"sds":0.33,"status":"green"},{"month":10,"claims":13,"sds":-0.9,"status":"green"},{"month":11,"claims":30,"sds":3.27,"status":"red"},{"month":12,"claims":17,"sds":0.08,"status":"green"}],"expected":16.67,"sd":4.08,"upper_2sd":24.83,"upper_3sd":28.91,"lower_2sd":8.51},"bridge":{"gwp0":5150000,"gwp_mixed":5750000,"gwp1":6210000,"pif0":8500,"pif1":9000,"change":1060000,"volume":302941,"mix":297059,"rate":460000},"action":{"new_before":900,"renewals":2100,"factor":0.864,"new_after":778,"loss_cost":340,"before":{"pif":3000,"premium":550,"gwp":1650000,"claims":1020000,"costs":495000,"left":135000,"loss_ratio_pct":61.8},"after":{"pif":2878,"premium":577.5,"gwp":1662045,"claims":978520,"costs":498614,"left":184911,"loss_ratio_pct":58.9},"left_change":49911},"plan":{"pif":8900,"avg_premium":654.35,"loss_cost":402.99,"gwp":5823715,"claims":3586611,"costs":1747115,"result":489989,"loss_ratio_pct":61.6,"avg_now":605.88,"loss_cost_now":366.35}},"capstone":{"april":{"pcw_sales_normal":27,"pcw_sales_week":4,"direct_sales_normal":13},"june":{"severity_pct":7,"ad_share_pct":40,"lr_effect_pts":1.7,"lr_before":60.5,"lr_after":62.2},"august":{"cut_pct":5,"young_lr":66.7,"match_lr":70.2,"match_cr":100.2,"young_cr":96.7},"october":{"count":26,"november":17,"expected":16.67,"sd":4.08,"sds":2.29},"q3":{"release":120000,"gwp":5150000,"release_pts":2.3,"accident_lr":64.0,"calendar_lr":61.7},"december":{"inflation_pct":10.0,"rate_needed_pct":10.0,"rate_taken_pct":8.0,"gap_pct":1.85,"lr2_pct":67.8}},"ep01":{"segments":[{"key":"young","name":"Young drivers","premium":1200000,"costs":360000,"claims":800000,"left":40000,"left_per_100":3.3},{"key":"mature","name":"Mature drivers","premium":1800000,"costs":540000,"claims":1024000,"left":236000,"left_per_100":13.1},{"key":"families","name":"Families","premium":1650000,"costs":495000,"claims":1020000,"left":135000,"left_per_100":8.2},{"key":"prestige","name":"Prestige cars","premium":500000,"costs":150000,"claims":270000,"left":80000,"left_per_100":16.0}],"book_costs":1545000,"book_left":491000,"book_left_per_100":9.5,"closest_to_loss":"young","earns_most":"mature"},"ep02":{"written_earned":{"gwp":5150000,"earned_in_year":2575000,"unearned_year_end":2575000,"steady_from_last_year":2575000,"steady_earned":5150000,"policy_premium":1200,"july_earned":600,"july_unearned":600,"april_months":9,"april_earned":900},"first_year":{"claims":1557000,"lr_on_written_pct":30.2,"lr_on_earned_pct":60.5},"claims_split":{"total":3114000,"paid":1800000,"case_reserves":800000,"ibnr":514000,"large":300000,"catastrophe":150000,"attritional":2664000},"pnl":{"premium":5150000,"claims":3114000,"commission":618000,"other_expenses":927000,"costs":1545000,"result":491000,"loss_ratio_pct":60.5,"commission_ratio_pct":12.0,"expense_ratio_pct":18.0,"combined_ratio_pct":90.5,"commission_pct":12,"other_expense_pct":18},"per_policy":{"policies":8500,"avg_premium":605.88,"claim_count":865,"avg_claim":3600,"loss_cost":366.35,"loss_ratio_pct":60.5},"mix":{"rows":[{"key":"young","name":"Young drivers","premium":1200000,"share_pct":23.3,"combined_ratio_pct":96.7},{"key":"mature","name":"Mature drivers","premium":1800000,"share_pct":35.0,"combined_ratio_pct":86.9},{"key":"families","name":"Families","premium":1650000,"share_pct":32.0,"combined_ratio_pct":91.8},{"key":"prestige","name":"Prestige cars","premium":500000,"share_pct":9.7,"combined_ratio_pct":84.0}],"weighted_combined_pct":90.5},"years":{"premium":5150000,"last_booked":3050000,"last_lr_pct":59.2,"last_restated":2900000,"last_restated_lr_pct":56.3,"release":150000,"this_ay_claims":3114000,"this_ay_lr_pct":60.5,"calendar_claims":2964000,"calendar_lr_pct":57.6,"calendar_change_pts":-1.6,"ay_change_pts":1.3,"calendar_combined_pct":87.6,"release_pts":2.9,"calendar_result":641000},"gross_net":{"gross_premium":5150000,"reinsurance_premium":150000,"net_premium":5000000,"gross_claims":3114000,"reinsurer_pays":50000,"net_claims":3064000,"net_lr_pct":61.3,"costs":1545000,"gross_result":491000,"net_result":391000,"reinsurance_cost":100000}},"ep03":{"chart":{"expected":16.67,"sd":4.08,"policies_per_month":83.33,"upper_2sd":24.83,"upper_3sd":28.91,"lower_2sd":8.51,"lower_3sd":4.43,"two_sd":8.16,"three_sd":12.24,"high_month":25,"high_month_sds":2.04,"excess":8.33,"chance_one_in":30,"chance_pct":3.4,"year_chance_pct":34,"simulated":[17,14,20,15,18,13,16,22,15,19,12,17],"simulated_mean":16.5,"next_month":17,"next_month_sds":0.08,"months":["Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec","Jan","Feb","Mar"]},"small":{"policies":500,"policies_per_month":41.67,"frequency":0.09,"expected":3.75,"sd":1.94,"high_month":8,"high_month_sds":2.19},"dashboard":{"tiles":[{"key":"premium","label":"Written premium","value":416000,"plan":440000,"change_pct":-5.5,"rag":"amber"},{"key":"pif","label":"Policies in force","value":8500,"plan":8500,"change_pct":0.0,"rag":"green"},{"key":"new","label":"New policies","value":172,"plan":175,"change_pct":-1.7,"rag":"green"},{"key":"young","label":"Young-driver claims","value":25,"plan":16.67,"sds":2.04,"rag":"amber"},{"key":"prestige","label":"Prestige claims","value":4,"plan":3.75,"sds":0.13,"rag":"green"},{"key":"lr","label":"Loss ratio, year to date","value":61.0,"plan":60.5,"change_pts":0.5,"rag":"green"}],"tolerance_pct":3,"red_pct":6,"tolerance_pts":2,"red_pts":4,"plan_premium":440000,"mi_premium":416000,"finance_premium":429000,"gap":13000,"mi_change_pct":-5.5,"finance_change_pct":-2.5,"restated_rag":"green","january_premium":436000}},"ep05":{"like_for_like":{"before":1200,"factor":1.08,"after":1296.0},"walk":{"before":605.88,"mix_factor":1.05448,"mix_pct":5.45,"after_mix":638.89,"risk_factor":1.0,"after_risk":638.89,"rate_factor":1.08,"rate_pct":8.0,"after":690.0,"combined_factor":1.13884,"combined_pct":13.88,"check_factor":1.13884,"added_wrongly_pct":13.45},"earned":{"written_pct":8.0,"year1_share_pct":50,"year1_pct":4.0,"year2_pct":8.0,"months":[{"month":1,"written_pct":8.0,"earned_pct":0.33},{"month":2,"written_pct":8.0,"earned_pct":1.0},{"month":3,"written_pct":8.0,"earned_pct":1.67},{"month":4,"written_pct":8.0,"earned_pct":2.33},{"month":5,"written_pct":8.0,"earned_pct":3.0},{"month":6,"written_pct":8.0,"earned_pct":3.67},{"month":7,"written_pct":8.0,"earned_pct":4.33},{"month":8,"written_pct":8.0,"earned_pct":5.0},{"month":9,"written_pct":8.0,"earned_pct":5.67},{"month":10,"written_pct":8.0,"earned_pct":6.33},{"month":11,"written_pct":8.0,"earned_pct":7.0},{"month":12,"written_pct":8.0,"earned_pct":7.67},{"month":13,"written_pct":8.0,"earned_pct":8.0},{"month":14,"written_pct":8.0,"earned_pct":8.0},{"month":15,"written_pct":8.0,"earned_pct":8.0},{"month":16,"written_pct":8.0,"earned_pct":8.0},{"month":17,"written_pct":8.0,"earned_pct":8.0},{"month":18,"written_pct":8.0,"earned_pct":8.0},{"month":19,"written_pct":8.0,"earned_pct":8.0},{"month":20,"written_pct":8.0,"earned_pct":8.0},{"month":21,"written_pct":8.0,"earned_pct":8.0},{"month":22,"written_pct":8.0,"earned_pct":8.0},{"month":23,"written_pct":8.0,"earned_pct":8.0},{"month":24,"written_pct":8.0,"earned_pct":8.0}],"year1_monthly_average_pct":4.0},"squeeze":{"rows":[{"year":0,"premium":100.0,"claims":60.5,"costs":30.0,"outgo":90.5,"margin":9.5,"inflation_factor":1.0,"loss_ratio_pct":60.5},{"year":1,"premium":104.0,"claims":66.6,"costs":31.2,"outgo":97.8,"margin":6.2,"inflation_factor":1.1,"loss_ratio_pct":64.0},{"year":2,"premium":108.0,"claims":73.2,"costs":32.4,"outgo":105.6,"margin":2.4,"inflation_factor":1.21,"loss_ratio_pct":67.8}],"inflation_pct":10.0,"rate_needed_pct":10.0,"gap_factor":1.0185,"gap_pct":1.85,"lr1_pct":64.0,"lr2_pct":67.8,"two_year_factor":1.21},"slider":{"rows":[{"rate_pct":0,"premium":100,"lr2_pct":73.2},{"rate_pct":1,"premium":101,"lr2_pct":72.5},{"rate_pct":2,"premium":102,"lr2_pct":71.8},{"rate_pct":3,"premium":103,"lr2_pct":71.1},{"rate_pct":4,"premium":104,"lr2_pct":70.4},{"rate_pct":5,"premium":105,"lr2_pct":69.7},{"rate_pct":6,"premium":106,"lr2_pct":69.1},{"rate_pct":7,"premium":107,"lr2_pct":68.4},{"rate_pct":8,"premium":108,"lr2_pct":67.8},{"rate_pct":9,"premium":109,"lr2_pct":67.2},{"rate_pct":10,"premium":110,"lr2_pct":66.5},{"rate_pct":11,"premium":111,"lr2_pct":65.9},{"rate_pct":12,"premium":112,"lr2_pct":65.4},{"rate_pct":13,"premium":113,"lr2_pct":64.8},{"rate_pct":14,"premium":114,"lr2_pct":64.2},{"rate_pct":15,"premium":115,"lr2_pct":63.7},{"rate_pct":16,"premium":116,"lr2_pct":63.1},{"rate_pct":17,"premium":117,"lr2_pct":62.6},{"rate_pct":18,"premium":118,"lr2_pct":62.0},{"rate_pct":19,"premium":119,"lr2_pct":61.5},{"rate_pct":20,"premium":120,"lr2_pct":61.0},{"rate_pct":21,"premium":121,"lr2_pct":60.5},{"rate_pct":22,"premium":122,"lr2_pct":60.0}],"claims":73.2,"two_year_factor":1.21,"hold_rate_pct":21},"renewals":{"bands":[{"change_pct":0,"customers":425},{"change_pct":4,"customers":1700},{"change_pct":8,"customers":4250},{"change_pct":12,"customers":1700},{"change_pct":16,"customers":425}],"total":8500,"average_pct":8.0},"check":{"intended_pct":8.0,"rows":[{"key":"young","name":"Young drivers","premium":1200000,"share_pct":23.3,"achieved_if_missed_pct":6.14},{"key":"mature","name":"Mature drivers","premium":1800000,"share_pct":35.0,"achieved_if_missed_pct":5.2},{"key":"families","name":"Families","premium":1650000,"share_pct":32.0,"achieved_if_missed_pct":5.44},{"key":"prestige","name":"Prestige cars","premium":500000,"share_pct":9.7,"achieved_if_missed_pct":7.22}],"missed":"young","achieved_pct":6.14}},"ep08":{"matching":{"premium":1200,"loss_cost":800,"costs":360,"margin":40,"margin_pct":3.33,"elasticity":-3,"base_conversion_pct":3.0,"match_conversion_pct":3.5,"keep_share_pct":70,"hold":{"price":1200,"costs":360,"margin":40,"sales":100,"total_margin":4000,"loss_ratio_pct":66.7,"combined_ratio_pct":96.7},"match":{"cut_pct":5.0,"price":1140,"costs":342,"margin":-2,"given_up":42,"factor":1.166,"sales":116.6,"loss_ratio_pct":70.2,"combined_ratio_pct":100.2,"total_margin":-233,"breakeven_sales":null,"breakeven_gain_pct":null,"predicted_gain_pct":16.6},"half":{"cut_pct":2.5,"price":1170,"costs":351,"margin":19,"given_up":21,"factor":1.079,"sales":107.9,"loss_ratio_pct":68.4,"combined_ratio_pct":98.4,"total_margin":2050,"breakeven_sales":210.5,"breakeven_gain_pct":110.5,"predicted_gain_pct":7.9}},"ranking":{"rows":[{"key":"us","name":"Us","before":1200,"after":1200},{"key":"a","name":"Rival A","before":1220,"after":1159},{"key":"b","name":"Rival B","before":1185,"after":1185},{"key":"c","name":"Rival C","before":1260,"after":1260},{"key":"d","name":"Rival D","before":1310,"after":1310}],"cutter":"a","cutter_after":1159,"rank_before":2,"rank_after":3,"rank_half":2,"rank_match":1},"steps":[{"cut_pct":0.0,"price":1200,"margin":40,"factor":1.0,"sales":100.0,"total_margin":4000,"rank":3},{"cut_pct":0.5,"price":1194,"margin":36,"factor":1.015,"sales":101.5,"total_margin":3654,"rank":3},{"cut_pct":1.0,"price":1188,"margin":32,"factor":1.031,"sales":103.1,"total_margin":3299,"rank":3},{"cut_pct":1.5,"price":1182,"margin":27,"factor":1.046,"sales":104.6,"total_margin":2824,"rank":2},{"cut_pct":2.0,"price":1176,"margin":23,"factor":1.062,"sales":106.2,"total_margin":2443,"rank":2},{"cut_pct":2.5,"price":1170,"margin":19,"factor":1.079,"sales":107.9,"total_margin":2050,"rank":2},{"cut_pct":3.0,"price":1164,"margin":15,"factor":1.096,"sales":109.6,"total_margin":1644,"rank":2},{"cut_pct":3.5,"price":1158,"margin":11,"factor":1.113,"sales":111.3,"total_margin":1224,"rank":1},{"cut_pct":4.0,"price":1152,"margin":6,"factor":1.13,"sales":113.0,"total_margin":678,"rank":1},{"cut_pct":4.5,"price":1146,"margin":2,"factor":1.148,"sales":114.8,"total_margin":230,"rank":1},{"cut_pct":5.0,"price":1140,"margin":-2,"factor":1.166,"sales":116.6,"total_margin":-233,"rank":1}],"position":{"rows":[{"key":"young","name":"Young drivers","ours":1200,"market":1150,"index":104.3,"gap_pct":4.3},{"key":"mature","name":"Mature drivers","ours":450,"market":465,"index":96.8,"gap_pct":-3.2},{"key":"families","name":"Families","ours":550,"market":540,"index":101.9,"gap_pct":1.9},{"key":"prestige","name":"Prestige cars","ours":1000,"market":1050,"index":95.2,"gap_pct":-4.8}],"book_premium":5150000},"shares":{"our_premium":5150000,"market_premium":515000000,"market_share_pct":1.0,"our_quotes":60000,"site_searches":1200000,"quote_share_pct":5.0},"market_index":{"months":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug"],"values":[100.0,100.4,100.9,101.1,100.8,100.6,98.2,97.5],"start":100.0,"peak":101.1,"latest":97.5,"fall_from_june_pct":-3.1}},"ep09":{"rule":{"share_pct":3,"rule_lr_pct":110,"rows":[{"key":"young","name":"Young drivers","pif":1000,"premium":1200000,"claims":800000,"lr_pct":66.7,"cut_pif":30,"cut_premium":36000,"cut_claims":39600,"left_pif":970,"left_premium":1164000,"left_claims":760400,"left_lr_pct":65.3},{"key":"mature","name":"Mature drivers","pif":4000,"premium":1800000,"claims":1024000,"lr_pct":56.9,"cut_pif":120,"cut_premium":54000,"cut_claims":59400,"left_pif":3880,"left_premium":1746000,"left_claims":964600,"left_lr_pct":55.2},{"key":"families","name":"Families","pif":3000,"premium":1650000,"claims":1020000,"lr_pct":61.8,"cut_pif":90,"cut_premium":49500,"cut_claims":54450,"left_pif":2910,"left_premium":1600500,"left_claims":965550,"left_lr_pct":60.3},{"key":"prestige","name":"Prestige cars","pif":500,"premium":500000,"claims":270000,"lr_pct":54.0,"cut_pif":15,"cut_premium":15000,"cut_claims":16500,"left_pif":485,"left_premium":485000,"left_claims":253500,"left_lr_pct":52.3}],"pif":8500,"premium":5150000,"claims":3114000,"lr_pct":60.5,"costs":1545000,"result":491000,"cut_pif":255,"cut_premium":154500,"cut_claims":169950,"cut_costs":46350,"cut_result":-61800,"left_pif":8245,"left_premium":4995500,"left_claims":2944050,"left_costs":1498650,"left_lr_pct":58.9,"lr_change_pts":-1.6,"pif_change_pct":-3.0,"result_after":552800,"result_gain":61800,"result_fixed_costs":506450,"gain_fixed_costs":15450,"per_100_claims":110,"per_100_costs":30,"per_100_result":-40},"conversion":{"quotes":70000,"declined":2100,"sales_before":2100,"lost_sales":63,"sales_after":2037,"before_pct":3.0,"after_pct":2.9,"accepted_quotes":67900,"on_accepted_pct":3.0},"tools":{"target_lr_pct":70,"rule_lr_pct":110,"breakeven_factor":1.571,"breakeven_loading_pct":57.1,"gap_pts":40,"small_lr_pct":77,"small_factor":1.1,"small_loading_pct":10.0},"monitoring":{"quotes":70000,"declined":2100,"decline_rate_pct":3.0,"referred":1400,"referral_rate_pct":2.0,"overridden":840,"override_rate_pct":60,"leaked":105,"should_decline":2205,"leakage_pct":4.8}},"ep11":{"impact":{"rate_pct":5,"nb_factor":0.864,"ren_factor":0.952,"new_before":200,"renewals_before":800,"new_after":173,"renewals_after":762,"policies":935,"policies_change":-65,"policies_change_pct":-6.5,"premium":1260.0,"gwp":1178100,"gwp_change":-21900,"gwp_change_pct":-1.8,"costs":353430,"claims":748000,"loss_ratio_pct":63.5,"result":76670,"base":{"rate_pct":0,"nb_factor":1.0,"ren_factor":1.0,"new_before":200,"renewals_before":800,"new_after":200,"renewals_after":800,"policies":1000,"policies_change":0,"policies_change_pct":0.0,"premium":1200.0,"gwp":1200000,"gwp_change":0,"gwp_change_pct":0.0,"costs":360000,"claims":800000,"loss_ratio_pct":66.7,"result":40000},"loss_cost":800,"nb_elasticity":-3,"renewal_elasticity":-1,"retention_pct":80.0,"nb_change_pct":-13.5,"lr_change_pts":-3.2,"result_change":36670,"claims_change":-52000,"book_gwp_after":5128100,"book_claims_after":3062000,"book_lr_before_pct":60.5,"book_lr_after_pct":59.7},"panel":[{"rate_pct":-5,"nb_factor":1.166,"ren_factor":1.053,"new_before":200,"renewals_before":800,"new_after":233,"renewals_after":842,"policies":1075,"policies_change":75,"policies_change_pct":7.5,"premium":1140.0,"gwp":1225500,"gwp_change":25500,"gwp_change_pct":2.1,"costs":367650,"claims":860000,"loss_ratio_pct":70.2,"result":-2150},{"rate_pct":-4,"nb_factor":1.13,"ren_factor":1.042,"new_before":200,"renewals_before":800,"new_after":226,"renewals_after":834,"policies":1060,"policies_change":60,"policies_change_pct":6.0,"premium":1152.0,"gwp":1221120,"gwp_change":21120,"gwp_change_pct":1.8,"costs":366336,"claims":848000,"loss_ratio_pct":69.4,"result":6784},{"rate_pct":-3,"nb_factor":1.096,"ren_factor":1.031,"new_before":200,"renewals_before":800,"new_after":219,"renewals_after":825,"policies":1044,"policies_change":44,"policies_change_pct":4.4,"premium":1164.0,"gwp":1215216,"gwp_change":15216,"gwp_change_pct":1.3,"costs":364565,"claims":835200,"loss_ratio_pct":68.7,"result":15451},{"rate_pct":-2,"nb_factor":1.062,"ren_factor":1.02,"new_before":200,"renewals_before":800,"new_after":212,"renewals_after":816,"policies":1028,"policies_change":28,"policies_change_pct":2.8,"premium":1176.0,"gwp":1208928,"gwp_change":8928,"gwp_change_pct":0.7,"costs":362678,"claims":822400,"loss_ratio_pct":68.0,"result":23850},{"rate_pct":-1,"nb_factor":1.031,"ren_factor":1.01,"new_before":200,"renewals_before":800,"new_after":206,"renewals_after":808,"policies":1014,"policies_change":14,"policies_change_pct":1.4,"premium":1188.0,"gwp":1204632,"gwp_change":4632,"gwp_change_pct":0.4,"costs":361390,"claims":811200,"loss_ratio_pct":67.3,"result":32042},{"rate_pct":0,"nb_factor":1.0,"ren_factor":1.0,"new_before":200,"renewals_before":800,"new_after":200,"renewals_after":800,"policies":1000,"policies_change":0,"policies_change_pct":0.0,"premium":1200.0,"gwp":1200000,"gwp_change":0,"gwp_change_pct":0.0,"costs":360000,"claims":800000,"loss_ratio_pct":66.7,"result":40000},{"rate_pct":1,"nb_factor":0.971,"ren_factor":0.99,"new_before":200,"renewals_before":800,"new_after":194,"renewals_after":792,"policies":986,"policies_change":-14,"policies_change_pct":-1.4,"premium":1212.0,"gwp":1195032,"gwp_change":-4968,"gwp_change_pct":-0.4,"costs":358510,"claims":788800,"loss_ratio_pct":66.0,"result":47722},{"rate_pct":2,"nb_factor":0.942,"ren_factor":0.98,"new_before":200,"renewals_before":800,"new_after":188,"renewals_after":784,"policies":972,"policies_change":-28,"policies_change_pct":-2.8,"premium":1224.0,"gwp":1189728,"gwp_change":-10272,"gwp_change_pct":-0.9,"costs":356918,"claims":777600,"loss_ratio_pct":65.4,"result":55210},{"rate_pct":3,"nb_factor":0.915,"ren_factor":0.971,"new_before":200,"renewals_before":800,"new_after":183,"renewals_after":777,"policies":960,"policies_change":-40,"policies_change_pct":-4.0,"premium":1236.0,"gwp":1186560,"gwp_change":-13440,"gwp_change_pct":-1.1,"costs":355968,"claims":768000,"loss_ratio_pct":64.7,"result":62592},{"rate_pct":4,"nb_factor":0.889,"ren_factor":0.962,"new_before":200,"renewals_before":800,"new_after":178,"renewals_after":770,"policies":948,"policies_change":-52,"policies_change_pct":-5.2,"premium":1248.0,"gwp":1183104,"gwp_change":-16896,"gwp_change_pct":-1.4,"costs":354931,"claims":758400,"loss_ratio_pct":64.1,"result":69773},{"rate_pct":5,"nb_factor":0.864,"ren_factor":0.952,"new_before":200,"renewals_before":800,"new_after":173,"renewals_after":762,"policies":935,"policies_change":-65,"policies_change_pct":-6.5,"premium":1260.0,"gwp":1178100,"gwp_change":-21900,"gwp_change_pct":-1.8,"costs":353430,"claims":748000,"loss_ratio_pct":63.5,"result":76670},{"rate_pct":6,"nb_factor":0.84,"ren_factor":0.943,"new_before":200,"renewals_before":800,"new_after":168,"renewals_after":754,"policies":922,"policies_change":-78,"policies_change_pct":-7.8,"premium":1272.0,"gwp":1172784,"gwp_change":-27216,"gwp_change_pct":-2.3,"costs":351835,"claims":737600,"loss_ratio_pct":62.9,"result":83349},{"rate_pct":7,"nb_factor":0.816,"ren_factor":0.935,"new_before":200,"renewals_before":800,"new_after":163,"renewals_after":748,"policies":911,"policies_change":-89,"policies_change_pct":-8.9,"premium":1284.0,"gwp":1169724,"gwp_change":-30276,"gwp_change_pct":-2.5,"costs":350917,"claims":728800,"loss_ratio_pct":62.3,"result":90007},{"rate_pct":8,"nb_factor":0.794,"ren_factor":0.926,"new_before":200,"renewals_before":800,"new_after":159,"renewals_after":741,"policies":900,"policies_change":-100,"policies_change_pct":-10.0,"premium":1296.0,"gwp":1166400,"gwp_change":-33600,"gwp_change_pct":-2.8,"costs":349920,"claims":720000,"loss_ratio_pct":61.7,"result":96480},{"rate_pct":9,"nb_factor":0.772,"ren_factor":0.917,"new_before":200,"renewals_before":800,"new_after":154,"renewals_after":734,"policies":888,"policies_change":-112,"policies_change_pct":-11.2,"premium":1308.0,"gwp":1161504,"gwp_change":-38496,"gwp_change_pct":-3.2,"costs":348451,"claims":710400,"loss_ratio_pct":61.2,"result":102653},{"rate_pct":10,"nb_factor":0.751,"ren_factor":0.909,"new_before":200,"renewals_before":800,"new_after":150,"renewals_after":727,"policies":877,"policies_change":-123,"policies_change_pct":-12.3,"premium":1320.0,"gwp":1157640,"gwp_change":-42360,"gwp_change_pct":-3.5,"costs":347292,"claims":701600,"loss_ratio_pct":60.6,"result":108748}],"small_test":{"n":4000,"control_sales":120,"treated_sales":104,"control_pct":3.0,"treated_pct":2.6,"gap_pts":0.4,"control_se":0.27,"treated_se":0.25,"se":0.37,"ses":1.1,"significant":false},"big_test":{"n":20000,"control_sales":600,"treated_sales":518,"control_pct":3.0,"treated_pct":2.59,"gap_pts":0.41,"control_se":0.12,"treated_se":0.11,"se":0.16,"ses":2.6,"significant":true},"predicted_conversion_pct":2.59,"noise_sds":2.04,"slip":{"intended_factor":1.05,"keyed_factor":1.5,"expected_factor":0.864,"new_before":200,"expected_new":173,"expected_change_pct":-13.5,"keyed_nb_factor":0.296,"seen_new":59,"seen_change_pct":-70.5},"above_plan":{"plan_lr_pct":60.5,"actual_lr_pct":64.5,"gap_pts":4.0,"young_pts":3.1,"other_pts":0.9,"young_freq_before":0.2,"young_freq_now":0.24,"young_cost_before":800,"young_cost_now":960,"young_lr_now_pct":80.0,"young_premium_plus5":1260.0,"young_lr_plus5_pct":76.2,"young_extra":160000,"other_extra":46000,"gwp":5150000},"before_after":{"before_pct":3.0,"after_pct":2.45,"gap_pts":-0.55,"usual_september_pts":-0.3,"left_unexplained_pts":-0.25}},"ep14":{"claims":{"rows":[{"claim":1400000,"recovery":400000,"net":1000000},{"claim":600000,"recovery":0,"net":600000}],"total_claims":2000000,"total_recovery":400000,"total_net":1600000},"tower":{"second_retention":2000000,"second_limit":3000000,"second_recovery":500000,"total_recovery":1500000,"net":1000000},"ppo":{"lump_sum":1000000,"yearly":50000,"years":30,"payments":1500000,"total":2500000},"quota_share":{"share_pct":30,"commission_pct":30,"gross_premium":5150000,"gross_claims":3114000,"gross_costs":1545000,"gross_result":491000,"ceded_premium":1545000,"ceded_claims":934200,"commission":463500,"net_premium":3605000,"net_claims":2179800,"net_costs":1081500,"net_result":343700,"ceded_result":147300,"kept_pct":70},"xl_cost":{"price":103000,"price_pct":2.0,"expected_recoveries":60000,"net_cost":43000,"net_cost_pct":0.8,"gross_result":491000,"net_result":448000},"capital":{"before":{"rows":[{"key":"young","name":"Young drivers","premium":1200000,"per_100":60,"capital":720000},{"key":"mature","name":"Mature drivers","premium":1800000,"per_100":35,"capital":630000},{"key":"families","name":"Families","premium":1650000,"per_100":35,"capital":577500},{"key":"prestige","name":"Prestige cars","premium":500000,"per_100":35,"capital":175000}],"capital":2102500,"result":491000,"premium":5150000,"roc_pct":23.4},"after":{"rows":[{"key":"young","name":"Young drivers","premium":1800000,"per_100":60,"capital":1080000},{"key":"mature","name":"Mature drivers","premium":1800000,"per_100":35,"capital":630000},{"key":"families","name":"Families","premium":1650000,"per_100":35,"capital":577500},{"key":"prestige","name":"Prestige cars","premium":500000,"per_100":35,"capital":175000}],"capital":2462500,"result":511000,"premium":5750000,"roc_pct":20.8},"young_pif_after":1500,"result_change":20000,"capital_change":360000},"hail":{"damage_pct":10,"avg_claim":2500,"cover_retention":250000,"cover_limit":250000,"region_limit_pct":25,"event_limit":300000,"claim_limit":1500000,"extra_pif":1000,"now":{"region_pif":2000,"book_pif":8500,"share_pct":23.5,"claims":200,"gross":500000,"recovery":250000,"net":250000},"grown":{"region_pif":3000,"book_pif":9500,"share_pct":31.6,"claims":300,"gross":750000,"recovery":250000,"net":500000}},"retention_offer":{"retention":1500000,"limit":500000,"price":63000,"old_price":103000,"saving":40000,"expected_recoveries":30000,"old_expected_recoveries":60000,"extra_expected_kept":30000,"average_gain":10000,"big_recovery":500000,"big_net":2000000,"big_extra_kept":500000,"bad_year_change":-460000}},"ep15":{"tenure":{"rows":[{"key":"new","name":"New customers","pif":2100,"premium":570,"enbp":570,"gap":0,"diff_pct":0.0,"gwp":1197000},{"key":"t2","name":"2 to 3 years","pif":2400,"premium":595,"enbp":578,"gap":17,"diff_pct":2.9,"gwp":1428000},{"key":"t4","name":"4 to 6 years","pif":2200,"premium":620,"enbp":585,"gap":35,"diff_pct":6.0,"gwp":1364000},{"key":"t7","name":"7 years or more","pif":1800,"premium":645,"enbp":586,"gap":59,"diff_pct":10.1,"gwp":1161000}],"pif":8500,"gwp":5150000},"renewal":{"quote":645,"enbp":586,"over":59,"cap":586,"over_pct":10.1,"cut_pct":9.1},"fair_value":{"core_claims_per_100":60.5,"addon_sold":2000,"addon_price":30,"addon_premium":60000,"addon_claims":7200,"addon_claims_per_100":12.0},"complaints":{"months":["Jun","Jul","Aug","Sep","Oct","Nov"],"rows":[{"key":"price","name":"Renewal price","counts":[8,9,7,9,18,24]},{"key":"claims","name":"Claims handling","counts":[14,13,15,14,15,13]},{"key":"other","name":"Everything else","counts":[6,5,6,7,6,6]}],"totals":[28,27,28,30,39,43],"price_first":8,"price_last":24,"price_multiple":3.0},"paper":{"rate_pct":8,"premium":5150000,"premium_impact":412000,"inflation_pct":10.0,"lr0_pct":60.5,"lr1_pct":64.0,"lr2_pct":67.8,"gap_pct":1.85},"loading":{"extra_pct":4,"quote":645,"loaded":670.8,"enbp":586,"diff_before_pct":10.1,"diff_after_pct":14.5},"dated":[{"market":"EU","date":"December 2012","year":2012,"rule":"no price difference between women and men for the same risk"},{"market":"UK","date":"January 2022","year":2022,"rule":"a renewal price may not exceed the equivalent new-business price"},{"market":"UK","date":"July 2023","year":2023,"rule":"the Consumer Duty: good outcomes for retail customers, including fair value"}]}});
 
 // ---- domain/format.js ----
 /**
@@ -6016,7 +6016,7 @@ const practiceGuidesList = [
       { kind: "code", text: guideFreq },
       { kind: "expect", text: "About 678,000 rows and 12 columns: IDpol, ClaimNb, Exposure, Area, VehPower, VehAge, DrivAge, BonusMalus, VehBrand, VehGas, Density, Region. Frequency is highest in the youngest band." },
       { kind: "note", text: "OpenML's description says 677,991 policies; scikit-learn's own example shows 678,013 rows. Small differences between versions of a dataset are normal: note the number you loaded." },
-      { kind: "steps", items: ["Frequency here is claims ÷ exposure (policy-years), as in the pricing course.", "Add a column for the share of exposure by band: that is the book's mix.", "The claim amounts are in a second dataset, freMTPL2sev (OpenML 41215, one row per claim). Load it with fetch_openml(data_id=41215, as_frame=True).frame, print its columns, then join it to the policies on IDpol to get severity by band."] },
+      { kind: "steps", items: ["Frequency here is claims ÷ exposure (policy-years), as in the pricing course.", "The share_of_exposure column is the book's mix by age band: compare it with the frequency column.", "The claim amounts are in a second dataset, freMTPL2sev (OpenML 41215, one row per claim). Load it with fetch_openml(data_id=41215, as_frame=True).frame, print its columns, then join it to the policies on IDpol to get severity by band."] },
     ] },
   { id: "price-test", title: "Simulate a price test and analyse it", asOf: "2026-12",
     blurb: "Two groups of quotes, two prices: is the difference in conversion real or noise?",
@@ -6052,6 +6052,770 @@ const practiceEpisodes = [lab1Exercise, lab2Exercise, lab3Exercise, lab4Exercise
 /** The hands-on guides, in order. */
 const practiceGuides = practiceGuidesList;
 
+// ---- content/forum/cases_1.js ----
+/**
+ * cases_1.js — The Forum, case files 1 and 2: reading published motor ratios, and rate against
+ * claims inflation. Every quote was read on the linked page on 2026-12-13 and is logged in
+ * design/forum-sources.md. Figures are the page's own; rng only shuffles options.
+ */
+
+const case1SrcEy24 = { label: "EY, UK motor insurance results analysis (December 2024)", url: "https://ey.com/en_uk/newsroom/2024/12/ey-s-uk-motor-insurance-results-analysis" };
+const case1SrcEy26 = { label: "EY, latest motor insurance results analysis (July 2026)", url: "https://www.ey.com/en_uk/newsroom/2026/07/ey-latest-motor-insurance-results-analysis" };
+const case1SrcFcamfr = { label: "FCA, Motor insurance claims analysis, multi-firm review (July 2025)", url: "https://www.fca.org.uk/publication/multi-firm-reviews/motor-insurance-claims-analysis-multi-firm-review-2025.pdf" };
+const case1SrcCbi = { label: "Central Bank of Ireland, seventh Private Motor Insurance Report, press release (31 October 2025)", url: "https://www.centralbank.ie/news/article/press-release-central-bank-of-ireland-publishes-seventh-annual-private-motor-insurance-report-31-october-2025" };
+const case1SrcPgr2 = { label: "Progressive, Letter to Shareholders, second quarter 2023", url: "https://s202.q4cdn.com/605347829/files/doc_financials/2023/Q2/q2-23-Progressive.pdf" };
+const case1SrcPgr3 = { label: "Progressive, Letter to Shareholders, third quarter 2023", url: "https://s202.q4cdn.com/605347829/files/doc_financials/2023/q3/interactive/assets/downloads/Progressive-2023-Q3.pdf" };
+
+/** A choice question with shuffled options. */
+function c1Choice(rng, q, options, answer) {
+  return { ...q, format: "choice", options: rng.shuffle(options.map(([id, text, why]) => ({ id, text, why }))), answer };
+}
+
+// Case file 1: the headline ratios.
+
+/** Case 1: EY's 2023 pay-out per pound, as a combined ratio. */
+function case1Q1() {
+  return { id: "case1-q1", concept: "Reading a combined ratio from pay-out per £1", fromEpisode: 2, format: "numeric", source: case1SrcEy24, unit: "%", tolerance: 0.5,
+    prompt: "EY wrote that “UK motor insurers paid out 93p in claims and expenses for every £1 in consumer premiums (compared to £1.13 paid out for every £1 in 2023)”. What was the 2023 net combined ratio, in %, to the nearest whole point?",
+    answer: 113,
+    explain: "Claims plus expenses over premium: £1.13 ÷ £1 = 113%. EY's exact figure is 112.7%: the market paid out about 13p more than it took in for every £1." };
+}
+/** Case 1: what a ratio above 100 means, on EY's definition. */
+function case1Q2(rng) {
+  return c1Choice(rng, { id: "case1-q2", concept: "What a combined ratio above 100% means", fromEpisode: 2, source: case1SrcEy24,
+    prompt: "EY defines its ratio as “claims paid out divided by premiums received, excluding investment returns and/or any other income streams.” With 2023 at 112.7%, which reading is right?",
+    explain: "Above 100% means underwriting lost money: claims and expenses exceeded premium. The ratio leaves out investment returns and other income, so a firm's total profit can differ, but the underwriting itself made a loss." },
+  [["loss", "Underwriting lost about 12.7p per £1 of premium, before any investment or other income", "Right: over 100 is an underwriting loss; the excluded income is separate."],
+    ["profit", "Insurers made a 12.7% profit", "No: the ratio is costs over premium, so above 100 is a loss, not a profit."],
+    ["total", "Insurers must have made an overall loss, whatever their other income", "Not necessarily: investment and other income are excluded from this ratio and may cover some of the gap."]], "loss");
+}
+/** Case 2: the lowest combined ratio in the year with a 93% claims ratio. */
+function case1Q3() {
+  return { id: "case1-q3", concept: "Combined ratio = claims ratio + expense ratio", fromEpisode: 2, format: "numeric", source: case1SrcFcamfr, unit: "%", tolerance: 0,
+    prompt: "The FCA reported: “Expense ratios averaged between 20% and 23% over the reporting period with more volatility in claims ratios which ranged from 67% to 93% over the period.” In the year with a 93% claims ratio, what is the lowest the combined ratio could have been (%)?",
+    answer: 113,
+    explain: "Combined ratio = claims ratio + expense ratio. The expense ratio was at least 20%, so 93 + 20 = 113% at the least: an underwriting loss, since the sum exceeds 100%." };
+}
+/** Case 2: what the FCA counted outside the underwriting result. */
+function case1Q4(rng) {
+  const items = [["rics", "Profit commissions on reinsurance contracts", true], ["hire", "Credit hire referral fees", true], ["finance", "Premium finance charges", true],
+    ["invest", "Investment income", false], ["claims", "Claims paid to policyholders", false]];
+  return { id: "case1-q4", concept: "Income outside the underwriting result", fromEpisode: 2, format: "multiSelect", source: case1SrcFcamfr,
+    prompt: "The FCA found that additional non-underwriting income “ranged from 9% to 13% of earned premiums across the reporting periods and largely covered the underwriting losses”. Which items did the FCA count in that income? Select all that apply.",
+    options: rng.shuffle(items.map(([id, text, yes]) => ({ id, text, why: yes ? "Yes: the FCA lists it as non-underwriting income." : id === "invest" ? "No: the FCA says “This does not include investment income.”" : "No: claims are part of the underwriting result, not extra income." }))),
+    answer: items.filter((i) => i[2]).map((i) => i[0]),
+    explain: "The FCA's examples: “profit commissions on reinsurance contracts, fees and charges including credit hire referrals and premium finance.” Investment income was left out. A book that only breaks even thanks to fees is not making money from underwriting." };
+}
+/** Case 3: the cost of reinsurance in combined-ratio points. */
+function case1Q5() {
+  return { id: "case1-q5", concept: "Gross versus net of reinsurance", fromEpisode: 2, format: "numeric", source: case1SrcCbi, unit: "points", tolerance: 0,
+    prompt: "For Irish private motor in 2024 the Central Bank of Ireland reported: “Combined Operating Ratio (COR) was 95% gross and 99% net of reinsurance.” By how many points did reinsurance worsen the combined ratio?",
+    answer: 4,
+    explain: "Net minus gross: 99 − 95 = 4 points. In 2024 the reinsurance cost more than it recovered, so the insurers kept less of each euro of premium after paying for it." };
+}
+/** Case 3: reading the gap. */
+function case1Q6(rng) {
+  return c1Choice(rng, { id: "case1-q6", concept: "What a net ratio above gross means", fromEpisode: 14, source: case1SrcCbi,
+    prompt: "The Central Bank of Ireland, on Irish private motor in 2024: “Combined Operating Ratio (COR) was 95% gross and 99% net of reinsurance.” What is the fairest reading of the gap?",
+    explain: "Net is after reinsurance. In a year with few large claims, reinsurers recover little, so the cost of protection shows as a worse net ratio. That is the price of cover against bad years, not proof that the cover is wasted." },
+  [["price", "Reinsurance cost more than it recovered this year: the price of protection in a year without many large claims", "Right: net is after the reinsurers' share of premium and claims."],
+    ["waste", "Reinsurance is wasted money and should be cancelled", "Too quick: one quiet year does not show the cover is poor value; it protects against bad years."],
+    ["gross", "Gross is the insurer's own result, so ignore the net figure", "No: net is what the insurer keeps after reinsurance; gross is before it."]], "price");
+}
+/** Case 4: a written premium is not an earned loss ratio. */
+function case1Q7(rng) {
+  return c1Choice(rng, { id: "case1-q7", concept: "Do not mix written premium with claims incurred", fromEpisode: 2, source: case1SrcFcamfr,
+    prompt: "The FCA found that “firms incurred almost £400 of claims costs per motor policy in 2023” (£391), against an average written premium of £545. A colleague reports 391 ÷ 545 = 71.7% as the 2023 loss ratio. What is the problem?",
+    explain: "The FCA's notes say the claims costs are “based on claims notified in the period” and include reserves, while the premium is the average written on policies sold. A loss ratio divides claims incurred by earned premium. 391 ÷ 545 = 71.7% is a rough pointer, not the loss ratio." },
+  [["bases", "It divides claims per policy in force by written premium on policies sold, not by earned premium", "Right: different bases; a loss ratio needs earned premium."],
+    ["fine", "Nothing: claims divided by premium is the loss ratio", "Not here: the premium is written, not earned, so the bases differ."],
+    ["tax", "The premium should include Insurance Premium Tax", "No: the tax is not the insurer's income; the FCA quotes premium net of it, which is right."]], "bases");
+}
+
+// Case file 2: rate against claims inflation.
+
+/** Case 5: loss-cost trend from severity and frequency. */
+function case2Q1() {
+  return { id: "case2-q1", concept: "Loss-cost trend = severity × frequency", fromEpisode: 5, format: "numeric", source: case1SrcPgr2, unit: "%", tolerance: 0.15,
+    prompt: "Progressive, Q2 2023: “personal auto loss severity was up about 12% over the second quarter last year” and “We also experienced a modest year-over-year increase in frequency of about 1%.” Roughly how much did loss cost per policy rise (%), to one decimal?",
+    answer: 13.1,
+    explain: "Loss cost = frequency × severity, so the changes multiply: 1.12 × 1.01 = 1.1312, a rise of about 13.1%." };
+}
+/** Case 5: does the rate keep up? */
+function case2Q2(rng) {
+  return c1Choice(rng, { id: "case2-q2", concept: "Rate change against loss-cost trend", fromEpisode: 5, source: case1SrcPgr2,
+    prompt: "In the same letter: “We estimate our countrywide personal auto rate increases to be about 7% in the second quarter and about 11% YTD.” Loss cost was rising about 13%. What follows?",
+    explain: "Rate of about 11% so far this year against a loss-cost trend of about 13% means the margin is still being squeezed, and written rate only reaches results as it earns through. Progressive kept raising rates and slowed growth." },
+  [["squeeze", "Rate is still short of the loss-cost trend, so the margin keeps shrinking until more rate is taken and earned", "Right: 11% of rate against about 13% of loss-cost growth."],
+    ["ahead", "11% plus 7% is 18%, so rate is well ahead", "No: the 7% is part of the 11% year to date, not added to it."],
+    ["done", "Any rate rise fixes the margin at once", "No: rate must at least match the trend, and it takes months to earn through."]], "squeeze");
+}
+/** Case 6: earning-through in the reported loss ratio. */
+function case2Q3(rng) {
+  return c1Choice(rng, { id: "case2-q3", concept: "Earning-through of rate", fromEpisode: 5, source: case1SrcPgr3,
+    prompt: "Progressive, Q3 2023: “Countrywide, our personal auto loss ratio benefited by about five points of earnings from prior personal auto rate revisions.” Why do earlier rate rises help this quarter?",
+    explain: "A rate change applies to policies as they are written or renewed, and each policy's premium is earned day by day over its term. Rate written months ago is still being earned, so it keeps improving the loss ratio after the decision." },
+  [["earn", "Premium is earned over each policy's term, so rate written in earlier months is still being earned now", "Right: written rate becomes earned rate over time."],
+    ["back", "The new rates were charged back to old policies", "No: rates apply to new and renewing policies, not past ones."],
+    ["claims", "Rate increases lower the number of claims", "No: the gain is in earned premium, not claim counts."]], "earn");
+}
+/** Case 6: how long annual policies take to carry a rate change. */
+function case2Q4(rng) {
+  return c1Choice(rng, { id: "case2-q4", concept: "Annual terms and the earning lag", fromEpisode: 5, source: case1SrcPgr2,
+    prompt: "Progressive, Q2 2023: “approximately 90% of our Commercial Lines policies are written on an annual term, so it will take time for the full effect of those rate changes to be reflected in our results.” A rate rise starts today on annual policies. When is it fully in earned premium?",
+    explain: "It takes 12 months for every policy to renew on the new rate (fully written), and the last of those policies is earned over its own 12 months: about two years in all to be fully earned." },
+  [["two", "After about two years: a year to write it into every policy, and a year to earn the last one", "Right: fully written after 12 months, fully earned after about 24."],
+    ["now", "At once, from today's earned premium", "No: only policies written from today carry it, and they earn day by day."],
+    ["one", "After exactly one year", "Not quite: after one year it is fully written, but the latest policies have barely started to earn."]], "two");
+}
+/** Case 7: the 2022 squeeze in the FCA's per-policy figures. */
+function case2Q5() {
+  return { id: "case2-q5", concept: "Claims cost per policy against premium", fromEpisode: 5, format: "numeric", source: case1SrcFcamfr, unit: "%", tolerance: 0.2,
+    prompt: "The FCA wrote: “The increase in average premiums in 2023 lagged behind the trend of significantly increasing claim costs we saw in 2022.” Its table shows claims cost per policy of £278 in 2021 and £360 in 2022, and average written premium of £418 and £427. By how much did claims cost per policy rise in 2022 (%), to one decimal?",
+    picture: { kind: "table", title: "FCA sample of 12 firms", header: ["", "2021", "2022"], rows: [["Average written premium", "£418", "£427"], ["Claims cost per policy", "£278", "£360"]] },
+    answer: 29.5,
+    explain: "360 ÷ 278 = 1.295, a rise of 29.5%. Premium rose only 427 ÷ 418 = 1.022, or 2.2%. That gap is the margin squeeze; premium caught up only in 2023." };
+}
+/** Case 8: why rate cuts hit later years. */
+function case2Q6(rng) {
+  return c1Choice(rng, { id: "case2-q6", concept: "Rate cuts earn through too", fromEpisode: 5, source: case1SrcEy26,
+    prompt: "EY, July 2026: “The weaker outlook is being driven primarily by premium rate reductions since late 2024, which are now feeding through to earned premium, alongside continued claims inflation.” Why do cuts made in late 2024 weigh most on 2026?",
+    explain: "Cuts, like increases, are written as policies renew and then earned over each term, so their full effect on earned premium arrives a year or two later, while claims inflation keeps running. Watch written rate now to see the earned result coming." },
+  [["lag", "Cuts reach earned premium only as policies renew and earn, while claims keep rising", "Right: earning-through works both ways."],
+    ["claims", "Rate cuts cause more claims", "No: the damage is lower premium per policy against rising claims cost."],
+    ["acct", "It is an accounting error that will be corrected", "No: it is the normal lag between written and earned premium."]], "lag");
+}
+/** Case 8: forecast against outcome. */
+function case2Q7() {
+  return { id: "case2-q7", concept: "Forecast variance in points", fromEpisode: 12, format: "numeric", source: case1SrcEy26, unit: "points", tolerance: 0,
+    prompt: "In its December 2024 release (the source of case file 1), EY forecast a net combined ratio of 93% for 2024. In July 2026 it wrote: “Following a profitable 2024 of 98% Net Combined Ratio (NCR)”. By how many points was the 2024 outcome worse than the forecast?",
+    answer: 5,
+    explain: "98 − 93 = 5 points worse. Still a profit (below 100), but a forecast made in December of the same year missed by five points. Treat a forecast as a range, and track how far each one misses." };
+}
+/** Case file 1. */
+const forumCaseFile1 = {
+  id: "case1", number: 1, title: "The headline ratios", world: "ep02", background: "#0F3B2E", kicker: "Case file 1",
+  blurb: "EY, the FCA and the Central Bank of Ireland report motor results. Read them right.",
+  quizHeading: "The case", quizLine: "Real pages, quoted. Pass mark: 80%.", scenes: [],
+  quiz: [case1Q1, case1Q2, case1Q3, case1Q4, case1Q5, case1Q6, case1Q7],
+  sheet: {
+    lines: [
+      { parts: [{ text: "Combined ratio", tone: "ember" }, { text: " = claims ratio + expense ratio" }], note: "93 + 20 = 113: a loss (FCA)." },
+      { parts: [{ text: "Pay-out per £1", tone: "amber" }, { text: " × 100 = the ratio" }], note: "£1.13 per £1 = 113% (EY, 2023)." },
+      { parts: [{ text: "Above 100", tone: "ember" }, { text: " = underwriting loss" }], note: "Other income is outside the ratio." },
+      { parts: [{ text: "Net − gross", tone: "teal" }, { text: " = cost of reinsurance" }], note: "99 − 95 = 4 points (Ireland, 2024)." },
+      { parts: [{ text: "Loss ratio", tone: "plum" }, { text: " uses earned premium" }], note: "Not written premium on policies sold." },
+      { parts: [{ text: "Fees", tone: "lime" }, { text: " can hide an underwriting loss" }], note: "9% to 13% of premium (FCA)." },
+    ],
+    terms: [
+      { term: "Combined ratio", definition: "claims plus expenses, as a share of earned premium." },
+      { term: "Underwriting result", definition: "premium less claims and expenses, before other income." },
+      { term: "Gross", definition: "before reinsurance." },
+      { term: "Net", definition: "after the reinsurers' share of premium and claims." },
+      { term: "Expense ratio", definition: "running costs and commission over earned premium." },
+      { term: "Earned premium", definition: "the part of written premium for cover already given." },
+    ],
+  },
+};
+
+/** Case file 2. */
+const forumCaseFile2 = {
+  id: "case2", number: 2, title: "Rate against claims inflation", world: "ep05", background: "#4A1426", kicker: "Case file 2",
+  blurb: "Progressive, the FCA and EY on rates that lag claims, and rates that earn through late.",
+  quizHeading: "The case", quizLine: "Real pages, quoted. Pass mark: 80%.", scenes: [],
+  quiz: [case2Q1, case2Q2, case2Q3, case2Q4, case2Q5, case2Q6, case2Q7],
+  sheet: {
+    lines: [
+      { parts: [{ text: "Loss-cost trend", tone: "ember" }, { text: " = (1 + frequency) × (1 + severity) − 1" }], note: "1.01 × 1.12 − 1 = 13.1% (Progressive, Q2 2023)." },
+      { parts: [{ text: "Rate below trend", tone: "amber" }, { text: " = margin squeeze" }], note: "11% of rate against about 13% of loss cost." },
+      { parts: [{ text: "Written rate", tone: "teal" }, { text: " earns through over the term" }], note: "Five points earned in Q3 from earlier rate." },
+      { parts: [{ text: "Annual policies", tone: "plum" }, { text: ": fully earned after about two years" }], note: "A year to write, a year to earn." },
+      { parts: [{ text: "Cuts", tone: "ember" }, { text: " earn through too" }], note: "Late-2024 cuts weigh on 2026 (EY)." },
+      { parts: [{ text: "Forecast miss", tone: "lime" }, { text: " = outcome − forecast" }], note: "98 − 93 = 5 points (EY, 2024)." },
+    ],
+    terms: [
+      { term: "Rate change", definition: "the change in price for the same risk." },
+      { term: "Written rate", definition: "rate on policies sold or renewed in the period." },
+      { term: "Earned rate", definition: "rate in the premium earned in the period." },
+      { term: "Earning-through", definition: "written rate reaching earned premium over the policy term." },
+      { term: "Margin squeeze", definition: "claims cost rising faster than rate." },
+      { term: "Variance", definition: "the gap between plan or forecast and actual." },
+    ],
+  },
+};
+
+// ---- content/forum/cases_2.js ----
+/**
+ * cases_2.js — The Forum, case files 3 and 4: inside the claims, and growth, mix, partners and
+ * fraud. Every quote was read on the linked page on 2026-12-13 and is logged in
+ * design/forum-sources.md. Figures are the page's own; rng only shuffles options.
+ */
+
+const case2SrcFcamfr = { label: "FCA, Motor insurance claims analysis, multi-firm review (July 2025)", url: "https://www.fca.org.uk/publication/multi-firm-reviews/motor-insurance-claims-analysis-multi-firm-review-2025.pdf" };
+const case2SrcMit = { label: "Department for Transport, Motor Insurance Taskforce: Final Report and Actions (December 2025)", url: "https://assets.publishing.service.gov.uk/media/6954d41b6a4ea67a402a835c/motor-insurance-taskforce-final-report.pdf" };
+const case2SrcPgr2 = { label: "Progressive, Letter to Shareholders, second quarter 2023", url: "https://s202.q4cdn.com/605347829/files/doc_financials/2023/Q2/q2-23-Progressive.pdf" };
+const case2SrcPgr3 = { label: "Progressive, Letter to Shareholders, third quarter 2023", url: "https://s202.q4cdn.com/605347829/files/doc_financials/2023/q3/interactive/assets/downloads/Progressive-2023-Q3.pdf" };
+const case2SrcIag = { label: "IAG, FY24 Results announcement (21 August 2024)", url: "https://announcements.asx.com.au/asxpdf/20240821/pdf/066tqvnqgt12s5.pdf" };
+const case2SrcScam = { label: "FCA, Insurance and warranty scams (consumer page)", url: "https://www.fca.org.uk/consumers/insurance-warranty-scams" };
+
+/** A choice question with shuffled options. */
+function c2Choice(rng, q, options, answer) {
+  return { ...q, format: "choice", options: rng.shuffle(options.map(([id, text, why]) => ({ id, text, why }))), answer };
+}
+
+// Case file 3: inside the claims.
+
+/** Case 9: claims cost per policy from frequency and average cost. */
+function case3Q1() {
+  return { id: "case3-q1", concept: "Claims cost per policy = frequency × average claim", fromEpisode: 7, format: "numeric", source: case2SrcFcamfr, unit: "£", tolerance: 1.5,
+    prompt: "The FCA: “overall claims frequency dropped from 12.8% in 2019 to 11.9% in 2023 (a 7% reduction).” The average claim cost was £3,293 in 2023. What is the claims cost per policy in 2023 (£, whole pounds)?",
+    picture: { kind: "table", title: "FCA sample of 12 firms", header: ["", "2019", "2023"], rows: [["Claims frequency", "12.8%", "11.9%"], ["Average claim cost", "£2,410", "£3,293"], ["Claims cost per policy", "£309", "?"]] },
+    answer: 392,
+    explain: "0.119 × 3,293 = £391.9, about £392. The FCA's table shows £391, computed from unrounded figures. Frequency fell 7% but the average claim rose 37%, so cost per policy rose from £309." };
+}
+/** Case 9: which side drove it. */
+function case3Q2(rng) {
+  return c2Choice(rng, { id: "case3-q2", concept: "Frequency or severity?", fromEpisode: 7, source: case2SrcFcamfr,
+    prompt: "The FCA: “the average claim cost increased by 37% over the same period (from £2,410 in 2019 to £3,293 in 2023), resulting in claims cost per policy increasing from £309 in 2019 to £391 in 2023.” What drove the rise?",
+    explain: "Frequency fell (12.8% to 11.9%) while severity rose 37%: 0.93 × 1.37 = 1.27, matching £309 to £391 (+27%). The trend is all in the cost of each claim." },
+  [["sev", "Severity: each claim cost more, while frequency fell", "Right: −7% frequency and +37% severity give about +27%."],
+    ["freq", "Frequency: more claims per policy", "No: frequency fell from 12.8% to 11.9%."],
+    ["both", "Both rose by about the same amount", "No: they moved in opposite directions."]], "sev");
+}
+/** Case 10: bodily injury, fewer but dearer claims. */
+function case3Q3() {
+  return { id: "case3-q3", concept: "Total cost = count × average", fromEpisode: 7, format: "numeric", source: case2SrcFcamfr, unit: "%", tolerance: 0.4,
+    prompt: "On bodily injury the FCA wrote: “a reduction in the number of bodily injury claims being more than offset by a larger rise in the average cost of claims.” Claims fell 41% (291,741 to 172,243) and the average cost rose 81% (£9,295 to £16,803). By how much did total bodily injury cost change (%), to one decimal?",
+    answer: 6.8,
+    explain: "Multiply the changes: 0.59 × 1.81 = 1.068, a rise of about 6.8% (the FCA's table rounds to 7%, £2.7bn to £2.9bn). Fewer claims, each much dearer." };
+}
+/** Case 10: why recent bodily injury may be understated. */
+function case3Q4(rng) {
+  return c2Choice(rng, { id: "case3-q4", concept: "Long-tail claims develop late", fromEpisode: 2, source: case2SrcFcamfr,
+    prompt: "The FCA warned: “Large bodily injury claims often take much longer to develop and settle, so the costs may be understated for more recent years.” What should a portfolio manager do with the 2023 bodily injury figure?",
+    explain: "Recent accident years are immature: large injury claims are reported, reserved and settled over years, so today's figure will likely grow. Use reserving's estimate of the final cost and watch how the year develops." },
+  [["ult", "Treat it as immature: use reserving's estimate of the final cost and watch it develop", "Right: recent years of long-tail claims usually grow."],
+    ["final", "Treat it as final: the year is over", "No: the year's claims are still developing and settling."],
+    ["cut", "Cut injury prices, since the 7% rise is small", "No: the rise may be understated, so a cut could be priced on incomplete costs."]], "ult");
+}
+/** Case 11: theft cost per policy. */
+function case3Q5() {
+  return { id: "case3-q5", concept: "Change in cost per policy", fromEpisode: 7, format: "numeric", source: case2SrcFcamfr, unit: "%", tolerance: 0.5,
+    prompt: "On vehicle theft the FCA wrote: “Together, this amounts to a 70% increase in claim cost per policy from £13.52 to £22.95.” Check it: what is the increase (%), to one decimal?",
+    answer: 69.7,
+    explain: "22.95 ÷ 13.52 = 1.697, an increase of 69.7%, which the FCA rounds to 70%." };
+}
+/** Case 11: which driver was larger. */
+function case3Q6(rng) {
+  return c2Choice(rng, { id: "case3-q6", concept: "Splitting a trend into frequency and severity", fromEpisode: 7, source: case2SrcFcamfr,
+    prompt: "The FCA: theft “Average claims costs increased by 49% from £7,013 in 2019 to £10,420 in 2023”, and “theft claims frequency only increased by 14% (or 0.03 percentage points) from 0.19% in 2019 to 0.22%”. Which drove most of the 70%?",
+    explain: "1.14 × 1.49 = 1.70: both matter, but severity (+49%, partly dearer vehicles) is the larger part. Frequency is +14% (keyless theft). Levers differ: security rules and loadings for frequency, vehicle values and recoveries for severity." },
+  [["sev", "Severity, +49%, the larger part; frequency added 14%", "Right: 1.14 × 1.49 ≈ 1.70."],
+    ["freq", "Frequency, because 0.03 points is a big rise", "Less: in relative terms frequency rose 14% against severity's 49%."],
+    ["count", "Policy count, because more policies mean more thefts", "No: per-policy cost already divides by policies."]], "sev");
+}
+/** Case 12: replacement vehicles. */
+function case3Q7() {
+  return { id: "case3-q7", concept: "Growth of a claims head", fromEpisode: 7, format: "numeric", source: case2SrcMit, unit: "%", tolerance: 0.2,
+    prompt: "The Taskforce: “The FCA’s analysis found that the cost of replacement vehicles rose considerably over the period, increasing by almost 50% from £473 million to £699 million”. What is the exact increase (%), to one decimal?",
+    answer: 47.8,
+    explain: "699 ÷ 473 = 1.478, an increase of 47.8%, “almost 50%”." };
+}
+/** Case 12: the lever. */
+function case3Q8(rng) {
+  return c2Choice(rng, { id: "case3-q8", concept: "Cycle time drives hire cost", fromEpisode: 7, source: case2SrcMit,
+    prompt: "The report adds that “lead times before work begins have doubled and repair times have increased by 36%, which mean that cars have to be hired for longer to meet consumers’ needs.” Which lever best attacks this cost?",
+    explain: "Hire cost is days × daily rate. The days grew because cars waited longer to be repaired, so the biggest lever is cycle time: repair network capacity, parts and the time before work starts. The daily rate matters too, but it is not where most of the growth came from." },
+  [["cycle", "Cut cycle time: work with the repair network on lead times and repair days", "Right: the hire days grew because repairs took longer."],
+    ["refuse", "Stop offering replacement cars", "No: the cover promises them; removing it changes the product and the customer outcome."],
+    ["price", "Raise prices and leave claims alone", "Only part: price covers cost but leaves the cause untouched."]], "cycle");
+}
+/** Case 12: two figures for one quarter. */
+function case3Q9(rng) {
+  return c2Choice(rng, { id: "case3-q9", concept: "Reconcile before you report", fromEpisode: 3, source: case2SrcMit,
+    prompt: "One report gives: “The average annual premium paid by motorists fell by £56 between Q3 of 2024 and Q3 of 2025, from £607 to £551.” Later: “The average premium for Q3 2025 was £551, compared to £612 in the same quarter in 2024.” You need the Q3 2024 figure for a paper. What do you do?",
+    explain: "The same quarter appears as £607 and £612 (a fall of £56 or £61). Before using either, go to the underlying source (here the ABI tracker), check which basis and release each figure comes from, and cite that one. Do not average or pick the convenient one." },
+  [["check", "Check the underlying source and basis, then use and cite one figure", "Right: reconcile first; two numbers for one fact is a warning."],
+    ["avg", "Average them: £609.50", "No: an average of two possibly different bases is neither figure."],
+    ["any", "Use either: £5 does not matter", "No: the gap changes the fall from £56 to £61, and a reader will spot it."]], "check");
+}
+
+// Case file 4: growth, mix, partners and fraud.
+
+/** Case 13: average premium from premium and policy growth. */
+function case4Q1() {
+  return { id: "case4-q1", concept: "Premium growth = policy growth × average premium growth", fromEpisode: 4, format: "numeric", source: case2SrcPgr2, unit: "%", tolerance: 0.2,
+    prompt: "Progressive, Q2 2023: “For the second quarter, Personal Lines NPW were up 22% over the same period last year, with PIF growth up 13%.” Roughly how much did premium per policy rise (%), to one decimal?",
+    answer: 8,
+    explain: "1.22 ÷ 1.13 = 1.080, about 8.0% more premium per policy. Rough, since written premium and policies in force are timed differently, but it splits growth into volume (13%) and price and mix (8%)." };
+}
+/** Case 13: growing while short of target. */
+function case4Q2(rng) {
+  return c2Choice(rng, { id: "case4-q2", concept: "Growth against the profit target", fromEpisode: 1, source: case2SrcPgr2,
+    prompt: "In the same letter: “Our second quarter Personal Lines CR was 99.5, bringing our YTD CR to a 99.1, which did not meet our stated enterprise goal of a calendar year 96 CR.” Volume was growing fast. What is the sound response?",
+    explain: "Growth at 99.1 against a 96 target adds business that does not earn the target margin. Progressive slowed new business and took rate: “we pulled back our media spend in the second quarter, which had about a 2 point favorable impact on our Personal Lines CR for the second quarter.”" },
+  [["slow", "Slow growth and take rate until the book is back at its target", "Right: profit first; Progressive cut media spend and raised rates."],
+    ["more", "Grow faster to spread fixed costs", "No: more volume at 99 adds little profit and more risk."],
+    ["wait", "Wait for the year end", "No: the gap was known mid-year, and rate takes months to earn through."]], "slow");
+}
+/** Case 14: the funnel when new business is slowed. */
+function case4Q3(rng) {
+  const items = [["fewer", "Fewer new customers came in", true], ["stay", "Existing customers stayed longer", true], ["rate", "Premium rose faster than policy count, helped by rate", true],
+    ["conv", "Every channel converted better", false], ["accident", "The fall in applications was an accident", false]];
+  return { id: "case4-q3", concept: "Reading the funnel", fromEpisode: 4, format: "multiSelect", source: case2SrcPgr3,
+    prompt: "Progressive, Q3 2023: “We grew premiums despite an intended slowdown in new business applications, which dropped 15% for the quarter”, and “our estimated policy life expectancy (PLE) for our personal auto products increased about 8% in the quarter.” Policies in force grew 11%. Which statements fit? Select all that apply.",
+    options: rng.shuffle(items.map(([id, text, yes]) => ({ id, text, why: yes ? "Fits the letter." : id === "conv" ? "Not shown: applications fell, and the letter says both Agency and Direct new applications were down." : "No: the letter calls the slowdown “intended”." }))),
+    answer: items.filter((i) => i[2]).map((i) => i[0]),
+    explain: "Applications fell 15% on purpose; retention rose (life expectancy up about 8%), so the book still grew 11% in policies, and rate lifted premium (written premium up 23%) faster than policy count." };
+}
+/** Case 14: mix hides the trend. */
+function case4Q4(rng) {
+  return c2Choice(rng, { id: "case4-q4", concept: "A mix shift can hide a trend", fromEpisode: 6, source: case2SrcPgr3,
+    prompt: "On commercial auto: “However, we experienced a more moderate increase in total commercial auto severity due to a shift in our mix of business.” What must you check before calling the claims trend easier?",
+    explain: "A total can improve because the book moved towards segments with cheaper claims, while each segment's own trend is unchanged. Compare severity within each segment, like for like, before concluding." },
+  [["seg", "Severity within each segment, like for like", "Right: separate the mix effect from the trend."],
+    ["total", "Nothing: the total is what matters", "No: the total moved partly because the mix moved."],
+    ["freq", "Only frequency", "No: the question is whether severity improved within segments."]], "seg");
+}
+/** Case 15: a bank partner channel after big increases. */
+function case4Q5(rng) {
+  return c2Choice(rng, { id: "case4-q5", concept: "Watching a partner channel", fromEpisode: 10, source: case2SrcIag,
+    prompt: "IAG New Zealand's bank partner channel: “Key personal lines portfolios in this channel saw over 20% average premium increases, with stable renewal rates for home contents but modest declines in home and motor renewals.” What belongs on the partner scorecard next?",
+    explain: "After large increases, watch motor renewal rates against plan and the partner's expectations, the profit the increases bought, and customer outcomes (complaints, value). A partner can push back, or move its book, if its customers leave." },
+  [["card", "Motor renewal rates against plan, the margin gained, complaints, and the partner's view", "Right: volume, profit, customers and the relationship."],
+    ["none", "Nothing: renewals were only modestly down", "No: modest declines after over 20% increases need watching."],
+    ["cut", "Reverse the increases at once", "Too quick: check whether the margin gained outweighs the lost renewals first."]], "card");
+}
+/** Case 15: reported against underlying. */
+function case4Q6(rng) {
+  return c2Choice(rng, { id: "case4-q6", concept: "Reserve releases flatter a calendar year", fromEpisode: 2, source: case2SrcIag,
+    prompt: "IAG's intermediated business: “The reported insurance margin was 11.2% (FY23: 7.7%) which included prior year net reserve releases.” Its underlying margin was 9.6%. Which better shows this year's underwriting?",
+    explain: "Reserve releases are money set aside for past years' claims and no longer needed: they lift this year's reported result but say nothing about this year's business. The underlying 9.6% is the better guide." },
+  [["under", "The underlying 9.6%", "Right: it leaves out the help from past years' reserves."],
+    ["rep", "The reported 11.2%, because it is higher", "No: part of it comes from releasing reserves for earlier years."],
+    ["same", "They mean the same", "No: they differ by what is included, including the releases."]], "under");
+}
+/** Case 16: ghost broking in your own book. */
+function case4Q7(rng) {
+  const items = [["shared", "Many new policies sharing one email, phone or payment card", true], ["young", "A burst of young-driver sales through one route, many cancelled soon after", true],
+    ["docs", "Customers calling with documents that do not match your records", true], ["tenure", "Long-standing customers renewing as usual", false], ["rival", "A rival cutting prices", false]];
+  return { id: "case4-q7", concept: "Spotting ghost broking", fromEpisode: 9, format: "multiSelect", source: case2SrcScam,
+    prompt: "The FCA: “Ghost brokers are criminals posing as legitimate insurance brokers. They sell fake or invalid insurance policies, often for cars, at seemingly cheap prices.” “These fraudsters often use social media to target young drivers”. Which signs in your own new business would you investigate? Select all that apply.",
+    options: rng.shuffle(items.map(([id, text, yes]) => ({ id, text, why: yes ? "Worth investigating: it fits how ghost brokers buy and resell cover." : "Not a sign of ghost broking." }))),
+    answer: items.filter((i) => i[2]).map((i) => i[0]),
+    explain: "Ghost brokers often buy real policies with false details and resell them, so look for clusters of shared contact or payment details, bursts of young-driver sales with early cancellations, and mismatched documents. Renewals and rivals' prices are not signs." };
+}
+/** Case file 3. */
+const forumCaseFile3 = {
+  id: "case3", number: 3, title: "Inside the claims", world: "ep07", background: "#33241A", kicker: "Case file 3",
+  blurb: "The FCA and the Motor Insurance Taskforce take UK claims costs apart.",
+  quizHeading: "The case", quizLine: "Real pages, quoted. Pass mark: 80%.", scenes: [],
+  quiz: [case3Q1, case3Q2, case3Q3, case3Q4, case3Q5, case3Q6, case3Q7, case3Q8, case3Q9],
+  sheet: {
+    lines: [
+      { parts: [{ text: "Cost per policy", tone: "ember" }, { text: " = frequency × average claim" }], note: "0.119 × £3,293 ≈ £392 (FCA, 2023)." },
+      { parts: [{ text: "Changes multiply", tone: "amber" }, { text: ": (1 + a) × (1 + b) − 1" }], note: "Injury: 0.59 × 1.81 − 1 ≈ +6.8%." },
+      { parts: [{ text: "Recent injury years", tone: "plum" }, { text: " are immature" }], note: "Use the estimate of the final cost." },
+      { parts: [{ text: "Theft", tone: "ember" }, { text: ": severity +49%, frequency +14%" }], note: "1.14 × 1.49 ≈ +70% per policy." },
+      { parts: [{ text: "Hire cost", tone: "teal" }, { text: " = days × daily rate" }], note: "Longer repairs mean more days." },
+      { parts: [{ text: "Two figures, one fact", tone: "lime" }, { text: ": reconcile first" }], note: "£607 or £612? Check the source." },
+    ],
+    terms: [
+      { term: "Severity", definition: "the average cost of a claim." },
+      { term: "Frequency", definition: "claims per policy or per vehicle-year." },
+      { term: "Cycle time", definition: "days from a claim to the car's return." },
+      { term: "Replacement vehicle", definition: "a car provided while the customer's own is repaired." },
+      { term: "Third-party bodily injury", definition: "injury to others, the slowest and largest claims." },
+      { term: "Reconciliation", definition: "checking that figures for the same thing agree." },
+    ],
+  },
+};
+
+/** Case file 4. */
+const forumCaseFile4 = {
+  id: "case4", number: 4, title: "Growth, mix, partners and fraud", world: "ep08", background: "#1C3557", kicker: "Case file 4",
+  blurb: "Progressive, IAG and the FCA: growth that costs margin, mix that flatters, partners and ghost brokers.",
+  quizHeading: "The case", quizLine: "Real pages, quoted. Pass mark: 80%.", scenes: [],
+  quiz: [case4Q1, case4Q2, case4Q3, case4Q4, case4Q5, case4Q6, case4Q7],
+  sheet: {
+    lines: [
+      { parts: [{ text: "Premium growth", tone: "amber" }, { text: " = policies × premium per policy" }], note: "1.22 ÷ 1.13 ≈ +8% per policy." },
+      { parts: [{ text: "Growth below target", tone: "ember" }, { text: " = slow it, take rate" }], note: "99.1 against a 96 goal." },
+      { parts: [{ text: "Fewer sales", tone: "teal" }, { text: " + longer retention can still grow the book" }], note: "Applications −15%, policies +11%." },
+      { parts: [{ text: "Mix", tone: "plum" }, { text: " can make a total look better" }], note: "Check segments like for like." },
+      { parts: [{ text: "Reported − underlying", tone: "lime" }, { text: " = help from the past" }], note: "11.2% against 9.6% (IAG)." },
+      { parts: [{ text: "Ghost broking", tone: "ember" }, { text: ": shared details, young drivers, early cancels" }], note: "Cheap cover sold on social media." },
+    ],
+    terms: [
+      { term: "Policies in force", definition: "policies on the book at a date." },
+      { term: "Retention rate", definition: "share of renewals that stay." },
+      { term: "Mix", definition: "the shares of the book in each segment." },
+      { term: "Partner scorecard", definition: "a partner's volume, profit, customer and conduct measures." },
+      { term: "Prior-year development", definition: "changes to earlier years' claims estimates." },
+      { term: "Ghost broking", definition: "selling fake or invalid cover posing as a broker." },
+    ],
+  },
+};
+
+// ---- content/forum/cases_3.js ----
+/**
+ * cases_3.js — The Forum, case file 5: fairness rules and judging a remedy (Test-Achats, the
+ * FCA's pricing rules, its evaluation of them, and the Consumer Duty). Every quote was read on
+ * the linked page on 2026-12-13 and is logged in design/forum-sources.md. Figures are the
+ * page's own; rng only shuffles options.
+ */
+
+const case3SrcCuria = { label: "Court of Justice of the EU, Press release No 12/11, Test-Achats (1 March 2011)", url: "https://curia.europa.eu/jcms/upload/docs/application/pdf/2011-03/cp110012en.pdf" };
+const case3SrcGipp = { label: "FCA press release, loyalty penalty measures in home and motor insurance (28 May 2021)", url: "https://www.fca.org.uk/news/press-releases/fca-confirms-measures-protect-customers-loyalty-penalty-home-motor-insurance-markets" };
+const case3SrcEp252 = { label: "FCA, EP25/2: An evaluation of our GIPP remedies (July 2025)", url: "https://www.fca.org.uk/publication/corporate/ep25-2.pdf" };
+const case3SrcDuty = { label: "FCA press release, impending Consumer Duty deadline (10 May 2023)", url: "https://www.fca.org.uk/news/press-releases/fca-warns-impending-consumer-duty-deadline" };
+
+/** A choice question with shuffled options. */
+function c3Choice(rng, q, options, answer) {
+  return { ...q, format: "choice", options: rng.shuffle(options.map(([id, text, why]) => ({ id, text, why }))), answer };
+}
+/** Case 17: what Test-Achats forbids. */
+function case5Q1(rng) {
+  return c3Choice(rng, { id: "case5-q1", concept: "Gender and insurance pricing in the EU", fromEpisode: 15, source: case3SrcCuria,
+    prompt: "The EU Court of Justice: “Taking the gender of the insured individual into account as a risk factor in insurance contracts constitutes discrimination”, and the exemption “is invalid with effect from 21 December 2012.” What changed for an EU motor book?",
+    explain: "From 21 December 2012, sex could no longer be used to make one person's premium differ from another's. Premiums still differ by the other risk factors; the rule is unisex premiums and benefits, not one price for all." },
+  [["unisex", "From 21 December 2012, premiums may not differ because of the customer's sex", "Right: the ruling ends sex as a pricing factor."],
+    ["same", "Every customer must pay the same premium", "No: other risk factors still set the price; only sex is ruled out."],
+    ["date", "Gender pricing ended on the day of the judgment, 1 March 2011", "No: the Court set the end date as 21 December 2012."]], "unisex");
+}
+/** Case 17: what to watch after a factor is removed. */
+function case5Q2(rng) {
+  return c3Choice(rng, { id: "case5-q2", concept: "Removing a factor moves the mix", fromEpisode: 6, source: case3SrcCuria,
+    prompt: "After 21 December 2012 an insurer may no longer price by sex, so prices move towards an average for groups that differed. Under “the rule of unisex premiums and benefits”, what should the portfolio manager watch most closely?",
+    explain: "Moving to a shared price makes the cheaper-risk group dearer and the dearer-risk group cheaper. Customers respond, so the book's mix can drift towards the group whose price fell. Watch the mix, conversion and loss ratio by group, and price on lawful factors." },
+  [["mix", "Shifts in the mix of new business and loss ratio, as customers respond to the new prices", "Right: a price move towards the average invites mix shift."],
+    ["none", "Nothing: the average price is unchanged", "No: the average can hold while the mix moves underneath it."],
+    ["proxy", "Rebuild sex into prices through other factors chosen for that purpose", "No: deliberately recreating a banned factor defeats the rule."]], "mix");
+}
+/** Case 18: what the ban does to the new-business model. */
+function case5Q3(rng) {
+  return c3Choice(rng, { id: "case5-q3", concept: "Renewal margin can no longer fund cheap new business", fromEpisode: 13, source: case3SrcGipp,
+    prompt: "The FCA, on its rules for home and motor: “Many firms offer below-cost prices to attract new customers.” Under the new rules: “It is likely that firms will no longer offer unsustainably low-priced deals to some customers.” Why?",
+    explain: "Below-cost new business was paid for by raising prices on renewals year after year. Once a renewal price may not exceed the new-customer price, the later margin cannot be taken, so each customer's lifetime value must come from a price that covers the risk from the first year." },
+  [["ltv", "Losses on new customers can no longer be recouped by walking up their renewal prices", "Right: the rule removes the later margin the cheap deal relied on."],
+    ["ban", "The rules set a minimum price for new customers", "No: they cap renewal prices at the new-customer price; they set no minimum."],
+    ["claims", "New customers have fewer claims under the rules", "No: the rules change prices, not claims."]], "ltv");
+}
+/** Case 18: the new price gap. */
+function case5Q4() {
+  return { id: "case5-q4", concept: "Price gap between new and renewing customers", fromEpisode: 15, format: "numeric", source: case3SrcEp252, unit: "£", tolerance: 0.01,
+    prompt: "The FCA's evaluation of its rules (in force from 1 January 2022): “Insurers were required to offer renewing customers a price no higher than what they would pay as a new customer.” And: “Before our reforms, new customers were paying an average of £20.76 more than existing customers.” Then new customers' price “rose by £111.14”, existing customers' “by only £22.71”. What is the new gap (£)?",
+    picture: { kind: "table", title: "FCA, motor, average price", header: ["", "Before", "After"], rows: [["New customer", "£458.24", "£569.38"], ["Existing customer", "£437.48", "£460.19"]] },
+    answer: 109.19,
+    explain: "20.76 + 111.14 − 22.71 = £109.19 (check: £569.38 − £460.19 = £109.19). New customers now pay about £109 more than existing ones." };
+}
+/** Case 18: why a bigger gap counts as success. */
+function case5Q5(rng) {
+  return c3Choice(rng, { id: "case5-q5", concept: "Fair pricing follows risk, not tenure", fromEpisode: 15, source: case3SrcEp252,
+    prompt: "The FCA judged the wider gap a good outcome: “In the motor market, renewing customers pose significantly lower risks on average compared to new customers.” Why?",
+    explain: "Before the rules, loyal customers paid about the same as new ones despite lower risk: price walking. After them, new customers pay more, matching their higher risk, and renewing customers are no longer overcharged. Fair means priced on risk, not on how likely someone is to stay." },
+  [["risk", "Renewing customers are lower risk, so paying less than new customers matches risk", "Right: the old near-equal prices hid an overcharge on loyal customers."],
+    ["cheap", "Lower prices for anyone are always a good outcome", "No: the test is price against risk, not price alone."],
+    ["rule", "The rule required a £100 gap", "No: the rule caps renewal price at the equivalent new-customer price; it sets no gap."]], "risk");
+}
+/** Case 19: product quality is part of value. */
+function case5Q6(rng) {
+  return c3Choice(rng, { id: "case5-q6", concept: "Fair value includes what the cover pays", fromEpisode: 15, source: case3SrcEp252,
+    prompt: "The FCA: “In the motor market, we observe an increase in compulsory excess levels after the GIPP reforms came into force, meaning firms are less willing to pay out for the same premium level.” Under the Consumer Duty, why does this matter to a fair-value assessment?",
+    explain: "Value is what the customer gets for the price. A higher compulsory excess at the same premium pays out less, so value falls even though the price did not rise. The FCA notes its analysis is not causal, but the assessment must still look at the product, not only the price." },
+  [["value", "Value is cover for price: a higher excess at the same premium is less value", "Right: price held, cover shrank."],
+    ["price", "It does not matter, because the premium did not rise", "No: fair value weighs what the product pays out, not price alone."],
+    ["banned", "Raising an excess is banned", "No: it is allowed, but it must be weighed in the value assessment."]], "value");
+}
+/** Case 19: evidence for a motor fair-value assessment. */
+function case5Q7(rng) {
+  const items = [["claims", "Claims paid as a share of premium", true], ["excess", "Excess levels and how they changed", true], ["complaints", "Complaints and declined claims", true],
+    ["addons", "Add-on take-up and how often add-ons pay out", true], ["share", "The insurer's share price", false], ["ads", "The number of adverts run", false]];
+  return { id: "case5-q7", concept: "Evidence of fair value", fromEpisode: 13, format: "multiSelect", source: case3SrcDuty,
+    prompt: "The FCA: “The Duty will mean that consumers should receive communications they can understand, products and services that meet their needs and offer fair value, and they get the customer support they need, when they need it.” Which belong in a motor fair-value assessment? Select all that apply.",
+    options: rng.shuffle(items.map(([id, text, yes]) => ({ id, text, why: yes ? "Yes: it shows what customers get for what they pay." : "No: it says nothing about value to customers." }))),
+    answer: items.filter((i) => i[2]).map((i) => i[0]),
+    explain: "Fair value compares price with what customers receive: claims paid, excesses, declines and complaints, and whether add-ons pay out. The FCA asks firms to collect evidence that products represent fair value; share prices and advert counts are not that evidence." };
+}
+/** Case 20: before-and-after is not the effect. */
+function case5Q8(rng) {
+  return c3Choice(rng, { id: "case5-q8", concept: "Measure an action against a counterfactual", fromEpisode: 11, source: case3SrcEp252,
+    prompt: "Existing motor customers' prices rose £22.71, yet the FCA estimated the rules lowered motor prices: “The average fall in prices for motor customers was calculated at £6.63 per policy.” Its method: “Our causal analysis estimated the impact of our reforms on prices, holding other factors that may influence prices (such as inflation) constant.” Why both?",
+    explain: "A before-and-after change mixes the action with everything else that moved, here high inflation. The effect of an action is the difference from what would have happened without it, the counterfactual. Prices rose overall, yet were about £6.63 lower than they would otherwise have been." },
+  [["cf", "The effect is measured against what prices would have been without the rules, not against the old prices", "Right: with inflation, a rise can still be a saving."],
+    ["error", "One of the figures must be wrong", "No: they answer different questions."],
+    ["avg", "The £6.63 is an average of the two groups' rises", "No: it is a modelled effect, not an average of rises."]], "cf");
+}
+/** Case 20: payouts that fall because claims are young. */
+function case5Q9(rng) {
+  return c3Choice(rng, { id: "case5-q9", concept: "Immature data looks like improvement", fromEpisode: 3, source: case3SrcEp252,
+    prompt: "The FCA's data showed motor payouts falling after 2023, and it explained: “we anticipate that several claims from March 2023 onwards will not have been settled and are associated with a value of £0.” A colleague's chart shows motor payouts falling in the latest months. What do you say?",
+    explain: "Recent claims are not yet settled, so paid amounts start low and grow. A fall in the latest months is often immaturity, not improvement. Compare periods at the same age (development), or use incurred and reserving's estimates of the final cost." },
+  [["young", "The latest claims are not yet settled, so compare at the same age or use estimates of the final cost", "Right: an immature period always looks cheap."],
+    ["good", "Claims are improving: tell the committee", "No: the FCA itself put the fall down to unsettled claims."],
+    ["drop", "Delete the £0 claims from the data", "No: they are real claims still open, not errors."]], "young");
+}
+/** Case file 5. */
+const forumCaseFile5 = {
+  id: "case5", number: 5, title: "Fair prices and judging a remedy", world: "ep15", background: "#3D1A1A", kicker: "Case file 5",
+  blurb: "Test-Achats, the FCA's pricing rules, its own evaluation of them, and the Consumer Duty.",
+  quizHeading: "The case", quizLine: "Real pages, quoted. Pass mark: 80%.", scenes: [],
+  quiz: [case5Q1, case5Q2, case5Q3, case5Q4, case5Q5, case5Q6, case5Q7, case5Q8, case5Q9],
+  sheet: {
+    lines: [
+      { parts: [{ text: "EU, 21 December 2012", tone: "plum" }, { text: ": no pricing by sex" }], note: "Test-Achats, Court of Justice." },
+      { parts: [{ text: "UK, 1 January 2022", tone: "plum" }, { text: ": renewal price ≤ new-customer price" }], note: "FCA pricing rules for home and motor." },
+      { parts: [{ text: "New gap", tone: "amber" }, { text: " = 20.76 + 111.14 − 22.71" }], note: "£109.19: price now follows risk." },
+      { parts: [{ text: "Fair value", tone: "teal" }, { text: " = what the cover gives for the price" }], note: "A higher excess is less value." },
+      { parts: [{ text: "Effect", tone: "lime" }, { text: " = outcome − counterfactual" }], note: "Prices rose, yet £6.63 lower than without the rules." },
+      { parts: [{ text: "Young data", tone: "ember" }, { text: " looks cheap" }], note: "Unsettled claims show as £0." },
+    ],
+    terms: [
+      { term: "Fair pricing", definition: "prices that follow risk and cost, not loyalty or inertia." },
+      { term: "Price walking", definition: "raising renewal prices year after year for the same risk." },
+      { term: "Fair-value assessment", definition: "a firm's check that price matches what customers receive." },
+      { term: "Counterfactual", definition: "what would have happened without the action." },
+      { term: "Excess", definition: "the part of a claim the customer pays." },
+      { term: "Conduct risk", definition: "the risk of poor outcomes for customers." },
+    ],
+  },
+};
+
+// ---- content/forum/capstone_questions.js ----
+/**
+ * capstone_questions.js — the capstone's year-end review: twelve questions across the course,
+ * fresh figures each sitting.
+ */
+
+
+const capM = (v) => formatThousands(v);
+const capF1 = (v) => formatFixed(v, 1);
+
+function capQ01(rng) {
+  const lr = rng.pick([62, 64, 66.7, 68]);
+  const cut = rng.pick([0.03, 0.05, 0.08]);
+  const answer = labR(lr / (1 - cut), 1);
+  return { id: "capstone-q01", concept: "Loss ratio after matching a price cut", fromEpisode: 8, format: "numeric",
+    prompt: `A segment's loss ratio is ${capF1(lr)}%. You match a rival's ${formatFixed(cut * 100, 0)}% price cut with no change in claims. New loss ratio, to one decimal?`,
+    answer, tolerance: 0.05, unit: "%", explain: `${capF1(lr)} ÷ ${formatFixed(1 - cut, 2)} = ${capF1(answer)}%. Same claims, less premium.` };
+}
+function capQ02(rng) {
+  const exp = rng.pick([9, 16, 25, 36]);
+  const count = exp + Math.round(rng.pick([1.5, 2.5, 3.5]) * Math.sqrt(exp));
+  const z = (count - exp) / Math.sqrt(exp);
+  const answer = z > 3 ? "investigate" : z > 2 ? "watch" : "nothing";
+  return { id: "capstone-q02", concept: "Signal or noise", fromEpisode: 3, format: "choice",
+    prompt: `Expected ${exp} claims a month; this month ${count}. Amber beyond 2 standard deviations, red beyond 3. What do you do?`,
+    options: rng.shuffle([["nothing", "Nothing special: within normal noise"], ["watch", "Confirm the data and watch another month"], ["investigate", "Investigate now"]].map(([id, text]) => ({ id, text, why: id === answer ? `Right: (${count} − ${exp}) ÷ ${Math.sqrt(exp)} = ${formatFixed(z, 2)}.` : `Compare (${count} − ${exp}) ÷ ${Math.sqrt(exp)} = ${formatFixed(z, 2)} with 2 and 3.` }))),
+    answer, explain: `sd = √${exp} = ${Math.sqrt(exp)}; (${count} − ${exp}) ÷ ${Math.sqrt(exp)} = ${formatFixed(z, 2)} standard deviations.` };
+}
+function capQ03(rng) {
+  const lr = rng.pick([58, 60.5, 63]);
+  const share = rng.pick([25, 40]);
+  const sev = rng.pick([5, 7, 10]);
+  const answer = labR((lr * share * sev) / 10000, 1);
+  return { id: "capstone-q03", concept: "One cover's inflation on the book", fromEpisode: 7, format: "numeric",
+    prompt: `Loss ratio ${capF1(lr)}%. One cover carries ${share}% of claims and its severity rises ${sev}%. By how many points does the loss ratio rise, to one decimal?`,
+    answer, tolerance: 0.05, unit: "points", explain: `${capF1(lr)} × ${share}% × ${sev}% = ${capF1(answer)} points.` };
+}
+function capQ04(rng) {
+  const rel = rng.int(5, 20) * 10000;
+  const gwp = rng.int(40, 60) * 100000;
+  const answer = labR((rel / gwp) * 100, 1);
+  return { id: "capstone-q04", concept: "A reserve release in the calendar year", fromEpisode: 2, format: "numeric",
+    prompt: `Reserving releases ${capM(rel)} from last year's claims. Premium is ${capM(gwp)}. How many points does it take off the calendar-year loss ratio, to one decimal?`,
+    answer, tolerance: 0.05, unit: "points", explain: `${capM(rel)} ÷ ${capM(gwp)} = ${capF1(answer)} points. This year's own business is unchanged.` };
+}
+function capQ05(rng) {
+  const infl = rng.pick([1.06, 1.08, 1.1, 1.12]);
+  const rate = rng.pick([1.04, 1.05, 1.06]);
+  const answer = labR((infl / rate - 1) * 100, 2);
+  return { id: "capstone-q05", concept: "Rate adequacy gap", fromEpisode: 5, format: "numeric",
+    prompt: `Claims inflation ${formatFixed((infl - 1) * 100, 0)}%, rate taken ${formatFixed((rate - 1) * 100, 0)}%. By what percentage does the loss ratio rise over the year, to two decimals?`,
+    answer, tolerance: 0.011, unit: "%", explain: `${formatFixed(infl, 2)} ÷ ${formatFixed(rate, 2)} = ${formatFixed(infl / rate, 4)}: up ${formatFixed(answer, 2)}%.` };
+}
+function capQ06(rng) {
+  return { id: "capstone-q06", concept: "Diagnosing a sudden fall in sales", fromEpisode: 4, format: "choice",
+    prompt: "Quotes on one channel are normal but its sales fell to almost nothing overnight; other channels are normal. First call?",
+    options: rng.shuffle([
+      { id: "it", text: "Data and IT: check the rating and the feed", why: "Right: steady quotes with no sales on one channel point to a system fault." },
+      { id: "pricing", text: "Pricing: lower prices", why: "Prices did not change and other channels sell normally." },
+      { id: "marketing", text: "Marketing: more advertising", why: "Customers are already arriving; they cannot buy." },
+    ]), answer: "it", explain: "Quotes steady, sales collapsed on one channel only, overnight: the signature of a system or rating error." };
+}
+function capQ07(rng) {
+  const v = -rng.int(1, 5) * 1000;
+  const l = -rng.int(5, 25) * 1000;
+  return { id: "capstone-q07", concept: "Explaining a variance", fromEpisode: 12, format: "numeric",
+    prompt: `A month's result missed plan by ${capM(v + l)}. The volume effect was ${capM(v)}. What was the loss-ratio effect?`,
+    answer: l, tolerance: 0.5, explain: `${capM(v + l)} − (${capM(v)}) = ${capM(l)}. The parts must sum to the whole.` };
+}
+function capQ08(rng) {
+  const margin = rng.pick([60, 90, 120]);
+  const r = rng.pick([0.75, 0.8, 0.85]);
+  const cac = rng.pick([50, 80]);
+  const answer = labR(margin / (1 - r) - cac, 0);
+  return { id: "capstone-q08", concept: "Customer value", fromEpisode: 13, format: "numeric",
+    prompt: `Margin ${margin} a year, retention ${formatFixed(r * 100, 0)}%, acquisition cost ${cac}. Customer value?`,
+    answer, tolerance: 0.5, explain: `${margin} ÷ (1 − ${formatFixed(r, 2)}) − ${cac} = ${formatFixed(margin / (1 - r), 0)} − ${cac} = ${answer}.` };
+}
+function capQ09(rng) {
+  const claim = rng.pick([1.4, 1.8, 2.5, 3.2]);
+  const answer = labR(Math.min(Math.max(claim - 1, 0), 1), 1);
+  return { id: "capstone-q09", concept: "Reinsurance recovery", fromEpisode: 14, format: "numeric",
+    prompt: `An excess-of-loss layer of 1m xs 1m. A bodily-injury claim of ${formatFixed(claim, 1)}m. Recovery, in millions?`,
+    answer, tolerance: 0.05, unit: "m", explain: `Recovery = min(max(${formatFixed(claim, 1)} − 1, 0), 1) = ${formatFixed(answer, 1)}m.` };
+}
+function capQ10(rng) {
+  return { id: "capstone-q10", concept: "What a committee paper needs", fromEpisode: 15, format: "multiSelect",
+    prompt: "Which belong in a committee paper for a rate increase? Select all that apply.",
+    options: rng.shuffle([
+      { id: "evidence", text: "The evidence: claims trend and rate adequacy", why: "Needed: why the change." },
+      { id: "impact", text: "Impact by segment and on customers", why: "Needed: who is affected and how." },
+      { id: "fair", text: "A fairness check", why: "Needed: conduct is a design input." },
+      { id: "measure", text: "What will be measured afterwards", why: "Needed: how you will know it worked." },
+      { id: "rival", text: "A rival's internal pricing documents", why: "No: that information should not be obtained or shared." },
+    ]), answer: ["evidence", "impact", "fair", "measure"], explain: "Evidence, impact, fairness and measurement; never confidential competitor information." };
+}
+function capQ11(rng) {
+  return { id: "capstone-q11", concept: "Growth in the wrong place", fromEpisode: 6, format: "choice",
+    prompt: "The book grew 6% and the loss ratio rose, though no segment's own loss ratio changed. Why?",
+    options: rng.shuffle([
+      { id: "mix", text: "Growth came from the segment with the highest loss ratio: mix", why: "Right: the book is a weighted average of its segments." },
+      { id: "infl", text: "Claims inflation", why: "Inflation would move the segments' own loss ratios." },
+      { id: "noise", text: "Noise", why: "A steady shift in shares is not noise." },
+    ]), answer: "mix", explain: "When every segment stands still and the total moves, the weights moved: mix." };
+}
+function capQ12() {
+  return { id: "capstone-q12", concept: "Order of a portfolio response", fromEpisode: 11, format: "order",
+    prompt: "Put the response to a red loss-ratio month in order.",
+    items: [["data", "Confirm the data is right"], ["cause", "Diagnose the cause (frequency, severity, mix, large claims)"], ["options", "Estimate the options' impact"], ["agree", "Agree the action with the teams and committee"], ["measure", "Implement and measure"]].map(([id, text]) => ({ id, text })),
+    answer: ["data", "cause", "options", "agree", "measure"], explain: "Data, cause, options, agreement, measurement." };
+}
+
+const capQuestions = [capQ01, capQ02, capQ03, capQ04, capQ05, capQ06, capQ07, capQ08, capQ09, capQ10, capQ11, capQ12];
+
+// ---- content/forum/capstone.js ----
+/**
+ * capstone.js — The Forum's capstone: run the Tiny Book for a year. Six events arrive through
+ * the year; for each the learner reads the evidence, diagnoses the cause and chooses the move,
+ * then the hidden cause is revealed. Figures from bibleFigures.capstone (simulated year).
+ */
+
+
+const capF = bibleFigures.capstone;
+const capState = { tiles: [], group: null };
+
+/** Evidence tiles across the top, hidden, and a group for the choice. */
+function capEvidence(ctx, title, tiles) {
+  sceneText(ctx, ctx.root, title, 800, 80, { anchor: "middle", size: 32 });
+  const w = 330;
+  const gap = (1600 - tiles.length * w) / (tiles.length + 1);
+  capState.tiles = tiles.map((t, i) => {
+    const tile = tbTile(ctx, ctx.root, { x: gap + i * (w + gap), y: 110, w, h: 140, size: 40, ...t });
+    tile.group.style.opacity = "0";
+    return tile.group;
+  });
+  capState.group = ctx.el("g", {});
+}
+
+/** A capstone decision: show the evidence, ask, reveal. */
+function capDecision(id, title, evidenceTitle, tiles, spec, reveal, more) {
+  return {
+    id, title, kind: "decision",
+    setup: (ctx) => capEvidence(ctx, evidenceTitle, tiles),
+    beats: [
+      { caption: spec.caption, run: async (ctx) => { for (const t of capState.tiles) await sceneFadeIn(ctx, t, 250); } },
+      { caption: spec.question, run: (ctx) => labAsk(ctx, capState.group, { prompt: spec.prompt, answer: spec.answer, options: labOptions(spec.options, 330), hints: spec.hints }) },
+      { caption: reveal, run: (ctx) => ctx.wait(500), more },
+    ],
+  };
+}
+
+const capScene1 = {
+  id: "capstone-s1", title: "Your year", kind: "film",
+  setup: (ctx) => {
+    capState.tiles = ["Jan", "Apr", "Jun", "Aug", "Oct", "Dec"].map((m, i) => {
+      const g = ctx.el("g", { style: "opacity: 0" });
+      ctx.el("circle", { cx: 200 + i * 240, cy: 330, r: 46, style: "fill: var(--colour-amber)" }, g);
+      sceneText(ctx, g, m, 200 + i * 240, 340, { anchor: "middle", size: 28 }).style.fill = "#14232B";
+      return g;
+    });
+    ctx.el("line", { class: "tb-axis", x1: 150, y1: 330, x2: 1450, y2: 330 });
+  },
+  beats: [
+    { caption: "The capstone: you run the Tiny Book for a whole year. The figures are simulated; the hidden causes are real kinds of trouble.",
+      run: async (ctx) => { for (const t of capState.tiles) await sceneFadeIn(ctx, t, 200); },
+      more: "Each event gives you evidence on screen. Read it, decide what is most likely going on and what to do, and only then is the cause revealed. Every skill from the sixteen episodes is used at least once: noise, mix, rate adequacy, competitors, reserving and the committee." },
+    { caption: "Six events arrive through the year. For each: read the evidence, diagnose the cause, choose the move.",
+      run: (ctx) => ctx.wait(600) },
+  ],
+};
+
+const capA = capF.april;
+const capJ = capF.june;
+const capG = capF.august;
+const capO = capF.october;
+const capQ = capF.q3;
+const capD = capF.december;
+
+const capDecisions = [
+  capDecision("capstone-d1", "April: sales vanish", "April, week 2: price-comparison sales",
+    [{ label: "Quotes this week", value: "normal", tone: "premium" }, { label: "Sales this week", value: `${capA.pcw_sales_week}`, tone: "claims" }, { label: "Usual sales a week", value: `${capA.pcw_sales_normal}`, tone: "plan" }],
+    { caption: `Price-comparison quotes are normal, but sales fell to ${capA.pcw_sales_week} against about ${capA.pcw_sales_normal} a week. Direct sales are normal.`,
+      question: "What is the most likely cause?", prompt: "Most likely cause?", answer: "system",
+      options: [["system", "A rating or feed error on the comparison sites"], ["market", "The market fell this week"], ["price", "Our prices are suddenly too high"]],
+      hints: { market: "Quotes held steady: the customers are still there.", price: "Prices did not change, and direct sales held." } },
+    "It was a rating error: a broken feed showed prices no one could buy. Systems first, then pricing.",
+    "Quotes held while sales on one channel collapsed and direct sales were normal: the signature of a system fault, not of the market or of price. A sudden overnight change with no price move points to systems first (episode 1, episode 4)."),
+  capDecision("capstone-d2", "June: the loss ratio climbs", "June: claims by cover",
+    [{ label: "Claim counts", value: "normal", tone: "plan" }, { label: "Accidental damage severity", value: `+${capJ.severity_pct}%`, tone: "claims" }, { label: "Loss ratio", value: tbPct(capJ.lr_after), tone: "claims" }],
+    { caption: `Claim counts are normal, but the average accidental-damage claim is up ${capJ.severity_pct}%. The loss ratio is ${tbPct(capJ.lr_after)}.`,
+      question: "What is going on?", prompt: "Diagnosis?", answer: "inflation",
+      options: [["inflation", "Repair-cost inflation in accidental damage"], ["noise", "Noise: one bad month"], ["mix", "A shift towards young drivers"]],
+      hints: { noise: "Counts are normal: the rise is in cost per claim, steadily.", mix: "Mix would move claim counts and premiums, not one cover's severity." } },
+    `Repair inflation: ${capJ.severity_pct}% on a cover with ${capJ.ad_share_pct}% of claims adds about ${tbNum(capJ.lr_effect_pts, 1)} points.`,
+    `${tbPct(capJ.lr_before)} × ${capJ.ad_share_pct}% × ${capJ.severity_pct}% = ${tbNum(capJ.lr_effect_pts, 1)} points, taking the loss ratio to ${tbPct(capJ.lr_after)}. Severity rising on one cover with normal counts is claims inflation (episode 7): take it to pricing for the trend assumption and to claims for the repair network.`),
+  capDecision("capstone-d3", "August: a rival's price cut", "August: young drivers",
+    [{ label: "Rival's price cut", value: `${capG.cut_pct}%`, tone: "young" }, { label: "Young loss ratio", value: tbPct(capG.young_lr), tone: "claims" }, { label: "Young: claims + costs", value: tbPct(capG.young_cr), tone: "expense" }],
+    { caption: `A rival cut young-driver prices ${capG.cut_pct}%. Young drivers already use ${tbPct(capG.young_cr)} of every 100 on claims and costs.`,
+      question: "Follow, partly follow, or hold?", prompt: "Your move?", answer: "hold",
+      options: [["follow", "Match the 5% cut"], ["hold", "Hold price and watch volumes"], ["more", "Cut 10% to win the segment"]],
+      hints: { follow: `Matching takes the loss ratio to ${tbPct(capG.match_lr)}: claims and costs ${tbPct(capG.match_cr)}, a loss.`, more: "Deeper cuts make the loss bigger on every policy you win." } },
+    `Hold. Matching would push young drivers to ${tbPct(capG.match_lr)} + 30 = ${tbPct(capG.match_cr)}: a loss on every policy.`,
+    `A 5% lower price with the same claims: ${tbPct(capG.young_lr)} ÷ 0.95 = ${tbPct(capG.match_lr)}. Add 30 of costs: ${tbPct(capG.match_cr)}, over 100. The rival may be mispricing; you do not have to follow it into losses (episode 8).`),
+  capDecision("capstone-d4", "October: a spike", "October: young-driver claims",
+    [{ label: "Claims this month", value: `${capO.count}`, tone: "young" }, { label: "Expected", value: tbNum(capO.expected, 2), tone: "plan" }, { label: "Standard deviation", value: tbNum(capO.sd, 2), tone: "plan" }],
+    { caption: `${capO.count} young-driver claims against ${tbNum(capO.expected, 2)} expected: (${capO.count} − ${tbNum(capO.expected, 2)}) ÷ ${tbNum(capO.sd, 2)} = ${tbNum(capO.sds, 2)} standard deviations.`,
+      question: "Act now, watch another month, or investigate data?", prompt: "Your move?", answer: "watch",
+      options: [["act", "Raise young-driver prices now"], ["watch", "Amber: confirm the data, watch another month"], ["ignore", "Ignore it entirely"]],
+      hints: { act: "Between 2 and 3 standard deviations happens by chance about once in 40 months: confirm first.", ignore: "Amber deserves a look and a watch, not nothing." } },
+    `November came back at ${capO.november}. It was noise: acting would have repriced a segment on one unlucky month.`,
+    "Amber (2 to 3 standard deviations) means confirm and watch; red (beyond 3) means investigate now. One amber month is weak evidence; two in a row is a signal (episode 3)."),
+  capDecision("capstone-d5", "Q3: a better quarter?", "Q3: reserving's update",
+    [{ label: "Accident-year loss ratio", value: tbPct(capQ.accident_lr), tone: "claims" }, { label: "Prior-year release", value: tbMoney(capQ.release), tone: "profit" }, { label: "Calendar-year loss ratio", value: tbPct(capQ.calendar_lr), tone: "premium" }],
+    { caption: `The calendar-year loss ratio improved to ${tbPct(capQ.calendar_lr)}. Reserving released ${tbMoney(capQ.release)} from last year's claims.`,
+      question: "Is this year's business better?", prompt: "Better business?", answer: "no",
+      options: [["yes", "Yes: the loss ratio fell"], ["no", "No: this year's own loss ratio rose; the release flatters it"], ["unsure", "Cannot tell from this"]],
+      hints: { yes: "Look at this year's own claims: the accident-year loss ratio.", unsure: "The two views on screen are enough to answer." } },
+    `No. This year's own loss ratio is ${tbPct(capQ.accident_lr)}; the release takes ${tbNum(capQ.release_pts, 1)} points off the calendar view.`,
+    `${tbMoney(capQ.release)} ÷ ${tbMoney(capQ.gwp)} = ${tbNum(capQ.release_pts, 1)} points; ${tbPct(capQ.accident_lr)} − ${tbNum(capQ.release_pts, 1)} = ${tbPct(capQ.calendar_lr)}. A release is good news about last year, not this year's business (episode 2).`),
+  capDecision("capstone-d6", "December: the committee", "December: next year's rate",
+    [{ label: "Claims inflation", value: tbPct(capD.inflation_pct), tone: "claims" }, { label: "Rate taken this year", value: tbPct(capD.rate_taken_pct), tone: "premium" }, { label: "Year-2 loss ratio if nothing", value: tbPct(capD.lr2_pct), tone: "claims" }],
+    { caption: `Claims inflation runs at ${tbPct(capD.inflation_pct)}; this year's rate was ${tbPct(capD.rate_taken_pct)}. With no more rate the loss ratio reaches ${tbPct(capD.lr2_pct)}.`,
+      question: "What goes to the pricing committee?", prompt: "Your paper", answer: "paper",
+      options: [["paper", "+10% with evidence, segment impacts and a fairness check"], ["eight", "+8% again: it worked this year"], ["wait", "No change until the loss ratio settles"]],
+      hints: { eight: `8% against 10% inflation leaves a ${tbNum(capD.gap_pct, 2)}% gap every year.`, wait: "Waiting lets the gap compound." } },
+    "The committee approves +10%, with the fairness check attached. Your year is done.",
+    `Rate needed to hold the loss ratio against ${tbPct(capD.inflation_pct)} inflation: ${tbPct(capD.rate_needed_pct)}. The paper shows the evidence, the impact by segment and on customers, the fairness check, and what will be measured afterwards (episode 15).`),
+];
+
+const forumCapstoneEpisode = {
+  id: "capstone", number: 17, title: "Run the Tiny Book for a year", world: "ep16", background: "#1D1442",
+  kicker: "The capstone", blurb: "Six events in a simulated year: diagnose each, act, and report to the committee.", quizHeading: "The year-end review",
+  scenes: [capScene1, ...capDecisions], quiz: capQuestions, sheet: { lines: [], terms: [] },
+};
+
 // ---- content/forum/forum.js ----
 /**
  * forum.js — The Forum: the case bank, in case files of rising difficulty, and
@@ -6062,13 +6826,15 @@ const practiceGuides = practiceGuidesList;
  * `quizLine` (the opening card's line, e.g. "Real pages, quoted. Pass mark: 80%.").
  *
  * Cases must be real: quote only text read on the page, short, with a link.
+ * Sources and the date each was read are logged in design/forum-sources.md.
  */
 
-/** The case files, easiest first. */
-const forumCaseFiles = [];
 
-/** The capstone episode, or null until it is built. */
-const forumCapstone = null;
+/** The case files, easiest first. */
+const forumCaseFiles = [forumCaseFile1, forumCaseFile2, forumCaseFile3, forumCaseFile4, forumCaseFile5];
+
+/** The capstone episode: a simulated year with the Tiny Book. */
+const forumCapstone = forumCapstoneEpisode;
 
 // ---- content/course/catalogue.js ----
 /**
@@ -6654,12 +7420,22 @@ function quizFrameRender(options) {
   if (question.source) {
     // A case quotes a real page: name it, and link to it in a new tab.
     const link = svgEl("a", { href: question.source.url, target: "_blank", rel: "noopener", class: "quiz-source" }, frame);
-    svgText(`Source: ${question.source.label} ↗`, { x: 1490, y: 124, "text-anchor": "end" }, link);
+    // Below the Lock in tab, centred, so it never meets the concept line or a long prompt.
+    svgText(`Source: ${question.source.label} ↗`, { x: 800, y: 882, "text-anchor": "middle" }, link);
   }
-  const lines = textWrapLines(question.prompt, 1380,
-    (text) => text.length * quizFrameAdvance * quizFramePromptSize);
+  // A long prompt (a quoted case, say) is set smaller so it still fits in three lines' height.
+  const wrapAt = (size) => textWrapLines(question.prompt, 1380, (text) => text.length * quizFrameAdvance * size);
+  let lines = wrapAt(quizFramePromptSize);
+  let size = quizFramePromptSize;
+  let lead = 46;
+  if (lines.length > 3) {
+    size = 30;
+    lead = 36;
+    lines = wrapAt(size);
+  }
   lines.forEach((line, lineIndex) => {
-    svgText(line, { class: "quiz-prompt", x: 110, y: 176 + lineIndex * 46 }, frame);
+    const node = svgText(line, { class: "quiz-prompt", x: 110, y: 176 + lineIndex * lead }, frame);
+    if (size !== quizFramePromptSize) node.style.fontSize = `${size}px`;
   });
 
   const group = svgEl("g", { class: "quiz-area" }, frame);
@@ -7256,7 +8032,7 @@ const quizChoiceX = 260;
 const quizChoiceWidth = 1080;
 const quizChoiceTop = 264;
 /** Where the options start after a prompt of three lines or more. */
-const quizChoiceTopAfterLong = 296;
+const quizChoiceTopAfterLong = 316;
 const quizChoiceHeight = 84;
 const quizChoiceGap = 14;
 const quizChoiceFontSize = 26;

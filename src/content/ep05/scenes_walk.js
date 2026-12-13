@@ -126,7 +126,6 @@ export const ep05Scene2 = {
     {
       caption: "A price walk goes from last year's average to this year's in steps, each one a factor: rate × mix × risk change.",
       run: (ctx) => ep05WalkShow(ctx, 0),
-      more: "The walk multiplies because each step is a percentage of where the last step left the average. Start from last year's average premium, apply each factor in turn, and you must land exactly on this year's average. If you do not, something is missing from the walk.",
     },
     {
       caption: `Mix first. Young drivers, who pay most, grew from ${tbMoney(bibleFigures.tiny_book.segments.young.pif)} to ${tbMoney(ep05Mix.young_pif_after)}. With no price changed, the average rises to ${ep05P(ep05Walk.after_mix)}: × ${tbNum(ep05Walk.mix_factor, 5)}.`,
@@ -205,7 +204,6 @@ export const ep05Decision1 = {
           await sceneFadeIn(ctx, node, 400);
         }
       },
-      more: "Calling premium change 'rate' is the classic reporting error. It flatters the book: mix brings premium, but the young drivers who brought it also bring their own claims. Only rate is a higher price for the same risk.",
     },
   ],
 };

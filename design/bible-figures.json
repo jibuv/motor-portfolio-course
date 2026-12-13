@@ -616,6 +616,134 @@
    "reinsurance_cost": 100000
   }
  },
+ "ep03": {
+  "chart": {
+   "expected": 16.67,
+   "sd": 4.08,
+   "policies_per_month": 83.33,
+   "upper_2sd": 24.83,
+   "upper_3sd": 28.91,
+   "lower_2sd": 8.51,
+   "lower_3sd": 4.43,
+   "two_sd": 8.16,
+   "three_sd": 12.24,
+   "high_month": 25,
+   "high_month_sds": 2.04,
+   "excess": 8.33,
+   "chance_one_in": 30,
+   "chance_pct": 3.4,
+   "year_chance_pct": 34,
+   "simulated": [
+    17,
+    14,
+    20,
+    15,
+    18,
+    13,
+    16,
+    22,
+    15,
+    19,
+    12,
+    17
+   ],
+   "simulated_mean": 16.5,
+   "next_month": 17,
+   "next_month_sds": 0.08,
+   "months": [
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+    "Jan",
+    "Feb",
+    "Mar"
+   ]
+  },
+  "small": {
+   "policies": 500,
+   "policies_per_month": 41.67,
+   "frequency": 0.09,
+   "expected": 3.75,
+   "sd": 1.94,
+   "two_sd": 3.88,
+   "upper_2sd": 7.63,
+   "high_month": 8,
+   "ratio_to_expected": 2.13,
+   "high_month_sds": 2.19
+  },
+  "dashboard": {
+   "tiles": [
+    {
+     "key": "premium",
+     "label": "Written premium",
+     "value": 416000,
+     "plan": 440000,
+     "change_pct": -5.5,
+     "rag": "amber"
+    },
+    {
+     "key": "pif",
+     "label": "Policies in force",
+     "value": 8500,
+     "plan": 8500,
+     "change_pct": 0.0,
+     "rag": "green"
+    },
+    {
+     "key": "new",
+     "label": "New policies",
+     "value": 172,
+     "plan": 175,
+     "change_pct": -1.7,
+     "rag": "green"
+    },
+    {
+     "key": "young",
+     "label": "Young-driver claims",
+     "value": 25,
+     "plan": 16.67,
+     "sds": 2.04,
+     "rag": "amber"
+    },
+    {
+     "key": "prestige",
+     "label": "Prestige claims",
+     "value": 4,
+     "plan": 3.75,
+     "sds": 0.13,
+     "rag": "green"
+    },
+    {
+     "key": "lr",
+     "label": "Loss ratio, year to date",
+     "value": 61.0,
+     "plan": 60.5,
+     "change_pts": 0.5,
+     "rag": "green"
+    }
+   ],
+   "tolerance_pct": 3,
+   "red_pct": 6,
+   "tolerance_pts": 2,
+   "red_pts": 4,
+   "plan_premium": 440000,
+   "mi_premium": 416000,
+   "finance_premium": 429000,
+   "gap": 13000,
+   "mi_change_pct": -5.5,
+   "finance_change_pct": -2.5,
+   "restated_rag": "green",
+   "january_premium": 436000
+  }
+ },
  "ep05": {
   "like_for_like": {
    "before": 1200,
@@ -1255,6 +1383,132 @@
    "fall_from_june_pct": -3.1
   }
  },
+ "ep09": {
+  "rule": {
+   "share_pct": 3,
+   "rule_lr_pct": 110,
+   "rows": [
+    {
+     "key": "young",
+     "name": "Young drivers",
+     "pif": 1000,
+     "premium": 1200000,
+     "claims": 800000,
+     "lr_pct": 66.7,
+     "cut_pif": 30,
+     "cut_premium": 36000,
+     "cut_claims": 39600,
+     "left_pif": 970,
+     "left_premium": 1164000,
+     "left_claims": 760400,
+     "left_lr_pct": 65.3
+    },
+    {
+     "key": "mature",
+     "name": "Mature drivers",
+     "pif": 4000,
+     "premium": 1800000,
+     "claims": 1024000,
+     "lr_pct": 56.9,
+     "cut_pif": 120,
+     "cut_premium": 54000,
+     "cut_claims": 59400,
+     "left_pif": 3880,
+     "left_premium": 1746000,
+     "left_claims": 964600,
+     "left_lr_pct": 55.2
+    },
+    {
+     "key": "families",
+     "name": "Families",
+     "pif": 3000,
+     "premium": 1650000,
+     "claims": 1020000,
+     "lr_pct": 61.8,
+     "cut_pif": 90,
+     "cut_premium": 49500,
+     "cut_claims": 54450,
+     "left_pif": 2910,
+     "left_premium": 1600500,
+     "left_claims": 965550,
+     "left_lr_pct": 60.3
+    },
+    {
+     "key": "prestige",
+     "name": "Prestige cars",
+     "pif": 500,
+     "premium": 500000,
+     "claims": 270000,
+     "lr_pct": 54.0,
+     "cut_pif": 15,
+     "cut_premium": 15000,
+     "cut_claims": 16500,
+     "left_pif": 485,
+     "left_premium": 485000,
+     "left_claims": 253500,
+     "left_lr_pct": 52.3
+    }
+   ],
+   "pif": 8500,
+   "premium": 5150000,
+   "claims": 3114000,
+   "lr_pct": 60.5,
+   "costs": 1545000,
+   "result": 491000,
+   "cut_pif": 255,
+   "cut_premium": 154500,
+   "cut_claims": 169950,
+   "cut_costs": 46350,
+   "cut_result": -61800,
+   "left_pif": 8245,
+   "left_premium": 4995500,
+   "left_claims": 2944050,
+   "left_costs": 1498650,
+   "left_lr_pct": 58.9,
+   "lr_change_pts": -1.6,
+   "pif_change_pct": -3.0,
+   "result_after": 552800,
+   "result_gain": 61800,
+   "result_fixed_costs": 506450,
+   "gain_fixed_costs": 15450,
+   "per_100_claims": 110,
+   "per_100_costs": 30,
+   "per_100_result": -40
+  },
+  "conversion": {
+   "quotes": 70000,
+   "declined": 2100,
+   "sales_before": 2100,
+   "lost_sales": 63,
+   "sales_after": 2037,
+   "before_pct": 3.0,
+   "after_pct": 2.9,
+   "accepted_quotes": 67900,
+   "on_accepted_pct": 3.0
+  },
+  "tools": {
+   "target_lr_pct": 70,
+   "rule_lr_pct": 110,
+   "breakeven_factor": 1.571,
+   "breakeven_loading_pct": 57.1,
+   "gap_pts": 40,
+   "small_lr_pct": 77,
+   "small_factor": 1.1,
+   "small_loading_pct": 10.0
+  },
+  "monitoring": {
+   "quotes": 70000,
+   "declined": 2100,
+   "decline_rate_pct": 3.0,
+   "referred": 1400,
+   "referral_rate_pct": 2.0,
+   "overridden": 840,
+   "override_rate_pct": 60,
+   "leaked": 105,
+   "should_decline": 2205,
+   "leakage_pct": 4.8
+  }
+ },
  "ep11": {
   "impact": {
    "rate_pct": 5,
@@ -1694,6 +1948,242 @@
    "left_unexplained_pts": -0.25
   }
  },
+ "ep12": {
+  "plan": {
+   "start": 8500,
+   "renewals": 6800,
+   "sales": 2100,
+   "end": 8900,
+   "exposure": 8700,
+   "avg_premium_now": 605.88,
+   "earned_factor": 1.04,
+   "premium_vy": 630.12,
+   "loss_cost_now": 366.35,
+   "inflation_factor": 1.1,
+   "loss_cost_vy": 402.99,
+   "premium": 5482044,
+   "claims": 3506013,
+   "extra_claims": 0,
+   "costs": 1644613,
+   "loss_ratio_pct": 64.0,
+   "result": 331418
+  },
+  "this_year_result": 491000,
+  "this_year_lr_pct": 60.5,
+  "earned_rate_pct": 4.0,
+  "inflation_pct": 10.0,
+  "rate_lr1_pct": 64.0,
+  "scenarios": [
+   {
+    "name": "Base plan",
+    "note": "10% inflation, 8% rate",
+    "loss_ratio_pct": 64.0,
+    "result": 331418,
+    "change": 0,
+    "claims": 3506013,
+    "premium": 5482044,
+    "loss_cost_vy": 402.99,
+    "premium_vy": 630.12
+   },
+   {
+    "name": "Inflation shock",
+    "note": "15% inflation",
+    "loss_ratio_pct": 66.9,
+    "result": 172121,
+    "change": -159297,
+    "claims": 3665310,
+    "premium": 5482044,
+    "loss_cost_vy": 421.3,
+    "premium_vy": 630.12
+   },
+   {
+    "name": "Price war",
+    "note": "rate held at 0%",
+    "loss_ratio_pct": 66.5,
+    "result": 183796,
+    "change": -147622,
+    "claims": 3506013,
+    "premium": 5271156,
+    "loss_cost_vy": 402.99,
+    "premium_vy": 605.88
+   },
+   {
+    "name": "Weather year",
+    "note": "a storm adds 150,000",
+    "loss_ratio_pct": 66.7,
+    "result": 181418,
+    "change": -150000,
+    "claims": 3656013,
+    "premium": 5482044,
+    "loss_cost_vy": 402.99,
+    "premium_vy": 630.12
+   }
+  ],
+  "sensitivity": {
+   "rows": [
+    {
+     "inflation_pct": 6,
+     "loss_cost_vy": 388.33,
+     "claims": 3378471,
+     "loss_ratio_pct": 61.6,
+     "result": 458960
+    },
+    {
+     "inflation_pct": 7,
+     "loss_cost_vy": 391.99,
+     "claims": 3410313,
+     "loss_ratio_pct": 62.2,
+     "result": 427118
+    },
+    {
+     "inflation_pct": 8,
+     "loss_cost_vy": 395.66,
+     "claims": 3442242,
+     "loss_ratio_pct": 62.8,
+     "result": 395189
+    },
+    {
+     "inflation_pct": 9,
+     "loss_cost_vy": 399.32,
+     "claims": 3474084,
+     "loss_ratio_pct": 63.4,
+     "result": 363347
+    },
+    {
+     "inflation_pct": 10,
+     "loss_cost_vy": 402.99,
+     "claims": 3506013,
+     "loss_ratio_pct": 64.0,
+     "result": 331418
+    },
+    {
+     "inflation_pct": 11,
+     "loss_cost_vy": 406.65,
+     "claims": 3537855,
+     "loss_ratio_pct": 64.5,
+     "result": 299576
+    },
+    {
+     "inflation_pct": 12,
+     "loss_cost_vy": 410.31,
+     "claims": 3569697,
+     "loss_ratio_pct": 65.1,
+     "result": 267734
+    },
+    {
+     "inflation_pct": 13,
+     "loss_cost_vy": 413.98,
+     "claims": 3601626,
+     "loss_ratio_pct": 65.7,
+     "result": 235805
+    },
+    {
+     "inflation_pct": 14,
+     "loss_cost_vy": 417.64,
+     "claims": 3633468,
+     "loss_ratio_pct": 66.3,
+     "result": 203963
+    },
+    {
+     "inflation_pct": 15,
+     "loss_cost_vy": 421.3,
+     "claims": 3665310,
+     "loss_ratio_pct": 66.9,
+     "result": 172121
+    },
+    {
+     "inflation_pct": 16,
+     "loss_cost_vy": 424.97,
+     "claims": 3697239,
+     "loss_ratio_pct": 67.4,
+     "result": 140192
+    }
+   ],
+   "per_point": 31872
+  },
+  "bridge": {
+   "plan_gwp": 430000,
+   "actual_gwp": 410000,
+   "gwp_gap": -20000,
+   "gwp_gap_pct": -4.7,
+   "plan_lr_pct": 62.0,
+   "actual_lr_pct": 65.5,
+   "lr_gap_pts": 3.5,
+   "plan_result": 34400,
+   "actual_result": 18450,
+   "shortfall": -15950,
+   "volume_effect": -1600,
+   "loss_ratio_effect": -14350,
+   "plan_margin_pct": 8.0,
+   "split_pts": {
+    "price": 1.0,
+    "mix": 0.5,
+    "claims": 2.0
+   },
+   "parts": {
+    "price": -4100,
+    "mix": -2050,
+    "claims": -8200
+   },
+   "bars": [
+    {
+     "label": "Plan",
+     "value": 34400,
+     "kind": "total"
+    },
+    {
+     "label": "Volume",
+     "value": -1600,
+     "kind": "step"
+    },
+    {
+     "label": "Price",
+     "value": -4100,
+     "kind": "step"
+    },
+    {
+     "label": "Mix",
+     "value": -2050,
+     "kind": "step"
+    },
+    {
+     "label": "Claims",
+     "value": -8200,
+     "kind": "step"
+    },
+    {
+     "label": "Actual",
+     "value": 18450,
+     "kind": "total"
+    }
+   ]
+  },
+  "year": {
+   "months": [
+    34400,
+    34400,
+    34400,
+    34400,
+    34400,
+    34400,
+    18450,
+    18450,
+    18450
+   ],
+   "plan_month": 34400,
+   "plan_year": 412800,
+   "ytd": 261750,
+   "plan_ytd": 309600,
+   "ytd_gap": -47850,
+   "reforecast": 317100,
+   "reforecast_gap": -95700,
+   "claims_months": [
+    -8200,
+    -8200,
+    -8200
+   ]
+  }
+ },
  "ep14": {
   "claims": {
    "rows": [
@@ -1872,5 +2362,166 @@
    "big_extra_kept": 500000,
    "bad_year_change": -460000
   }
+ },
+ "ep15": {
+  "tenure": {
+   "rows": [
+    {
+     "key": "new",
+     "name": "New customers",
+     "pif": 2100,
+     "premium": 570,
+     "enbp": 570,
+     "gap": 0,
+     "diff_pct": 0.0,
+     "gwp": 1197000
+    },
+    {
+     "key": "t2",
+     "name": "2 to 3 years",
+     "pif": 2400,
+     "premium": 595,
+     "enbp": 578,
+     "gap": 17,
+     "diff_pct": 2.9,
+     "gwp": 1428000
+    },
+    {
+     "key": "t4",
+     "name": "4 to 6 years",
+     "pif": 2200,
+     "premium": 620,
+     "enbp": 585,
+     "gap": 35,
+     "diff_pct": 6.0,
+     "gwp": 1364000
+    },
+    {
+     "key": "t7",
+     "name": "7 years or more",
+     "pif": 1800,
+     "premium": 645,
+     "enbp": 586,
+     "gap": 59,
+     "diff_pct": 10.1,
+     "gwp": 1161000
+    }
+   ],
+   "pif": 8500,
+   "gwp": 5150000
+  },
+  "renewal": {
+   "quote": 645,
+   "enbp": 586,
+   "over": 59,
+   "cap": 586,
+   "over_pct": 10.1,
+   "cut_pct": 9.1
+  },
+  "fair_value": {
+   "core_claims_per_100": 60.5,
+   "addon_sold": 2000,
+   "addon_price": 30,
+   "addon_premium": 60000,
+   "addon_claims": 7200,
+   "addon_claims_per_100": 12.0
+  },
+  "complaints": {
+   "months": [
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+   ],
+   "rows": [
+    {
+     "key": "price",
+     "name": "Renewal price",
+     "counts": [
+      8,
+      9,
+      7,
+      9,
+      18,
+      24
+     ]
+    },
+    {
+     "key": "claims",
+     "name": "Claims handling",
+     "counts": [
+      14,
+      13,
+      15,
+      14,
+      15,
+      13
+     ]
+    },
+    {
+     "key": "other",
+     "name": "Everything else",
+     "counts": [
+      6,
+      5,
+      6,
+      7,
+      6,
+      6
+     ]
+    }
+   ],
+   "totals": [
+    28,
+    27,
+    28,
+    30,
+    39,
+    43
+   ],
+   "price_first": 8,
+   "price_last": 24,
+   "price_multiple": 3.0
+  },
+  "paper": {
+   "rate_pct": 8,
+   "premium": 5150000,
+   "premium_impact": 412000,
+   "inflation_pct": 10.0,
+   "lr0_pct": 60.5,
+   "lr1_pct": 64.0,
+   "lr2_pct": 67.8,
+   "gap_pct": 1.85
+  },
+  "loading": {
+   "extra_pct": 4,
+   "quote": 645,
+   "loaded": 670.8,
+   "enbp": 586,
+   "diff_before_pct": 10.1,
+   "diff_after_pct": 14.5
+  },
+  "dated": [
+   {
+    "market": "EU",
+    "date": "December 2012",
+    "year": 2012,
+    "rule": "no price difference between women and men for the same risk"
+   },
+   {
+    "market": "UK",
+    "date": "January 2022",
+    "year": 2022,
+    "rule": "a renewal price may not exceed the equivalent new-business price"
+   },
+   {
+    "market": "UK",
+    "date": "July 2023",
+    "year": 2023,
+    "rule": "the Consumer Duty: good outcomes for retail customers, including fair value"
+   }
+  ]
  }
 }

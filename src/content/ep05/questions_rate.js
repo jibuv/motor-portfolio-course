@@ -31,7 +31,7 @@ export function ep05Q06(rng) {
   const answer = adequate ? "rate" : "no";
   const sign = (v) => { const p = Number.isInteger(v) ? 0 : 2; return v >= 0 ? `+${ep05RateF(v, p)}%` : `${ep05RateF(v, p)}%`; };
   return { id: "ep05-q06", concept: "Judging rate adequacy", fromEpisode: 5, format: "choice",
-    prompt: `Average premium changed ${sign(prem)}. Using the board, is the book adequately priced?`,
+    prompt: `Average premium changed ${sign(prem)}. Using the table, is the book adequately priced?`,
     picture: { kind: "table", title: "This year", header: ["Measure", "Change"], rows: [["Average premium", sign(prem)], ["Mix", sign(mix)], ["Rate written", sign(written)], ["Rate earned this year", sign(earned)], ["Claims inflation", sign(infl)]] },
     options: rng.shuffle([
       { id: "prem", text: "Judge by average premium against claims inflation", why: "Average premium carries mix, which brings its own claims. Only earned rate buys margin against inflation." },
@@ -105,7 +105,7 @@ export function ep05Q10(rng) {
   const last = nb - rng.int(2, 6) * 10;
   return { id: "ep05-q10", concept: "Renewal pricing under a dated rule", fromEpisode: 5, format: "choice",
     prompt: "Dated example, UK, 2022. Using the table, what is the most this customer's renewal price can be under that rule?",
-    picture: { kind: "table", title: "One renewing customer", header: ["Price", "Amount"], rows: [["Paid last year", formatThousands(last)], ["Renewal on the new rates", formatThousands(renew)], ["Same cover as a new customer", formatThousands(nb)]] },
+    picture: { kind: "table", title: "One renewing customer", header: ["Price", "Amount"], rows: [["Paid last year", formatThousands(last)], ["Renewal at new rates", formatThousands(renew)], ["As a new customer", formatThousands(nb)]] },
     options: rng.shuffle([
       { id: "nb", text: formatThousands(nb), why: "Right: the renewal price may not exceed the equivalent new-business price." },
       { id: "renew", text: formatThousands(renew), why: `No: ${formatThousands(renew)} is above the equivalent new-business price of ${formatThousands(nb)}.` },
