@@ -416,6 +416,48 @@
    "loss_cost_now": 366.35
   }
  },
+ "capstone": {
+  "april": {
+   "pcw_sales_normal": 27,
+   "pcw_sales_week": 4,
+   "direct_sales_normal": 13
+  },
+  "june": {
+   "severity_pct": 7,
+   "ad_share_pct": 40,
+   "lr_effect_pts": 1.7,
+   "lr_before": 60.5,
+   "lr_after": 62.2
+  },
+  "august": {
+   "cut_pct": 5,
+   "young_lr": 66.7,
+   "match_lr": 70.2,
+   "match_cr": 100.2,
+   "young_cr": 96.7
+  },
+  "october": {
+   "count": 26,
+   "november": 17,
+   "expected": 16.67,
+   "sd": 4.08,
+   "sds": 2.29
+  },
+  "q3": {
+   "release": 120000,
+   "gwp": 5150000,
+   "release_pts": 2.3,
+   "accident_lr": 64.0,
+   "calendar_lr": 61.7
+  },
+  "december": {
+   "inflation_pct": 10.0,
+   "rate_needed_pct": 10.0,
+   "rate_taken_pct": 8.0,
+   "gap_pct": 1.85,
+   "lr2_pct": 67.8
+  }
+ },
  "ep01": {
   "segments": [
    {
@@ -557,6 +599,7 @@
    "calendar_change_pts": -1.6,
    "ay_change_pts": 1.3,
    "calendar_combined_pct": 87.6,
+   "release_pts": 2.9,
    "calendar_result": 641000
   },
   "gross_net": {
@@ -1637,9 +1680,18 @@
    "young_cost_before": 800,
    "young_cost_now": 960,
    "young_lr_now_pct": 80.0,
+   "young_premium_plus5": 1260.0,
+   "young_lr_plus5_pct": 76.2,
    "young_extra": 160000,
    "other_extra": 46000,
    "gwp": 5150000
+  },
+  "before_after": {
+   "before_pct": 3.0,
+   "after_pct": 2.45,
+   "gap_pts": -0.55,
+   "usual_september_pts": -0.3,
+   "left_unexplained_pts": -0.25
   }
  },
  "ep14": {

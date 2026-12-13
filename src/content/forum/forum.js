@@ -7,10 +7,15 @@
  * `quizLine` (the opening card's line, e.g. "Real pages, quoted. Pass mark: 80%.").
  *
  * Cases must be real: quote only text read on the page, short, with a link.
+ * Sources and the date each was read are logged in design/forum-sources.md.
  */
 
+import { forumCaseFile1, forumCaseFile2 } from "./cases_1.js";
+import { forumCaseFile3, forumCaseFile4 } from "./cases_2.js";
+import { forumCaseFile5 } from "./cases_3.js";
+
 /** The case files, easiest first. */
-export const forumCaseFiles = [];
+export const forumCaseFiles = [forumCaseFile1, forumCaseFile2, forumCaseFile3, forumCaseFile4, forumCaseFile5];
 
 /** The capstone episode, or null until it is built. */
 export const forumCapstone = null;

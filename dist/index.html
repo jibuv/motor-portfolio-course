@@ -4036,7 +4036,7 @@ const courseEpisodes = courseEpisodeRows.map(([number, id, title, colour, accent
  */
 
 /** Every figure in the course bible. */
-const bibleFigures = Object.freeze({"as_of":"2026-12","tiny_book":{"expense_ratio_pct":30.0,"segments":{"young":{"name":"Young drivers","pif":1000,"premium":1200,"frequency":0.2,"severity":4000,"loss_cost":800,"gwp":1200000,"claims":800000,"claim_count":200,"loss_ratio_pct":66.7,"combined_ratio_pct":96.7},"mature":{"name":"Mature drivers","pif":4000,"premium":450,"frequency":0.08,"severity":3200,"loss_cost":256,"gwp":1800000,"claims":1024000,"claim_count":320,"loss_ratio_pct":56.9,"combined_ratio_pct":86.9},"families":{"name":"Families","pif":3000,"premium":550,"frequency":0.1,"severity":3400,"loss_cost":340,"gwp":1650000,"claims":1020000,"claim_count":300,"loss_ratio_pct":61.8,"combined_ratio_pct":91.8},"prestige":{"name":"Prestige cars","pif":500,"premium":1000,"frequency":0.09,"severity":6000,"loss_cost":540,"gwp":500000,"claims":270000,"claim_count":45,"loss_ratio_pct":54.0,"combined_ratio_pct":84.0}},"segment_order":["young","mature","families","prestige"],"book":{"pif":8500,"gwp":5150000,"claims":3114000,"claim_count":865,"avg_premium":605.88,"frequency":0.1018,"loss_ratio_pct":60.5,"expense_ratio_pct":30.0,"combined_ratio_pct":90.5,"underwriting_result":491000}},"scenarios":{"mix_shift":{"young_pif_after":1500,"before":{"pif":8500,"gwp":5150000,"claims":3114000,"claim_count":865,"avg_premium":605.88,"frequency":0.1018,"loss_ratio_pct":60.5,"expense_ratio_pct":30.0,"combined_ratio_pct":90.5,"underwriting_result":491000},"after":{"pif":9000,"gwp":5750000,"claims":3514000,"claim_count":965,"avg_premium":638.89,"frequency":0.1072,"loss_ratio_pct":61.1,"expense_ratio_pct":30.0,"combined_ratio_pct":91.1,"underwriting_result":511000},"avg_premium_factor":1.05448,"avg_premium_change_pct":5.45},"price_walk":{"rate_pct":8.0,"rate_factor":1.08,"mix_factor":1.05448,"mix_pct":5.45,"combined_factor":1.13884,"combined_pct":13.88,"added_wrongly_pct":13.45,"avg_before":605.88,"avg_after":690.0},"earned_rate":{"written_pct":8.0,"year1_share":0.5,"year1_pct":4.0,"year2_pct":8.0},"rate_adequacy":{"inflation_pct":10.0,"lr0_pct":60.5,"earned_factor_y1":1.04,"inflation_factor":1.1,"lr1_pct":64.0,"lr2_pct":67.8,"rate_needed_pct":10.0,"gap_pct":1.85},"funnel":{"quotes":70000,"sales":2100,"invited":8500,"renewed":6800,"conversion_pct":3.0,"retention_pct":80.0,"lapse_pct":20.0,"pif_next":8900,"pif_change_pct":4.7,"standstill_sales":1700,"standstill_conversion_pct":2.4},"elasticity":{"elasticity":-3,"base_conversion_pct":3.0,"moves":[{"price_change_pct":-5,"factor":1.166,"conversion_pct":3.5},{"price_change_pct":5,"factor":0.864,"conversion_pct":2.59}]},"customer_value":{"premium":500,"loss_ratio_pct":62,"expense_ratio_pct":20,"acquisition_cost":80,"margin":90,"cases":[{"retention_pct":80,"expected_years":5.0,"margin_stream":450,"value":370},{"retention_pct":85,"expected_years":6.67,"margin_stream":600,"value":520}],"stream_uplift_pct":33,"value_uplift_pct":41},"plan_vs_actual":{"plan_gwp":430000,"actual_gwp":410000,"gwp_gap":-20000,"gwp_gap_pct":-4.7,"plan_lr_pct":62.0,"actual_lr_pct":65.5,"lr_gap_pts":3.5,"plan_result":34400,"actual_result":18450,"shortfall":-15950,"volume_effect":-1600,"loss_ratio_effect":-14350},"noise":{"policies_per_month":83.33,"expected":16.67,"sd":4.08,"upper_2sd":24.83,"upper_3sd":28.91,"high_month":25,"high_month_sds":2.04},"reinsurance":{"claim":2500000,"retention":1000000,"limit":1000000,"recovery":1000000,"net":1500000,"above_layer":500000},"book_check":{"exact_claims":3114000.0}},"ep01":{"segments":[{"key":"young","name":"Young drivers","premium":1200000,"costs":360000,"claims":800000,"left":40000,"left_per_100":3.3},{"key":"mature","name":"Mature drivers","premium":1800000,"costs":540000,"claims":1024000,"left":236000,"left_per_100":13.1},{"key":"families","name":"Families","premium":1650000,"costs":495000,"claims":1020000,"left":135000,"left_per_100":8.2},{"key":"prestige","name":"Prestige cars","premium":500000,"costs":150000,"claims":270000,"left":80000,"left_per_100":16.0}],"book_costs":1545000,"book_left":491000,"book_left_per_100":9.5,"closest_to_loss":"young","earns_most":"mature"}});
+const bibleFigures = Object.freeze({"as_of":"2026-12","tiny_book":{"expense_ratio_pct":30.0,"segments":{"young":{"name":"Young drivers","pif":1000,"premium":1200,"frequency":0.2,"severity":4000,"loss_cost":800,"gwp":1200000,"claims":800000,"claim_count":200,"loss_ratio_pct":66.7,"combined_ratio_pct":96.7},"mature":{"name":"Mature drivers","pif":4000,"premium":450,"frequency":0.08,"severity":3200,"loss_cost":256,"gwp":1800000,"claims":1024000,"claim_count":320,"loss_ratio_pct":56.9,"combined_ratio_pct":86.9},"families":{"name":"Families","pif":3000,"premium":550,"frequency":0.1,"severity":3400,"loss_cost":340,"gwp":1650000,"claims":1020000,"claim_count":300,"loss_ratio_pct":61.8,"combined_ratio_pct":91.8},"prestige":{"name":"Prestige cars","pif":500,"premium":1000,"frequency":0.09,"severity":6000,"loss_cost":540,"gwp":500000,"claims":270000,"claim_count":45,"loss_ratio_pct":54.0,"combined_ratio_pct":84.0}},"segment_order":["young","mature","families","prestige"],"book":{"pif":8500,"gwp":5150000,"claims":3114000,"claim_count":865,"avg_premium":605.88,"frequency":0.1018,"loss_ratio_pct":60.5,"expense_ratio_pct":30.0,"combined_ratio_pct":90.5,"underwriting_result":491000}},"scenarios":{"mix_shift":{"young_pif_after":1500,"before":{"pif":8500,"gwp":5150000,"claims":3114000,"claim_count":865,"avg_premium":605.88,"frequency":0.1018,"loss_ratio_pct":60.5,"expense_ratio_pct":30.0,"combined_ratio_pct":90.5,"underwriting_result":491000},"after":{"pif":9000,"gwp":5750000,"claims":3514000,"claim_count":965,"avg_premium":638.89,"frequency":0.1072,"loss_ratio_pct":61.1,"expense_ratio_pct":30.0,"combined_ratio_pct":91.1,"underwriting_result":511000},"avg_premium_factor":1.05448,"avg_premium_change_pct":5.45},"price_walk":{"rate_pct":8.0,"rate_factor":1.08,"mix_factor":1.05448,"mix_pct":5.45,"combined_factor":1.13884,"combined_pct":13.88,"added_wrongly_pct":13.45,"avg_before":605.88,"avg_after":690.0},"earned_rate":{"written_pct":8.0,"year1_share":0.5,"year1_pct":4.0,"year2_pct":8.0},"rate_adequacy":{"inflation_pct":10.0,"lr0_pct":60.5,"earned_factor_y1":1.04,"inflation_factor":1.1,"lr1_pct":64.0,"lr2_pct":67.8,"rate_needed_pct":10.0,"gap_pct":1.85},"funnel":{"quotes":70000,"sales":2100,"invited":8500,"renewed":6800,"conversion_pct":3.0,"retention_pct":80.0,"lapse_pct":20.0,"pif_next":8900,"pif_change_pct":4.7,"standstill_sales":1700,"standstill_conversion_pct":2.4},"elasticity":{"elasticity":-3,"base_conversion_pct":3.0,"moves":[{"price_change_pct":-5,"factor":1.166,"conversion_pct":3.5},{"price_change_pct":5,"factor":0.864,"conversion_pct":2.59}]},"customer_value":{"premium":500,"loss_ratio_pct":62,"expense_ratio_pct":20,"acquisition_cost":80,"margin":90,"cases":[{"retention_pct":80,"expected_years":5.0,"margin_stream":450,"value":370},{"retention_pct":85,"expected_years":6.67,"margin_stream":600,"value":520}],"stream_uplift_pct":33,"value_uplift_pct":41},"plan_vs_actual":{"plan_gwp":430000,"actual_gwp":410000,"gwp_gap":-20000,"gwp_gap_pct":-4.7,"plan_lr_pct":62.0,"actual_lr_pct":65.5,"lr_gap_pts":3.5,"plan_result":34400,"actual_result":18450,"shortfall":-15950,"volume_effect":-1600,"loss_ratio_effect":-14350},"noise":{"policies_per_month":83.33,"expected":16.67,"sd":4.08,"upper_2sd":24.83,"upper_3sd":28.91,"high_month":25,"high_month_sds":2.04},"reinsurance":{"claim":2500000,"retention":1000000,"limit":1000000,"recovery":1000000,"net":1500000,"above_layer":500000},"book_check":{"exact_claims":3114000.0}},"tiny_more":{"channels":{"direct":{"name":"Direct (web and phone)","quotes":10000,"sales":700,"invited":4250,"renewed":3570,"cost_per_sale":90,"conversion_pct":7.0,"retention_pct":84.0,"acquisition_total":63000},"pcw":{"name":"Price-comparison sites","quotes":60000,"sales":1400,"invited":4250,"renewed":3230,"cost_per_sale":55,"conversion_pct":2.33,"retention_pct":76.0,"acquisition_total":77000},"order":["direct","pcw"]},"covers":{"total":3114000,"rows":[{"key":"accidental_damage","name":"Accidental damage","share_pct":40,"claims":1245600},{"key":"tp_property","name":"Third-party property damage","share_pct":25,"claims":778500},{"key":"tp_injury","name":"Third-party bodily injury","share_pct":25,"claims":778500},{"key":"theft","name":"Theft","share_pct":5,"claims":155700},{"key":"windscreen","name":"Windscreen","share_pct":5,"claims":155700}]}},"lab":{"mi":{"months":[{"month":1,"claims":14,"sds":-0.65,"status":"green"},{"month":2,"claims":19,"sds":0.57,"status":"green"},{"month":3,"claims":17,"sds":0.08,"status":"green"},{"month":4,"claims":12,"sds":-1.14,"status":"green"},{"month":5,"claims":21,"sds":1.06,"status":"green"},{"month":6,"claims":16,"sds":-0.16,"status":"green"},{"month":7,"claims":25,"sds":2.04,"status":"amber"},{"month":8,"claims":15,"sds":-0.41,"status":"green"},{"month":9,"claims":18,"sds":0.33,"status":"green"},{"month":10,"claims":13,"sds":-0.9,"status":"green"},{"month":11,"claims":30,"sds":3.27,"status":"red"},{"month":12,"claims":17,"sds":0.08,"status":"green"}],"expected":16.67,"sd":4.08,"upper_2sd":24.83,"upper_3sd":28.91,"lower_2sd":8.51},"bridge":{"gwp0":5150000,"gwp_mixed":5750000,"gwp1":6210000,"pif0":8500,"pif1":9000,"change":1060000,"volume":302941,"mix":297059,"rate":460000},"action":{"new_before":900,"renewals":2100,"factor":0.864,"new_after":778,"loss_cost":340,"before":{"pif":3000,"premium":550,"gwp":1650000,"claims":1020000,"costs":495000,"left":135000,"loss_ratio_pct":61.8},"after":{"pif":2878,"premium":577.5,"gwp":1662045,"claims":978520,"costs":498614,"left":184911,"loss_ratio_pct":58.9},"left_change":49911},"plan":{"pif":8900,"avg_premium":654.35,"loss_cost":402.99,"gwp":5823715,"claims":3586611,"costs":1747115,"result":489989,"loss_ratio_pct":61.6,"avg_now":605.88,"loss_cost_now":366.35}},"ep01":{"segments":[{"key":"young","name":"Young drivers","premium":1200000,"costs":360000,"claims":800000,"left":40000,"left_per_100":3.3},{"key":"mature","name":"Mature drivers","premium":1800000,"costs":540000,"claims":1024000,"left":236000,"left_per_100":13.1},{"key":"families","name":"Families","premium":1650000,"costs":495000,"claims":1020000,"left":135000,"left_per_100":8.2},{"key":"prestige","name":"Prestige cars","premium":500000,"costs":150000,"claims":270000,"left":80000,"left_per_100":16.0}],"book_costs":1545000,"book_left":491000,"book_left_per_100":9.5,"closest_to_loss":"young","earns_most":"mature"},"ep02":{"written_earned":{"gwp":5150000,"earned_in_year":2575000,"unearned_year_end":2575000,"steady_from_last_year":2575000,"steady_earned":5150000,"policy_premium":1200,"july_earned":600,"july_unearned":600,"april_months":9,"april_earned":900},"first_year":{"claims":1557000,"lr_on_written_pct":30.2,"lr_on_earned_pct":60.5},"claims_split":{"total":3114000,"paid":1800000,"case_reserves":800000,"ibnr":514000,"large":300000,"catastrophe":150000,"attritional":2664000},"pnl":{"premium":5150000,"claims":3114000,"commission":618000,"other_expenses":927000,"costs":1545000,"result":491000,"loss_ratio_pct":60.5,"commission_ratio_pct":12.0,"expense_ratio_pct":18.0,"combined_ratio_pct":90.5,"commission_pct":12,"other_expense_pct":18},"per_policy":{"policies":8500,"avg_premium":605.88,"claim_count":865,"avg_claim":3600,"loss_cost":366.35,"loss_ratio_pct":60.5},"mix":{"rows":[{"key":"young","name":"Young drivers","premium":1200000,"share_pct":23.3,"combined_ratio_pct":96.7},{"key":"mature","name":"Mature drivers","premium":1800000,"share_pct":35.0,"combined_ratio_pct":86.9},{"key":"families","name":"Families","premium":1650000,"share_pct":32.0,"combined_ratio_pct":91.8},{"key":"prestige","name":"Prestige cars","premium":500000,"share_pct":9.7,"combined_ratio_pct":84.0}],"weighted_combined_pct":90.5},"years":{"premium":5150000,"last_booked":3050000,"last_lr_pct":59.2,"last_restated":2900000,"last_restated_lr_pct":56.3,"release":150000,"this_ay_claims":3114000,"this_ay_lr_pct":60.5,"calendar_claims":2964000,"calendar_lr_pct":57.6,"calendar_change_pts":-1.6,"ay_change_pts":1.3,"calendar_combined_pct":87.6,"calendar_result":641000},"gross_net":{"gross_premium":5150000,"reinsurance_premium":150000,"net_premium":5000000,"gross_claims":3114000,"reinsurer_pays":50000,"net_claims":3064000,"net_lr_pct":61.3,"costs":1545000,"gross_result":491000,"net_result":391000,"reinsurance_cost":100000}},"ep05":{"like_for_like":{"before":1200,"factor":1.08,"after":1296.0},"walk":{"before":605.88,"mix_factor":1.05448,"mix_pct":5.45,"after_mix":638.89,"risk_factor":1.0,"after_risk":638.89,"rate_factor":1.08,"rate_pct":8.0,"after":690.0,"combined_factor":1.13884,"combined_pct":13.88,"check_factor":1.13884,"added_wrongly_pct":13.45},"earned":{"written_pct":8.0,"year1_share_pct":50,"year1_pct":4.0,"year2_pct":8.0,"months":[{"month":1,"written_pct":8.0,"earned_pct":0.33},{"month":2,"written_pct":8.0,"earned_pct":1.0},{"month":3,"written_pct":8.0,"earned_pct":1.67},{"month":4,"written_pct":8.0,"earned_pct":2.33},{"month":5,"written_pct":8.0,"earned_pct":3.0},{"month":6,"written_pct":8.0,"earned_pct":3.67},{"month":7,"written_pct":8.0,"earned_pct":4.33},{"month":8,"written_pct":8.0,"earned_pct":5.0},{"month":9,"written_pct":8.0,"earned_pct":5.67},{"month":10,"written_pct":8.0,"earned_pct":6.33},{"month":11,"written_pct":8.0,"earned_pct":7.0},{"month":12,"written_pct":8.0,"earned_pct":7.67},{"month":13,"written_pct":8.0,"earned_pct":8.0},{"month":14,"written_pct":8.0,"earned_pct":8.0},{"month":15,"written_pct":8.0,"earned_pct":8.0},{"month":16,"written_pct":8.0,"earned_pct":8.0},{"month":17,"written_pct":8.0,"earned_pct":8.0},{"month":18,"written_pct":8.0,"earned_pct":8.0},{"month":19,"written_pct":8.0,"earned_pct":8.0},{"month":20,"written_pct":8.0,"earned_pct":8.0},{"month":21,"written_pct":8.0,"earned_pct":8.0},{"month":22,"written_pct":8.0,"earned_pct":8.0},{"month":23,"written_pct":8.0,"earned_pct":8.0},{"month":24,"written_pct":8.0,"earned_pct":8.0}],"year1_monthly_average_pct":4.0},"squeeze":{"rows":[{"year":0,"premium":100.0,"claims":60.5,"costs":30.0,"outgo":90.5,"margin":9.5,"inflation_factor":1.0,"loss_ratio_pct":60.5},{"year":1,"premium":104.0,"claims":66.6,"costs":31.2,"outgo":97.8,"margin":6.2,"inflation_factor":1.1,"loss_ratio_pct":64.0},{"year":2,"premium":108.0,"claims":73.2,"costs":32.4,"outgo":105.6,"margin":2.4,"inflation_factor":1.21,"loss_ratio_pct":67.8}],"inflation_pct":10.0,"rate_needed_pct":10.0,"gap_factor":1.0185,"gap_pct":1.85,"lr1_pct":64.0,"lr2_pct":67.8,"two_year_factor":1.21},"slider":{"rows":[{"rate_pct":0,"premium":100,"lr2_pct":73.2},{"rate_pct":1,"premium":101,"lr2_pct":72.5},{"rate_pct":2,"premium":102,"lr2_pct":71.8},{"rate_pct":3,"premium":103,"lr2_pct":71.1},{"rate_pct":4,"premium":104,"lr2_pct":70.4},{"rate_pct":5,"premium":105,"lr2_pct":69.7},{"rate_pct":6,"premium":106,"lr2_pct":69.1},{"rate_pct":7,"premium":107,"lr2_pct":68.4},{"rate_pct":8,"premium":108,"lr2_pct":67.8},{"rate_pct":9,"premium":109,"lr2_pct":67.2},{"rate_pct":10,"premium":110,"lr2_pct":66.5},{"rate_pct":11,"premium":111,"lr2_pct":65.9},{"rate_pct":12,"premium":112,"lr2_pct":65.4},{"rate_pct":13,"premium":113,"lr2_pct":64.8},{"rate_pct":14,"premium":114,"lr2_pct":64.2},{"rate_pct":15,"premium":115,"lr2_pct":63.7},{"rate_pct":16,"premium":116,"lr2_pct":63.1},{"rate_pct":17,"premium":117,"lr2_pct":62.6},{"rate_pct":18,"premium":118,"lr2_pct":62.0},{"rate_pct":19,"premium":119,"lr2_pct":61.5},{"rate_pct":20,"premium":120,"lr2_pct":61.0},{"rate_pct":21,"premium":121,"lr2_pct":60.5},{"rate_pct":22,"premium":122,"lr2_pct":60.0}],"claims":73.2,"two_year_factor":1.21,"hold_rate_pct":21},"renewals":{"bands":[{"change_pct":0,"customers":425},{"change_pct":4,"customers":1700},{"change_pct":8,"customers":4250},{"change_pct":12,"customers":1700},{"change_pct":16,"customers":425}],"total":8500,"average_pct":8.0},"check":{"intended_pct":8.0,"rows":[{"key":"young","name":"Young drivers","premium":1200000,"share_pct":23.3,"achieved_if_missed_pct":6.14},{"key":"mature","name":"Mature drivers","premium":1800000,"share_pct":35.0,"achieved_if_missed_pct":5.2},{"key":"families","name":"Families","premium":1650000,"share_pct":32.0,"achieved_if_missed_pct":5.44},{"key":"prestige","name":"Prestige cars","premium":500000,"share_pct":9.7,"achieved_if_missed_pct":7.22}],"missed":"young","achieved_pct":6.14}},"ep08":{"matching":{"premium":1200,"loss_cost":800,"costs":360,"margin":40,"margin_pct":3.33,"elasticity":-3,"base_conversion_pct":3.0,"match_conversion_pct":3.5,"keep_share_pct":70,"hold":{"price":1200,"costs":360,"margin":40,"sales":100,"total_margin":4000,"loss_ratio_pct":66.7,"combined_ratio_pct":96.7},"match":{"cut_pct":5.0,"price":1140,"costs":342,"margin":-2,"given_up":42,"factor":1.166,"sales":116.6,"loss_ratio_pct":70.2,"combined_ratio_pct":100.2,"total_margin":-233,"breakeven_sales":null,"breakeven_gain_pct":null,"predicted_gain_pct":16.6},"half":{"cut_pct":2.5,"price":1170,"costs":351,"margin":19,"given_up":21,"factor":1.079,"sales":107.9,"loss_ratio_pct":68.4,"combined_ratio_pct":98.4,"total_margin":2050,"breakeven_sales":210.5,"breakeven_gain_pct":110.5,"predicted_gain_pct":7.9}},"ranking":{"rows":[{"key":"us","name":"Us","before":1200,"after":1200},{"key":"a","name":"Rival A","before":1220,"after":1159},{"key":"b","name":"Rival B","before":1185,"after":1185},{"key":"c","name":"Rival C","before":1260,"after":1260},{"key":"d","name":"Rival D","before":1310,"after":1310}],"cutter":"a","cutter_after":1159,"rank_before":2,"rank_after":3,"rank_half":2,"rank_match":1},"steps":[{"cut_pct":0.0,"price":1200,"margin":40,"factor":1.0,"sales":100.0,"total_margin":4000,"rank":3},{"cut_pct":0.5,"price":1194,"margin":36,"factor":1.015,"sales":101.5,"total_margin":3654,"rank":3},{"cut_pct":1.0,"price":1188,"margin":32,"factor":1.031,"sales":103.1,"total_margin":3299,"rank":3},{"cut_pct":1.5,"price":1182,"margin":27,"factor":1.046,"sales":104.6,"total_margin":2824,"rank":2},{"cut_pct":2.0,"price":1176,"margin":23,"factor":1.062,"sales":106.2,"total_margin":2443,"rank":2},{"cut_pct":2.5,"price":1170,"margin":19,"factor":1.079,"sales":107.9,"total_margin":2050,"rank":2},{"cut_pct":3.0,"price":1164,"margin":15,"factor":1.096,"sales":109.6,"total_margin":1644,"rank":2},{"cut_pct":3.5,"price":1158,"margin":11,"factor":1.113,"sales":111.3,"total_margin":1224,"rank":1},{"cut_pct":4.0,"price":1152,"margin":6,"factor":1.13,"sales":113.0,"total_margin":678,"rank":1},{"cut_pct":4.5,"price":1146,"margin":2,"factor":1.148,"sales":114.8,"total_margin":230,"rank":1},{"cut_pct":5.0,"price":1140,"margin":-2,"factor":1.166,"sales":116.6,"total_margin":-233,"rank":1}],"position":{"rows":[{"key":"young","name":"Young drivers","ours":1200,"market":1150,"index":104.3,"gap_pct":4.3},{"key":"mature","name":"Mature drivers","ours":450,"market":465,"index":96.8,"gap_pct":-3.2},{"key":"families","name":"Families","ours":550,"market":540,"index":101.9,"gap_pct":1.9},{"key":"prestige","name":"Prestige cars","ours":1000,"market":1050,"index":95.2,"gap_pct":-4.8}],"book_premium":5150000},"shares":{"our_premium":5150000,"market_premium":515000000,"market_share_pct":1.0,"our_quotes":60000,"site_searches":1200000,"quote_share_pct":5.0},"market_index":{"months":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug"],"values":[100.0,100.4,100.9,101.1,100.8,100.6,98.2,97.5],"start":100.0,"peak":101.1,"latest":97.5,"fall_from_june_pct":-3.1}},"ep11":{"impact":{"rate_pct":5,"nb_factor":0.864,"ren_factor":0.952,"new_before":200,"renewals_before":800,"new_after":173,"renewals_after":762,"policies":935,"policies_change":-65,"policies_change_pct":-6.5,"premium":1260.0,"gwp":1178100,"gwp_change":-21900,"gwp_change_pct":-1.8,"costs":353430,"claims":748000,"loss_ratio_pct":63.5,"result":76670,"base":{"rate_pct":0,"nb_factor":1.0,"ren_factor":1.0,"new_before":200,"renewals_before":800,"new_after":200,"renewals_after":800,"policies":1000,"policies_change":0,"policies_change_pct":0.0,"premium":1200.0,"gwp":1200000,"gwp_change":0,"gwp_change_pct":0.0,"costs":360000,"claims":800000,"loss_ratio_pct":66.7,"result":40000},"loss_cost":800,"nb_elasticity":-3,"renewal_elasticity":-1,"retention_pct":80.0,"nb_change_pct":-13.5,"lr_change_pts":-3.2,"result_change":36670,"claims_change":-52000,"book_gwp_after":5128100,"book_claims_after":3062000,"book_lr_before_pct":60.5,"book_lr_after_pct":59.7},"panel":[{"rate_pct":-5,"nb_factor":1.166,"ren_factor":1.053,"new_before":200,"renewals_before":800,"new_after":233,"renewals_after":842,"policies":1075,"policies_change":75,"policies_change_pct":7.5,"premium":1140.0,"gwp":1225500,"gwp_change":25500,"gwp_change_pct":2.1,"costs":367650,"claims":860000,"loss_ratio_pct":70.2,"result":-2150},{"rate_pct":-4,"nb_factor":1.13,"ren_factor":1.042,"new_before":200,"renewals_before":800,"new_after":226,"renewals_after":834,"policies":1060,"policies_change":60,"policies_change_pct":6.0,"premium":1152.0,"gwp":1221120,"gwp_change":21120,"gwp_change_pct":1.8,"costs":366336,"claims":848000,"loss_ratio_pct":69.4,"result":6784},{"rate_pct":-3,"nb_factor":1.096,"ren_factor":1.031,"new_before":200,"renewals_before":800,"new_after":219,"renewals_after":825,"policies":1044,"policies_change":44,"policies_change_pct":4.4,"premium":1164.0,"gwp":1215216,"gwp_change":15216,"gwp_change_pct":1.3,"costs":364565,"claims":835200,"loss_ratio_pct":68.7,"result":15451},{"rate_pct":-2,"nb_factor":1.062,"ren_factor":1.02,"new_before":200,"renewals_before":800,"new_after":212,"renewals_after":816,"policies":1028,"policies_change":28,"policies_change_pct":2.8,"premium":1176.0,"gwp":1208928,"gwp_change":8928,"gwp_change_pct":0.7,"costs":362678,"claims":822400,"loss_ratio_pct":68.0,"result":23850},{"rate_pct":-1,"nb_factor":1.031,"ren_factor":1.01,"new_before":200,"renewals_before":800,"new_after":206,"renewals_after":808,"policies":1014,"policies_change":14,"policies_change_pct":1.4,"premium":1188.0,"gwp":1204632,"gwp_change":4632,"gwp_change_pct":0.4,"costs":361390,"claims":811200,"loss_ratio_pct":67.3,"result":32042},{"rate_pct":0,"nb_factor":1.0,"ren_factor":1.0,"new_before":200,"renewals_before":800,"new_after":200,"renewals_after":800,"policies":1000,"policies_change":0,"policies_change_pct":0.0,"premium":1200.0,"gwp":1200000,"gwp_change":0,"gwp_change_pct":0.0,"costs":360000,"claims":800000,"loss_ratio_pct":66.7,"result":40000},{"rate_pct":1,"nb_factor":0.971,"ren_factor":0.99,"new_before":200,"renewals_before":800,"new_after":194,"renewals_after":792,"policies":986,"policies_change":-14,"policies_change_pct":-1.4,"premium":1212.0,"gwp":1195032,"gwp_change":-4968,"gwp_change_pct":-0.4,"costs":358510,"claims":788800,"loss_ratio_pct":66.0,"result":47722},{"rate_pct":2,"nb_factor":0.942,"ren_factor":0.98,"new_before":200,"renewals_before":800,"new_after":188,"renewals_after":784,"policies":972,"policies_change":-28,"policies_change_pct":-2.8,"premium":1224.0,"gwp":1189728,"gwp_change":-10272,"gwp_change_pct":-0.9,"costs":356918,"claims":777600,"loss_ratio_pct":65.4,"result":55210},{"rate_pct":3,"nb_factor":0.915,"ren_factor":0.971,"new_before":200,"renewals_before":800,"new_after":183,"renewals_after":777,"policies":960,"policies_change":-40,"policies_change_pct":-4.0,"premium":1236.0,"gwp":1186560,"gwp_change":-13440,"gwp_change_pct":-1.1,"costs":355968,"claims":768000,"loss_ratio_pct":64.7,"result":62592},{"rate_pct":4,"nb_factor":0.889,"ren_factor":0.962,"new_before":200,"renewals_before":800,"new_after":178,"renewals_after":770,"policies":948,"policies_change":-52,"policies_change_pct":-5.2,"premium":1248.0,"gwp":1183104,"gwp_change":-16896,"gwp_change_pct":-1.4,"costs":354931,"claims":758400,"loss_ratio_pct":64.1,"result":69773},{"rate_pct":5,"nb_factor":0.864,"ren_factor":0.952,"new_before":200,"renewals_before":800,"new_after":173,"renewals_after":762,"policies":935,"policies_change":-65,"policies_change_pct":-6.5,"premium":1260.0,"gwp":1178100,"gwp_change":-21900,"gwp_change_pct":-1.8,"costs":353430,"claims":748000,"loss_ratio_pct":63.5,"result":76670},{"rate_pct":6,"nb_factor":0.84,"ren_factor":0.943,"new_before":200,"renewals_before":800,"new_after":168,"renewals_after":754,"policies":922,"policies_change":-78,"policies_change_pct":-7.8,"premium":1272.0,"gwp":1172784,"gwp_change":-27216,"gwp_change_pct":-2.3,"costs":351835,"claims":737600,"loss_ratio_pct":62.9,"result":83349},{"rate_pct":7,"nb_factor":0.816,"ren_factor":0.935,"new_before":200,"renewals_before":800,"new_after":163,"renewals_after":748,"policies":911,"policies_change":-89,"policies_change_pct":-8.9,"premium":1284.0,"gwp":1169724,"gwp_change":-30276,"gwp_change_pct":-2.5,"costs":350917,"claims":728800,"loss_ratio_pct":62.3,"result":90007},{"rate_pct":8,"nb_factor":0.794,"ren_factor":0.926,"new_before":200,"renewals_before":800,"new_after":159,"renewals_after":741,"policies":900,"policies_change":-100,"policies_change_pct":-10.0,"premium":1296.0,"gwp":1166400,"gwp_change":-33600,"gwp_change_pct":-2.8,"costs":349920,"claims":720000,"loss_ratio_pct":61.7,"result":96480},{"rate_pct":9,"nb_factor":0.772,"ren_factor":0.917,"new_before":200,"renewals_before":800,"new_after":154,"renewals_after":734,"policies":888,"policies_change":-112,"policies_change_pct":-11.2,"premium":1308.0,"gwp":1161504,"gwp_change":-38496,"gwp_change_pct":-3.2,"costs":348451,"claims":710400,"loss_ratio_pct":61.2,"result":102653},{"rate_pct":10,"nb_factor":0.751,"ren_factor":0.909,"new_before":200,"renewals_before":800,"new_after":150,"renewals_after":727,"policies":877,"policies_change":-123,"policies_change_pct":-12.3,"premium":1320.0,"gwp":1157640,"gwp_change":-42360,"gwp_change_pct":-3.5,"costs":347292,"claims":701600,"loss_ratio_pct":60.6,"result":108748}],"small_test":{"n":4000,"control_sales":120,"treated_sales":104,"control_pct":3.0,"treated_pct":2.6,"gap_pts":0.4,"control_se":0.27,"treated_se":0.25,"se":0.37,"ses":1.1,"significant":false},"big_test":{"n":20000,"control_sales":600,"treated_sales":518,"control_pct":3.0,"treated_pct":2.59,"gap_pts":0.41,"control_se":0.12,"treated_se":0.11,"se":0.16,"ses":2.6,"significant":true},"predicted_conversion_pct":2.59,"noise_sds":2.04,"slip":{"intended_factor":1.05,"keyed_factor":1.5,"expected_factor":0.864,"new_before":200,"expected_new":173,"expected_change_pct":-13.5,"keyed_nb_factor":0.296,"seen_new":59,"seen_change_pct":-70.5},"above_plan":{"plan_lr_pct":60.5,"actual_lr_pct":64.5,"gap_pts":4.0,"young_pts":3.1,"other_pts":0.9,"young_freq_before":0.2,"young_freq_now":0.24,"young_cost_before":800,"young_cost_now":960,"young_lr_now_pct":80.0,"young_extra":160000,"other_extra":46000,"gwp":5150000}},"ep14":{"claims":{"rows":[{"claim":1400000,"recovery":400000,"net":1000000},{"claim":600000,"recovery":0,"net":600000}],"total_claims":2000000,"total_recovery":400000,"total_net":1600000},"tower":{"second_retention":2000000,"second_limit":3000000,"second_recovery":500000,"total_recovery":1500000,"net":1000000},"ppo":{"lump_sum":1000000,"yearly":50000,"years":30,"payments":1500000,"total":2500000},"quota_share":{"share_pct":30,"commission_pct":30,"gross_premium":5150000,"gross_claims":3114000,"gross_costs":1545000,"gross_result":491000,"ceded_premium":1545000,"ceded_claims":934200,"commission":463500,"net_premium":3605000,"net_claims":2179800,"net_costs":1081500,"net_result":343700,"ceded_result":147300,"kept_pct":70},"xl_cost":{"price":103000,"price_pct":2.0,"expected_recoveries":60000,"net_cost":43000,"net_cost_pct":0.8,"gross_result":491000,"net_result":448000},"capital":{"before":{"rows":[{"key":"young","name":"Young drivers","premium":1200000,"per_100":60,"capital":720000},{"key":"mature","name":"Mature drivers","premium":1800000,"per_100":35,"capital":630000},{"key":"families","name":"Families","premium":1650000,"per_100":35,"capital":577500},{"key":"prestige","name":"Prestige cars","premium":500000,"per_100":35,"capital":175000}],"capital":2102500,"result":491000,"premium":5150000,"roc_pct":23.4},"after":{"rows":[{"key":"young","name":"Young drivers","premium":1800000,"per_100":60,"capital":1080000},{"key":"mature","name":"Mature drivers","premium":1800000,"per_100":35,"capital":630000},{"key":"families","name":"Families","premium":1650000,"per_100":35,"capital":577500},{"key":"prestige","name":"Prestige cars","premium":500000,"per_100":35,"capital":175000}],"capital":2462500,"result":511000,"premium":5750000,"roc_pct":20.8},"young_pif_after":1500,"result_change":20000,"capital_change":360000},"hail":{"damage_pct":10,"avg_claim":2500,"cover_retention":250000,"cover_limit":250000,"region_limit_pct":25,"event_limit":300000,"claim_limit":1500000,"extra_pif":1000,"now":{"region_pif":2000,"book_pif":8500,"share_pct":23.5,"claims":200,"gross":500000,"recovery":250000,"net":250000},"grown":{"region_pif":3000,"book_pif":9500,"share_pct":31.6,"claims":300,"gross":750000,"recovery":250000,"net":500000}},"retention_offer":{"retention":1500000,"limit":500000,"price":63000,"old_price":103000,"saving":40000,"expected_recoveries":30000,"old_expected_recoveries":60000,"extra_expected_kept":30000,"average_gain":10000,"big_recovery":500000,"big_net":2000000,"big_extra_kept":500000,"bad_year_change":-460000}}});
 
 // ---- domain/format.js ----
 /**
@@ -5384,21 +5384,673 @@ const ep01Episode = {
   sheet: { lines: ep01CheatLines, terms: ep01SheetTerms },
 };
 
+// ---- content/practice/lab_draw.js ----
+/**
+ * lab_draw.js — small helpers shared by The Lab's exercises: a decision that loops until the
+ * right option, a row of KPI tiles, and school rounding for question generators.
+ */
+
+
+/**
+ * Ask a choice until the learner picks the answer; a wrong pick shows its hint and asks again.
+ *
+ * @param {Object} ctx The scene context.
+ * @param {Element} group Where the options are drawn (cleared each round).
+ * @param {{prompt: string, options: Object[], answer: string, hints: Object<string, string>}} spec
+ * @returns {Promise<void>}
+ */
+async function labAsk(ctx, group, spec) {
+  for (;;) {
+    group.replaceChildren();
+    const chosen = await ctx.ask({ type: "choice", root: group, prompt: spec.prompt, options: spec.options, answer: spec.answer });
+    if (chosen === spec.answer) { group.replaceChildren(); return; }
+    ctx.hint(spec.hints[chosen] || "Look again at the figures on screen.", 4500);
+    await ctx.wait(4500);
+  }
+}
+
+/**
+ * Three stacked choice boxes, full width, from short labels.
+ *
+ * @param {Array<[string, string]>} rows [id, label] pairs.
+ * @param {number} [top] y of the first box.
+ * @returns {Object[]} Choice options.
+ */
+function labOptions(rows, top = 300) {
+  return rows.map(([id, label], i) => ({ id, label, x: 200, y: top + i * 110, width: 1200, height: 84 }));
+}
+
+/**
+ * A row of tiles, hidden, returned in order for revealing.
+ *
+ * @param {Object} ctx The scene context.
+ * @param {Array<{label: string, value: string, tone?: string}>} tiles The tiles.
+ * @param {number} y Top of the row.
+ * @returns {Element[]} The tile groups.
+ */
+function labTiles(ctx, tiles, y) {
+  const w = 340;
+  const gap = (1600 - tiles.length * w) / (tiles.length + 1);
+  return tiles.map((tile, i) => {
+    const t = tbTile(ctx, ctx.root, { x: gap + i * (w + gap), y, w, h: 150, size: 44, ...tile });
+    t.group.style.opacity = "0";
+    return t.group;
+  });
+}
+
+/** School rounding to `places` decimals. */
+function labR(value, places) {
+  const f = 10 ** places;
+  return Math.round(value * f + Math.sign(value) * 1e-9) / f;
+}
+
+// ---- content/practice/lab1.js ----
+/**
+ * lab1.js — Exercise 1: build the month's MI pack for the Tiny Book. A control chart of a year
+ * of young-driver claim counts (simulated), the month's KPI tiles against plan, and a check.
+ */
+
+
+const lab1Mi = bibleFigures.lab.mi;
+const lab1Pva = bibleFigures.scenarios.plan_vs_actual;
+const lab1State = { chart: null, dots: [], flags: [], group: null, tiles: [] };
+
+function lab1ChartSetup(ctx) {
+  lab1State.chart = tbLineChart(ctx, ctx.root, { x: 160, y: 110, w: 1280, h: 470, xMin: 0.5, xMax: 12.5, yMin: 0, yMax: 34,
+    band: { from: lab1Mi.lower_2sd, to: lab1Mi.upper_2sd },
+    series: [{ points: [[0.5, lab1Mi.expected], [12.5, lab1Mi.expected]], tone: "plan", width: 3 },
+      { points: [[0.5, lab1Mi.upper_3sd], [12.5, lab1Mi.upper_3sd]], tone: "claims", width: 3, dash: "12 10" }],
+    xLabels: lab1Mi.months.map((m) => [m.month, `M${m.month}`]), yLabels: [[0, "0"], [10, "10"], [20, "20"], [30, "30"]] });
+  lab1State.dots = lab1Mi.months.map((m) => ctx.el("circle", { cx: lab1State.chart.px(m.month), cy: lab1State.chart.py(m.claims), r: 13,
+    style: "fill: var(--tone-young); opacity: 0" }));
+  lab1State.flags = lab1Mi.months.filter((m) => m.status !== "green").map((m) => {
+    const node = sceneText(ctx, ctx.root, `${m.claims} claims · ${formatFixed(m.sds, 2)} sd`, lab1State.chart.px(m.month), lab1State.chart.py(m.claims) - 26,
+      { anchor: "middle", size: 24, tone: m.status === "red" ? "claims" : "families" });
+    node.style.opacity = "0";
+    return node;
+  });
+  lab1State.group = ctx.el("g", {});
+}
+
+const lab1Scene1 = {
+  id: "lab1-s1", title: "A year of young-driver claims", kind: "film", setup: lab1ChartSetup,
+  beats: [
+    { caption: `Expected young-driver claims: ${tbNum(lab1Mi.expected, 2)} a month. The pale band is two standard deviations either side; the dashed line is three above.`,
+      run: async (ctx) => { await lab1State.chart.draw(0, 600); await lab1State.chart.draw(1, 600); },
+      more: `Claim counts are close to Poisson, so the standard deviation is the square root of the expected count: √${tbNum(lab1Mi.expected, 2)} = ${tbNum(lab1Mi.sd, 2)}. Two standard deviations: ${tbNum(lab1Mi.expected, 2)} ± 2 × ${tbNum(lab1Mi.sd, 2)}, from ${tbNum(lab1Mi.lower_2sd, 2)} to ${tbNum(lab1Mi.upper_2sd, 2)}. Three above: ${tbNum(lab1Mi.upper_3sd, 2)}.` },
+    { caption: "Twelve months of claim counts arrive one by one. These are simulated, for practice.",
+      run: async (ctx) => { for (const dot of lab1State.dots) { await ctx.animate(dot, [{ opacity: 0 }, { opacity: 1 }], { duration: 160 }); } } },
+    { caption: "Two months stand out. Month 7 is just past two standard deviations: amber. Month 11 is past three: red.",
+      run: async (ctx) => { for (const flag of lab1State.flags) await sceneFadeIn(ctx, flag, 300); },
+      more: "Standard deviations from expected = (count − expected) ÷ standard deviation. " + lab1Mi.months.filter((m) => m.status !== "green").map((m) => `Month ${m.month}: (${m.claims} − ${tbNum(lab1Mi.expected, 2)}) ÷ ${tbNum(lab1Mi.sd, 2)} = ${formatFixed(m.sds, 2)}.`).join(" ") + " Beyond 2 is amber (watch, confirm), beyond 3 is red (investigate now)." },
+  ],
+};
+
+const lab1Decision1 = {
+  id: "lab1-d1", title: "Month 11", kind: "decision",
+  setup: (ctx) => {
+    const red = lab1Mi.months.find((m) => m.status === "red");
+    sceneText(ctx, ctx.root, `Month ${red.month}: ${red.claims} young-driver claims, ${formatFixed(red.sds, 2)} standard deviations above expected`, 800, 190, { anchor: "middle", size: 32, tone: "claims" });
+    lab1State.group = ctx.el("g", {});
+  },
+  beats: [
+    { caption: "Month 11 is red. What is the right first move?",
+      run: (ctx) => labAsk(ctx, lab1State.group, { prompt: "What first?", answer: "investigate",
+        options: labOptions([["reprice", "Raise young-driver prices tomorrow"], ["investigate", "Check the data and the claims, then act on the cause"], ["ignore", "Ignore it: one month is noise"]]),
+        hints: { reprice: "Act on a cause, not a count. Late or duplicated data, or one event, can produce a red month.", ignore: "Past three standard deviations is rarely noise. It needs investigating now." } }) },
+    { caption: "Red means investigate now: is the data right, is there one event behind it, or is it a real shift?",
+      run: (ctx) => ctx.wait(500) },
+  ],
+};
+
+function lab1TilesSetup(ctx) {
+  lab1State.tiles = labTiles(ctx, [
+    { label: "Premium vs plan", value: `${tbMoney(lab1Pva.gwp_gap)}`, tone: "premium" },
+    { label: "Loss ratio vs plan", value: `+${tbNum(lab1Pva.lr_gap_pts, 1)} pts`, tone: "claims" },
+    { label: "Result vs plan", value: `${tbMoney(lab1Pva.shortfall)}`, tone: "profit" },
+  ], 220);
+}
+
+const lab1Scene2 = {
+  id: "lab1-s2", title: "The month against plan", kind: "film", setup: lab1TilesSetup,
+  beats: [
+    { caption: `Premium ${tbMoney(lab1Pva.actual_gwp)} against a plan of ${tbMoney(lab1Pva.plan_gwp)}; loss ratio ${tbPct(lab1Pva.actual_lr_pct)} against ${tbPct(lab1Pva.plan_lr_pct)}.`,
+      run: async (ctx) => { await sceneFadeIn(ctx, lab1State.tiles[0], 300); await sceneFadeIn(ctx, lab1State.tiles[1], 300); } },
+    { caption: `The result: ${tbMoney(lab1Pva.actual_result)} against ${tbMoney(lab1Pva.plan_result)} planned. Most of the gap comes from the loss ratio, not the volume.`,
+      run: (ctx) => sceneFadeIn(ctx, lab1State.tiles[2], 300),
+      more: `Result = premium × (1 − loss ratio − 30%). Plan: ${tbMoney(lab1Pva.plan_gwp)} × (1 − 0.62 − 0.30) = ${tbMoney(lab1Pva.plan_result)}. Actual: ${tbMoney(lab1Pva.actual_gwp)} × (1 − 0.655 − 0.30) = ${tbMoney(lab1Pva.actual_result)}. Volume effect ${tbMoney(lab1Pva.volume_effect)}, loss-ratio effect ${tbMoney(lab1Pva.loss_ratio_effect)}, together ${tbMoney(lab1Pva.shortfall)}.` },
+  ],
+};
+
+function lab1Q1(rng) {
+  const expected = rng.pick([9, 12.5, 16.67, 20.25, 25]);
+  const sd = labR(Math.sqrt(expected), 2);
+  const count = Math.round(expected + rng.pick([1.5, 2.3, 2.8, 3.4]) * sd);
+  const answer = labR((count - expected) / sd, 2);
+  return { id: "lab1-q1", concept: "Standard deviations from expected", fromEpisode: 3, format: "numeric",
+    prompt: `Expected claims ${formatFixed(expected, 2)} a month, standard deviation ${formatFixed(sd, 2)}. This month: ${count}. How many standard deviations above expected, to two decimals?`,
+    answer, tolerance: 0.011, explain: `(${count} − ${formatFixed(expected, 2)}) ÷ ${formatFixed(sd, 2)} = ${formatFixed(answer, 2)}.` };
+}
+function lab1Q2(rng) {
+  const z = rng.pick([0.8, 1.6, 2.4, 2.9, 3.3, 4.1]);
+  const answer = z > 3 ? "red" : z > 2 ? "amber" : "green";
+  return { id: "lab1-q2", concept: "Red, amber or green", fromEpisode: 3, format: "choice",
+    prompt: `A monthly count sits ${formatFixed(z, 1)} standard deviations above expected. Amber beyond 2, red beyond 3. Its status?`,
+    options: [["green", "Green"], ["amber", "Amber"], ["red", "Red"]].map(([id, text]) => ({ id, text, why: id === answer ? "Right for that distance." : "Compare the distance with 2 and 3." })),
+    answer, explain: `${formatFixed(z, 1)} is ${answer === "red" ? "beyond 3: red" : answer === "amber" ? "between 2 and 3: amber" : "within 2: green"}.` };
+}
+function lab1Q3(rng) {
+  const expected = rng.pick([16, 25, 36, 49]);
+  const answer = expected + 2 * Math.sqrt(expected);
+  return { id: "lab1-q3", concept: "Upper two-standard-deviation limit", fromEpisode: 3, format: "numeric",
+    prompt: `Expected claim count ${expected} a month (Poisson). What is the upper two-standard-deviation limit?`,
+    answer, tolerance: 0.01, explain: `sd = √${expected} = ${Math.sqrt(expected)}; limit = ${expected} + 2 × ${Math.sqrt(expected)} = ${answer}.` };
+}
+function lab1Q4(rng) {
+  const plan = rng.int(40, 50) * 10000;
+  const actual = plan - rng.int(1, 4) * 10000;
+  const lr = rng.pick([0.6, 0.62, 0.64]);
+  const answer = labR((actual - plan) * (1 - lr - 0.3), 0);
+  return { id: "lab1-q4", concept: "Volume effect on the result", fromEpisode: 12, format: "numeric",
+    prompt: `Planned premium ${tbMoney(plan)}, actual ${tbMoney(actual)}, planned loss ratio ${formatFixed(lr * 100, 0)}%, costs 30%. What is the volume effect on the result?`,
+    answer, tolerance: 0.5, explain: `(${tbMoney(actual)} − ${tbMoney(plan)}) × (1 − ${formatFixed(lr, 2)} − 0.30) = ${tbMoney(answer)}.` };
+}
+function lab1Q5(rng) {
+  const prem = rng.int(38, 46) * 10000;
+  const lr = rng.pick([0.6, 0.625, 0.65, 0.66]);
+  const answer = labR(prem * (1 - lr - 0.3), 0);
+  return { id: "lab1-q5", concept: "A month's result", fromEpisode: 2, format: "numeric",
+    prompt: `Premium ${tbMoney(prem)}, loss ratio ${formatFixed(lr * 100, 1)}%, costs 30%. What is the month's result?`,
+    answer, tolerance: 0.5, explain: `${tbMoney(prem)} × (1 − ${formatFixed(lr, 3)} − 0.30) = ${tbMoney(answer)}.` };
+}
+
+const lab1Exercise = {
+  id: "lab1", number: 1, title: "Build the month's MI pack", world: "ep03", background: "#0B1E2D",
+  kicker: "Exercise 1", blurb: "Control limits on a year of claim counts, then the month's KPIs against plan.", quizHeading: "The check",
+  scenes: [lab1Scene1, lab1Decision1, lab1Scene2], quiz: [lab1Q1, lab1Q2, lab1Q3, lab1Q4, lab1Q5],
+  sheet: { lines: [], terms: [] },
+};
+
+// ---- content/practice/lab2.js ----
+/**
+ * lab2.js — Exercise 2: bridge a year's premium from 5,150,000 to 6,210,000, split exactly
+ * into volume, mix and rate, as a waterfall, then name what a rate-only report would miss.
+ */
+
+
+const lab2B = bibleFigures.lab.bridge;
+const lab2Pw = bibleFigures.scenarios.price_walk;
+const lab2State = { bars: [], group: null };
+const lab2Scale = 520 / lab2B.gwp1;
+const lab2Base = 600;
+
+/** A waterfall: start, three steps, end. */
+function lab2Setup(ctx) {
+  const steps = [
+    ["This year", 0, lab2B.gwp0, "premium"], ["Volume", lab2B.gwp0, lab2B.volume, "mature"],
+    ["Mix", lab2B.gwp0 + lab2B.volume, lab2B.mix, "young"], ["Rate", lab2B.gwp_mixed, lab2B.rate, "families"],
+    ["Next year", 0, lab2B.gwp1, "premium"],
+  ];
+  lab2State.bars = steps.map(([label, from, size, tone], i) => {
+    const x = 170 + i * 270;
+    const g = ctx.el("g", { style: "opacity: 0" });
+    const top = lab2Base - (from + size) * lab2Scale;
+    ctx.el("rect", { x, y: top, width: 180, height: size * lab2Scale, rx: 8, style: `fill: var(--tone-${tone})` }, g);
+    sceneText(ctx, g, label, x + 90, lab2Base + 40, { anchor: "middle", size: 26 });
+    sceneText(ctx, g, `${from ? "+" : ""}${tbMoney(size)}`, x + 90, top - 14, { anchor: "middle", size: 26, tone: tone });
+    return g;
+  });
+  ctx.el("line", { class: "tb-axis", x1: 140, y1: lab2Base, x2: 1500, y2: lab2Base });
+  lab2State.group = ctx.el("g", {});
+}
+
+const lab2Scene1 = {
+  id: "lab2-s1", title: "The premium bridge", kind: "film", setup: lab2Setup,
+  beats: [
+    { caption: `This year the Tiny Book wrote ${tbMoney(lab2B.gwp0)}. Next year, with young drivers grown and 8% rate, it writes ${tbMoney(lab2B.gwp1)}.`,
+      run: async (ctx) => { await sceneFadeIn(ctx, lab2State.bars[0], 400); await sceneFadeIn(ctx, lab2State.bars[4], 400); } },
+    { caption: `Volume first: ${tbMoney(lab2B.pif1 - lab2B.pif0)} more policies at this year's average premium add ${tbMoney(lab2B.volume)}.`,
+      run: (ctx) => sceneFadeIn(ctx, lab2State.bars[1], 400),
+      more: `Volume effect = extra policies × this year's average premium = (${tbMoney(lab2B.pif1)} − ${tbMoney(lab2B.pif0)}) × (${tbMoney(lab2B.gwp0)} ÷ ${tbMoney(lab2B.pif0)}) = ${tbMoney(lab2B.volume)}. The average premium is used unrounded here (605.882...), so the three parts add up exactly.` },
+    { caption: `Mix next: the extra policies are young drivers, who pay more than average. That adds ${tbMoney(lab2B.mix)} with no price change.`,
+      run: (ctx) => sceneFadeIn(ctx, lab2State.bars[2], 400),
+      more: `Mix effect = premium with the new mix at this year's prices − new policy count × this year's average premium = ${tbMoney(lab2B.gwp_mixed)} − ${tbMoney(lab2B.pif1)} × 605.882... = ${tbMoney(lab2B.mix)}.` },
+    { caption: `Rate last: 8% on ${tbMoney(lab2B.gwp_mixed)} adds ${tbMoney(lab2B.rate)}. The three parts add up to the whole change, ${tbMoney(lab2B.change)}.`,
+      run: (ctx) => sceneFadeIn(ctx, lab2State.bars[3], 400),
+      more: `${tbMoney(lab2B.volume)} + ${tbMoney(lab2B.mix)} + ${tbMoney(lab2B.rate)} = ${tbMoney(lab2B.change)} = ${tbMoney(lab2B.gwp1)} − ${tbMoney(lab2B.gwp0)}. The order matters for the split (volume, then mix, then rate); state the order you use and keep it fixed from month to month.` },
+  ],
+};
+
+const lab2Decision1 = {
+  id: "lab2-d1", title: "How much is rate?", kind: "decision",
+  setup: (ctx) => {
+    sceneText(ctx, ctx.root, `Premium rose ${tbMoney(lab2B.change)}, and average premium rose ${formatFixed(lab2Pw.combined_pct, 2)}%.`, 800, 190, { anchor: "middle", size: 32 });
+    lab2State.group = ctx.el("g", {});
+  },
+  beats: [
+    { caption: "A director says the rate rise brought in the whole increase. How much of it was rate?",
+      run: (ctx) => labAsk(ctx, lab2State.group, { prompt: "How much was rate?", answer: "rate",
+        options: labOptions([["all", tbMoney(lab2B.change)], ["rate", tbMoney(lab2B.rate)], ["volrate", tbMoney(lab2B.volume + lab2B.rate)]]),
+        hints: { all: "That is the whole change: volume and mix are in it too.", volrate: "That still includes volume. Only the third bar is rate." } }) },
+    { caption: `Only ${tbMoney(lab2B.rate)} was rate. Volume and mix brought the other ${tbMoney(lab2B.volume + lab2B.mix)}, and mix towards young drivers brings their higher claims too.`,
+      run: (ctx) => ctx.wait(500) },
+  ],
+};
+
+function lab2Q1(rng) {
+  const pif0 = rng.int(50, 90) * 100;
+  const pif1 = pif0 + rng.int(2, 9) * 100;
+  const avg = rng.int(450, 700);
+  const answer = (pif1 - pif0) * avg;
+  return { id: "lab2-q1", concept: "Volume effect on premium", fromEpisode: 6, format: "numeric",
+    prompt: `Policies rise from ${tbMoney(pif0)} to ${tbMoney(pif1)}; this year's average premium is ${avg}. What is the volume effect on premium?`,
+    answer, tolerance: 0.5, explain: `(${tbMoney(pif1)} − ${tbMoney(pif0)}) × ${avg} = ${tbMoney(answer)}.` };
+}
+function lab2Q2(rng) {
+  const base = rng.int(500, 700) * 10000;
+  const rate = rng.pick([0.03, 0.05, 0.06, 0.08]);
+  const answer = labR(base * rate, 0);
+  return { id: "lab2-q2", concept: "Rate effect on premium", fromEpisode: 5, format: "numeric",
+    prompt: `Premium at the new mix and this year's prices is ${tbMoney(base)}. A ${formatFixed(rate * 100, 0)}% rate is taken. What is the rate effect?`,
+    answer, tolerance: 0.5, explain: `${tbMoney(base)} × ${formatFixed(rate, 2)} = ${tbMoney(answer)}.` };
+}
+function lab2Q3(rng) {
+  const v = rng.int(20, 40) * 10000;
+  const m = rng.int(-10, 30) * 10000;
+  const r = rng.int(30, 50) * 10000;
+  return { id: "lab2-q3", concept: "Parts of a premium change", fromEpisode: 6, format: "numeric",
+    prompt: `Volume added ${tbMoney(v)}, mix ${tbMoney(m)} and rate ${tbMoney(r)}. What was the total premium change?`,
+    answer: v + m + r, tolerance: 0.5, explain: `${tbMoney(v)} + ${tbMoney(m)} + ${tbMoney(r)} = ${tbMoney(v + m + r)}. The parts must add up to the whole.` };
+}
+function lab2Q4(rng) {
+  const r = rng.pick([1.05, 1.06, 1.08]);
+  const mix = rng.pick([1.02, 1.03, 0.98]);
+  const answer = labR((r * mix - 1) * 100, 2);
+  return { id: "lab2-q4", concept: "Average premium change from rate and mix", fromEpisode: 5, format: "numeric",
+    prompt: `Rate ×${formatFixed(r, 2)} and mix ×${formatFixed(mix, 2)}. By what percentage does average premium change, to two decimals?`,
+    answer, tolerance: 0.011, unit: "%", explain: `${formatFixed(r, 2)} × ${formatFixed(mix, 2)} = ${formatFixed(r * mix, 4)}, so ${formatFixed(answer, 2)}%. Multiply, do not add.` };
+}
+function lab2Q5(rng) {
+  return { id: "lab2-q5", concept: "Reading a premium bridge", fromEpisode: 6, format: "choice",
+    prompt: "Premium rose 15% and average premium rose 12%, with 8% rate. Which statement is right?",
+    options: rng.shuffle([
+      { id: "mix", text: "Part of the 12% is mix: the book now holds more higher-premium business", why: "Right: 12% is more than 8% rate, and the gap is mix (and risk change)." },
+      { id: "rate", text: "The book took 12% rate", why: "No: average premium change is not rate. Rate was 8%." },
+      { id: "volume", text: "Volume explains the 12%", why: "No: volume changes premium, not average premium." },
+    ]), answer: "mix", explain: "Average premium = rate × mix (× risk change). With 8% rate, 1.12 ÷ 1.08 = 1.037: about 3.7% came from mix." };
+}
+
+const lab2Exercise = {
+  id: "lab2", number: 2, title: "Bridge a year's premium", world: "ep06", background: "#0E4A52",
+  kicker: "Exercise 2", blurb: "Split next year's premium change exactly into volume, mix and rate.", quizHeading: "The check",
+  scenes: [lab2Scene1, lab2Decision1], quiz: [lab2Q1, lab2Q2, lab2Q3, lab2Q4, lab2Q5], sheet: { lines: [], terms: [] },
+};
+
+// ---- content/practice/lab3.js ----
+/**
+ * lab3.js — Exercise 3: assess a proposed action, +5% on families, with elasticity −3 on new
+ * business and renewals assumed not to react (an assumption the exercise then challenges).
+ */
+
+
+const lab3A = bibleFigures.lab.action;
+const lab3State = { rows: [], group: null };
+
+/** A before/after table: one row per line, revealed in turn. */
+function lab3Setup(ctx) {
+  sceneText(ctx, ctx.root, "Families", 520, 110, { anchor: "middle", size: 30, tone: "families" });
+  sceneText(ctx, ctx.root, "Now", 900, 110, { anchor: "middle", size: 28 });
+  sceneText(ctx, ctx.root, "After +5%", 1240, 110, { anchor: "middle", size: 28, tone: "families" });
+  const b = lab3A.before;
+  const a = lab3A.after;
+  const lines = [
+    ["New customers", tbMoney(lab3A.new_before), `${tbMoney(lab3A.new_before)} × ${formatFixed(lab3A.factor, 3)} = ${tbMoney(lab3A.new_after)}`],
+    ["Policies", tbMoney(b.pif), `${tbMoney(lab3A.renewals)} + ${tbMoney(lab3A.new_after)} = ${tbMoney(a.pif)}`],
+    ["Average premium", tbMoney(b.premium), tbNum(a.premium, 2)],
+    ["Premium", tbMoney(b.gwp), tbMoney(a.gwp)],
+    ["Claims", tbMoney(b.claims), tbMoney(a.claims)],
+    ["Loss ratio", tbPct(b.loss_ratio_pct), tbPct(a.loss_ratio_pct)],
+    ["Left after costs", tbMoney(b.left), tbMoney(a.left)],
+  ];
+  lab3State.rows = lines.map(([label, now, after], i) => {
+    const g = ctx.el("g", { style: "opacity: 0" });
+    const y = 175 + i * 66;
+    sceneText(ctx, g, label, 220, y, { size: 28 });
+    sceneText(ctx, g, now, 900, y, { anchor: "middle", size: 28 });
+    sceneText(ctx, g, after, 1240, y, { anchor: "middle", size: 28, tone: i === 6 ? "profit" : undefined });
+    return g;
+  });
+  lab3State.group = ctx.el("g", {});
+}
+
+const lab3Scene1 = {
+  id: "lab3-s1", title: "Families +5%", kind: "film", setup: lab3Setup,
+  beats: [
+    { caption: `The proposal: +5% for families. Of their ${tbMoney(lab3A.before.pif)} policies, ${tbMoney(lab3A.new_before)} are new each year; ${tbMoney(lab3A.renewals)} renew.`,
+      run: (ctx) => sceneFadeIn(ctx, lab3State.rows[0], 300),
+      more: `With an elasticity of −3, new customers fall by the factor 1.05 to the power −3 = ${formatFixed(lab3A.factor, 3)}: ${tbMoney(lab3A.new_before)} × ${formatFixed(lab3A.factor, 3)} = ${tbMoney(lab3A.new_after)} (rounded to whole policies). The exercise assumes, for now, that renewing customers do not react.` },
+    { caption: "Fewer new customers, each paying more. Premium barely moves, but claims fall with the policies.",
+      run: async (ctx) => { for (const r of lab3State.rows.slice(1, 5)) await sceneFadeIn(ctx, r, 250); },
+      more: `Premium ${tbMoney(lab3A.after.pif)} × ${tbNum(lab3A.after.premium, 2)} = ${tbMoney(lab3A.after.gwp)}. Claims ${tbMoney(lab3A.after.pif)} × ${tbMoney(lab3A.loss_cost)} = ${tbMoney(lab3A.after.claims)}: the loss cost per policy does not change with price.` },
+    { caption: `The loss ratio falls to ${tbPct(lab3A.after.loss_ratio_pct)}, and what is left rises by ${tbMoney(lab3A.left_change)}, if the assumptions hold.`,
+      run: async (ctx) => { for (const r of lab3State.rows.slice(5)) await sceneFadeIn(ctx, r, 300); },
+      more: `Left = premium − 30% costs − claims. Now: ${tbMoney(lab3A.before.gwp)} − ${tbMoney(lab3A.before.costs)} − ${tbMoney(lab3A.before.claims)} = ${tbMoney(lab3A.before.left)}. After: ${tbMoney(lab3A.after.gwp)} − ${tbMoney(lab3A.after.costs)} − ${tbMoney(lab3A.after.claims)} = ${tbMoney(lab3A.after.left)}.` },
+  ],
+};
+
+const lab3Decision1 = {
+  id: "lab3-d1", title: "Your recommendation", kind: "decision",
+  setup: (ctx) => {
+    sceneText(ctx, ctx.root, `Families +5%: an estimated ${tbMoney(lab3A.left_change)} more, if renewals do not react.`, 800, 190, { anchor: "middle", size: 32 });
+    lab3State.group = ctx.el("g", {});
+  },
+  beats: [
+    { caption: "What do you recommend to the pricing team?",
+      run: (ctx) => labAsk(ctx, lab3State.group, { prompt: "Recommend", answer: "test",
+        options: labOptions([["all", "Put +5% on every family policy from Monday"], ["test", "Test it on part of the quotes, and watch renewals"], ["reject", "Reject it: fewer customers is always bad"]]),
+        hints: { all: "The estimate rests on an untested assumption: that renewing families will not leave.", reject: "Fewer customers can mean more profit. The question is whether the estimate holds." } }) },
+    { caption: "Test, measure, then decide. If renewing families react as new ones do, the gain shrinks fast.",
+      run: (ctx) => ctx.wait(500) },
+  ],
+};
+
+function lab3Q1(rng) {
+  const n = rng.int(5, 15) * 100;
+  const change = rng.pick([0.03, 0.05, 0.07]);
+  const factor = labR((1 + change) ** -3, 3);
+  const answer = labR(n * factor, 0);
+  return { id: "lab3-q1", concept: "New customers after a price rise", fromEpisode: 4, format: "numeric",
+    prompt: `${tbMoney(n)} new customers a year, elasticity −3, price +${formatFixed(change * 100, 0)}% (factor ${formatFixed(factor, 3)}). How many new customers now, to the nearest whole?`,
+    answer, tolerance: 0.5, explain: `${tbMoney(n)} × ${formatFixed(factor, 3)} = ${tbMoney(answer)}.` };
+}
+function lab3Q2(rng) {
+  const pif = rng.int(20, 40) * 100;
+  const prem = rng.int(50, 80) * 10;
+  const lc = rng.int(30, 45) * 10;
+  const answer = labR((lc / prem) * 100, 1);
+  return { id: "lab3-q2", concept: "Loss ratio after a price change", fromEpisode: 1, format: "numeric",
+    prompt: `After a change: ${tbMoney(pif)} policies at ${tbMoney(prem)}, loss cost ${tbMoney(lc)}. What is the loss ratio, to one decimal?`,
+    answer, tolerance: 0.05, unit: "%", explain: `Claims ÷ premium = (${tbMoney(pif)} × ${lc}) ÷ (${tbMoney(pif)} × ${prem}) = ${lc} ÷ ${prem} = ${formatFixed(answer, 1)}%.` };
+}
+function lab3Q3(rng) {
+  return { id: "lab3-q3", concept: "The weakest assumption", fromEpisode: 11, format: "choice",
+    prompt: "An action estimate assumes renewing customers ignore a price rise. Why test before rolling it out?",
+    options: rng.shuffle([
+      { id: "renew", text: "Renewals are most of the book; if they react, the estimate is wrong", why: "Right: the untested assumption covers the biggest group." },
+      { id: "maths", text: "The arithmetic might be wrong", why: "Arithmetic can be checked on paper; behaviour cannot." },
+      { id: "rules", text: "Tests are always legally required", why: "Not always; and the reason here is evidence, not rules." },
+    ]), answer: "renew", explain: "Estimates are only as good as their assumptions. A test measures the behaviour you assumed." };
+}
+function lab3Q4(rng) {
+  const prem = rng.int(150, 200) * 10000;
+  const claims = labR(prem * rng.pick([0.55, 0.6, 0.62]), 0);
+  const answer = labR(prem - prem * 0.3 - claims, 0);
+  return { id: "lab3-q4", concept: "What is left after an action", fromEpisode: 1, format: "numeric",
+    prompt: `After an action, premium ${tbMoney(prem)} and claims ${tbMoney(claims)}; costs 30%. What is left?`,
+    answer, tolerance: 0.5, explain: `${tbMoney(prem)} − ${tbMoney(prem * 0.3)} − ${tbMoney(claims)} = ${tbMoney(answer)}.` };
+}
+function lab3Q5() {
+  return { id: "lab3-q5", concept: "Order of an action cycle", fromEpisode: 11, format: "order",
+    prompt: "Put the action cycle in order.",
+    items: [["diagnose", "Diagnose the cause"], ["estimate", "Estimate the impact of options"], ["decide", "Decide, with the teams involved"], ["implement", "Implement through change control"], ["measure", "Measure what actually happened"]].map(([id, text]) => ({ id, text })),
+    answer: ["diagnose", "estimate", "decide", "implement", "measure"], explain: "Diagnose, estimate, decide, implement, measure: then start again with what you learned." };
+}
+
+const lab3Exercise = {
+  id: "lab3", number: 3, title: "Assess a proposed action", world: "ep11", background: "#262B33",
+  kicker: "Exercise 3", blurb: "Estimate +5% on families, then judge how far to trust the estimate.", quizHeading: "The check",
+  scenes: [lab3Scene1, lab3Decision1], quiz: [lab3Q1, lab3Q2, lab3Q3, lab3Q4, lab3Q5], sheet: { lines: [], terms: [] },
+};
+
+// ---- content/practice/lab4.js ----
+/**
+ * lab4.js — Exercise 4: build next year's plan for the Tiny Book from the funnel, 8% rate and
+ * 10% claims inflation, and see why the result barely moves; then a month's variance.
+ */
+
+
+const lab4P = bibleFigures.lab.plan;
+const lab4Book = bibleFigures.tiny_book.book;
+const lab4State = { lines: [], group: null };
+
+function lab4Setup(ctx) {
+  const lines = [
+    ["Policies (renewed + new)", tbMoney(lab4P.pif)],
+    ["Average premium", `${tbNum(lab4P.avg_now, 2)} × 1.08 = ${tbNum(lab4P.avg_premium, 2)}`],
+    ["Premium", `${tbMoney(lab4P.pif)} × ${tbNum(lab4P.avg_premium, 2)} = ${tbMoney(lab4P.gwp)}`],
+    ["Loss cost per policy", `${tbNum(lab4P.loss_cost_now, 2)} × 1.10 = ${tbNum(lab4P.loss_cost, 2)}`],
+    ["Claims", `${tbMoney(lab4P.pif)} × ${tbNum(lab4P.loss_cost, 2)} = ${tbMoney(lab4P.claims)}`],
+    ["Costs (30%)", tbMoney(lab4P.costs)],
+    ["Result", `${tbMoney(lab4P.gwp)} − ${tbMoney(lab4P.costs)} − ${tbMoney(lab4P.claims)} = ${tbMoney(lab4P.result)}`],
+  ];
+  lab4State.lines = lines.map(([label, value], i) => {
+    const g = ctx.el("g", { style: "opacity: 0" });
+    sceneText(ctx, g, label, 160, 130 + i * 72, { size: 28 });
+    sceneText(ctx, g, value, 640, 130 + i * 72, { size: 28, tone: i === 6 ? "profit" : i === 4 ? "claims" : "premium" });
+    return g;
+  });
+  lab4State.group = ctx.el("g", {});
+}
+
+const lab4Scene1 = {
+  id: "lab4-s1", title: "Next year's plan", kind: "film", setup: lab4Setup,
+  beats: [
+    { caption: `Policies next year: ${tbMoney(bibleFigures.scenarios.funnel.renewed)} renewed plus ${tbMoney(bibleFigures.scenarios.funnel.sales)} new. Average premium up by the 8% rate, mix unchanged.`,
+      run: async (ctx) => { for (const l of lab4State.lines.slice(0, 3)) await sceneFadeIn(ctx, l, 300); } },
+    { caption: "Claims: this year's loss cost per policy, up 10% for claims inflation, times next year's policies.",
+      run: async (ctx) => { for (const l of lab4State.lines.slice(3, 5)) await sceneFadeIn(ctx, l, 300); },
+      more: `This year's loss cost per policy = ${tbMoney(lab4Book.claims)} ÷ ${tbMoney(lab4Book.pif)} = ${tbNum(lab4P.loss_cost_now, 2)}. Up 10%: ${tbNum(lab4P.loss_cost, 2)}. Claims: ${tbMoney(lab4P.pif)} × ${tbNum(lab4P.loss_cost, 2)} = ${tbMoney(lab4P.claims)}.` },
+    { caption: `The planned result is ${tbMoney(lab4P.result)}: slightly below this year's ${tbMoney(bibleFigures.ep01.book_left)}, despite 8% rate and more policies.`,
+      run: async (ctx) => { for (const l of lab4State.lines.slice(5)) await sceneFadeIn(ctx, l, 300); },
+      more: `Loss ratio next year: ${tbMoney(lab4P.claims)} ÷ ${tbMoney(lab4P.gwp)} = ${tbPct(lab4P.loss_ratio_pct)}, up from ${tbPct(lab4Book.loss_ratio_pct)}. Claims grow by 1.10 a policy, premium by 1.08: 1.10 ÷ 1.08 = 1.0185, so the loss ratio rises about 1.85%. The extra policies add premium, but each one is slightly less profitable.` },
+  ],
+};
+
+const lab4Decision1 = {
+  id: "lab4-d1", title: "Why so flat?", kind: "decision",
+  setup: (ctx) => {
+    sceneText(ctx, ctx.root, `Plan: +8% rate, ${tbMoney(lab4P.pif)} policies, result ${tbMoney(lab4P.result)} (this year ${tbMoney(bibleFigures.ep01.book_left)}).`, 800, 190, { anchor: "middle", size: 30 });
+    lab4State.group = ctx.el("g", {});
+  },
+  beats: [
+    { caption: "Finance asks why 8% rate does not lift the result. What is the main reason?",
+      run: (ctx) => labAsk(ctx, lab4State.group, { prompt: "Main reason?", answer: "inflation",
+        options: labOptions([["inflation", "Claims inflation of 10% outruns the 8% rate"], ["volume", "The extra policies lose money"], ["costs", "Running costs rise faster than premium"]]),
+        hints: { volume: "Each extra policy still leaves a margin; the problem is the margin on every policy.", costs: "Costs stay at 30% of premium in this plan." } }) },
+    { caption: "Rate below claims inflation squeezes every policy's margin. The plan should say so plainly, with the rate needed: 10%.",
+      run: (ctx) => ctx.wait(500) },
+  ],
+};
+
+function lab4Q1(rng) {
+  const ren = rng.int(60, 75) * 100;
+  const sales = rng.int(15, 25) * 100;
+  return { id: "lab4-q1", concept: "Policies in the plan", fromEpisode: 4, format: "numeric",
+    prompt: `${tbMoney(ren)} customers are expected to renew and ${tbMoney(sales)} new ones to buy. How many policies does the plan use?`,
+    answer: ren + sales, tolerance: 0.5, explain: `${tbMoney(ren)} + ${tbMoney(sales)} = ${tbMoney(ren + sales)}.` };
+}
+function lab4Q2(rng) {
+  const avg = rng.int(500, 700);
+  const rate = rng.pick([0.04, 0.06, 0.08]);
+  const answer = labR(avg * (1 + rate), 2);
+  return { id: "lab4-q2", concept: "Planned average premium", fromEpisode: 5, format: "numeric",
+    prompt: `Average premium ${avg}, planned rate +${formatFixed(rate * 100, 0)}%, mix unchanged. What is the planned average premium?`,
+    answer, tolerance: 0.01, explain: `${avg} × ${formatFixed(1 + rate, 2)} = ${formatFixed(answer, 2)}.` };
+}
+function lab4Q3(rng) {
+  const lr = rng.pick([58, 60, 62]);
+  const infl = rng.pick([1.06, 1.08, 1.1]);
+  const rate = rng.pick([1.04, 1.05, 1.08]);
+  const answer = labR((lr * infl) / rate, 1);
+  return { id: "lab4-q3", concept: "Planned loss ratio", fromEpisode: 5, format: "numeric",
+    prompt: `Loss ratio now ${lr}%. Claims inflation ×${formatFixed(infl, 2)}, rate ×${formatFixed(rate, 2)}. Planned loss ratio, to one decimal?`,
+    answer, tolerance: 0.05, unit: "%", explain: `${lr} × ${formatFixed(infl, 2)} ÷ ${formatFixed(rate, 2)} = ${formatFixed(answer, 1)}%.` };
+}
+function lab4Q4(rng) {
+  const vol = -rng.int(1, 5) * 1000;
+  const lrEff = -rng.int(5, 20) * 1000;
+  return { id: "lab4-q4", concept: "Variance parts add up", fromEpisode: 12, format: "numeric",
+    prompt: `A month's result missed plan: volume effect ${tbMoney(vol)}, loss-ratio effect ${tbMoney(lrEff)}. What is the total shortfall?`,
+    answer: vol + lrEff, tolerance: 0.5, explain: `${tbMoney(vol)} + ${tbMoney(lrEff)} = ${tbMoney(vol + lrEff)}.` };
+}
+function lab4Q5(rng) {
+  return { id: "lab4-q5", concept: "A plan built on hope", fromEpisode: 12, format: "choice",
+    prompt: "Which plan assumption most deserves challenge?",
+    options: rng.shuffle([
+      { id: "infl", text: "Claims inflation of 4% when recent trend is 10%", why: "Right: an assumption far from the evidence flatters the plan." },
+      { id: "costs", text: "Costs at 30% of premium, as this year", why: "Reasonable: it matches this year." },
+      { id: "renew", text: "Retention of 80%, as this year", why: "Reasonable if nothing has changed." },
+    ]), answer: "infl", explain: "Challenge assumptions that differ from recent evidence without a reason; that is how plans built on hope are caught." };
+}
+
+const lab4Exercise = {
+  id: "lab4", number: 4, title: "Build next year's plan", world: "ep12", background: "#123D3A",
+  kicker: "Exercise 4", blurb: "Policies, premium and claims for next year, and why 8% rate is not enough.", quizHeading: "The check",
+  scenes: [lab4Scene1, lab4Decision1], quiz: [lab4Q1, lab4Q2, lab4Q3, lab4Q4, lab4Q5], sheet: { lines: [], terms: [] },
+};
+
+// ---- content/practice/guides.js ----
+/**
+ * guides.js — The Lab's hands-on guides for the learner's own computer. Commands checked on
+ * 2026-12-13 against the official pages: pandas (pip install pandas), Matplotlib
+ * (python -m pip install -U matplotlib), JupyterLab (pip install jupyterlab; jupyter lab) and
+ * scikit-learn 1.10 (fetch_openml(data_id=41214, as_frame=True), as in its Poisson example).
+ */
+
+const guideToolkit = `# toolkit.py: the portfolio toolkit (grows through the course)
+def loss_ratio(claims, premium):
+    return claims / premium
+
+def combined_ratio(claims, expenses, premium):
+    return (claims + expenses) / premium
+
+def underwriting_result(premium, expenses, claims):
+    return premium - expenses - claims
+
+def control_limits(expected, k=2):
+    sd = expected ** 0.5          # Poisson: sd = square root of the expected count
+    return expected - k * sd, expected + k * sd
+
+def premium_bridge(pif0, gwp0, pif1, gwp_new_mix, rate):
+    avg0 = gwp0 / pif0
+    volume = (pif1 - pif0) * avg0
+    mix = gwp_new_mix - pif1 * avg0
+    rate_effect = gwp_new_mix * rate
+    return volume, mix, rate_effect`;
+
+const guideCheck = `from toolkit import loss_ratio, combined_ratio, control_limits, premium_bridge
+print(round(loss_ratio(3_114_000, 5_150_000), 3))                  # 0.605
+print(round(combined_ratio(3_114_000, 1_545_000, 5_150_000), 3))  # 0.905
+print([round(x, 2) for x in control_limits(16.67)])               # [8.5, 24.84]
+print([round(x) for x in premium_bridge(8500, 5_150_000, 9000, 5_750_000, 0.08)])  # [302941, 297059, 460000]`;
+
+const guideFreq = `import pandas as pd
+from sklearn.datasets import fetch_openml
+
+freq = fetch_openml(data_id=41214, as_frame=True).frame   # French motor third-party liability
+print(freq.shape)
+print(freq.columns.tolist())
+
+freq["age_band"] = pd.cut(freq["DrivAge"], [17, 25, 35, 50, 65, 100])
+view = freq.groupby("age_band", observed=True).agg(policies=("IDpol", "count"),
+                                                    exposure=("Exposure", "sum"),
+                                                    claims=("ClaimNb", "sum"))
+view["frequency"] = view["claims"] / view["exposure"]
+view["share_of_exposure"] = view["exposure"] / view["exposure"].sum()
+print(view.round(3))`;
+
+const guideTest = `import numpy as np
+
+rng = np.random.default_rng(7)
+quotes = 5000                                   # quotes in each group
+control = rng.binomial(quotes, 0.030)           # current price: 3.0% convert
+treated = rng.binomial(quotes, 0.026)           # +5% price: about 2.6% convert
+p1, p2 = control / quotes, treated / quotes
+pooled = (control + treated) / (2 * quotes)
+se = (pooled * (1 - pooled) * (2 / quotes)) ** 0.5
+z = (p1 - p2) / se
+print(f"control {p1:.2%}, treated {p2:.2%}, difference {p1 - p2:.2%}, z = {z:.2f}")
+print("significant" if abs(z) > 2 else "not yet: keep the test running")`;
+
+const guideReport = `import matplotlib.pyplot as plt
+
+months = list(range(1, 13))
+claims = [14, 19, 17, 12, 21, 16, 25, 15, 18, 13, 30, 17]   # simulated, as in Exercise 1
+expected, sd = 16.67, 16.67 ** 0.5
+
+fig, (tiles, chart) = plt.subplots(2, 1, figsize=(8.3, 11.7), height_ratios=[1, 2])
+tiles.axis("off")
+for i, (label, value) in enumerate([("Premium vs plan", "-20,000"), ("Loss ratio vs plan", "+3.5 pts"),
+                                    ("Result vs plan", "-15,950")]):
+    tiles.text(0.17 + i * 0.33, 0.6, value, ha="center", fontsize=22, weight="bold")
+    tiles.text(0.17 + i * 0.33, 0.35, label, ha="center", fontsize=11)
+chart.fill_between([0.5, 12.5], expected - 2 * sd, expected + 2 * sd, alpha=0.2, label="2 sd band")
+chart.axhline(expected + 3 * sd, linestyle="--", label="3 sd")
+chart.plot(months, claims, marker="o", label="young-driver claims")
+chart.set_xlabel("month"); chart.set_ylabel("claims"); chart.legend()
+fig.suptitle("Tiny Book: monthly portfolio report")
+fig.savefig("monthly_report.pdf")
+print("saved monthly_report.pdf")`;
+
+/** The guides, in order. */
+const practiceGuidesList = [
+  { id: "toolkit", title: "Set up the portfolio toolkit", asOf: "2026-12",
+    blurb: "Python, pandas, Matplotlib and JupyterLab on your own computer, and the first toolkit functions.",
+    blocks: [
+      { kind: "h", text: "1. Install the tools" },
+      { kind: "p", text: "You need Python 3. Each tool's own page recommends a virtual environment, so the course's packages stay separate from anything else on your computer." },
+      { kind: "code", text: "python -m venv portfolio\n# Windows: portfolio\\Scripts\\activate    macOS/Linux: source portfolio/bin/activate\npython -m pip install -U pip\npip install pandas\npython -m pip install -U matplotlib\npip install jupyterlab scikit-learn" },
+      { kind: "code", text: "jupyter lab" },
+      { kind: "expect", text: "JupyterLab opens in your browser." },
+      { kind: "h", text: "2. Write the toolkit" },
+      { kind: "p", text: "Save this as toolkit.py in the folder where you start JupyterLab. Each function is one formula from the course, written once and reused." },
+      { kind: "code", text: guideToolkit },
+      { kind: "h", text: "3. Check it against the Tiny Book" },
+      { kind: "code", text: guideCheck },
+      { kind: "expect", text: "0.605, 0.905, [8.5, 24.84] and [302941, 297059, 460000]: the course's figures." },
+    ] },
+  { id: "real-data", title: "A portfolio view of real claims data", asOf: "2026-12",
+    blurb: "Load the public French motor dataset and look at it as a portfolio manager: segments, exposure and frequency.",
+    blocks: [
+      { kind: "p", text: "The French motor third-party liability data (freMTPL2freq, OpenML dataset 41214) holds one row per policy: about 678,000 rows with exposure, claim counts and rating factors. scikit-learn loads it straight from OpenML." },
+      { kind: "code", text: guideFreq },
+      { kind: "expect", text: "About 678,000 rows and 12 columns: IDpol, ClaimNb, Exposure, Area, VehPower, VehAge, DrivAge, BonusMalus, VehBrand, VehGas, Density, Region. Frequency is highest in the youngest band." },
+      { kind: "note", text: "OpenML's description says 677,991 policies; scikit-learn's own example shows 678,013 rows. Small differences between versions of a dataset are normal: note the number you loaded." },
+      { kind: "steps", items: ["Frequency here is claims ÷ exposure (policy-years), as in the pricing course.", "Add a column for the share of exposure by band: that is the book's mix.", "The claim amounts are in a second dataset, freMTPL2sev (OpenML 41215, one row per claim). Load it with fetch_openml(data_id=41215, as_frame=True).frame, print its columns, then join it to the policies on IDpol to get severity by band."] },
+    ] },
+  { id: "price-test", title: "Simulate a price test and analyse it", asOf: "2026-12",
+    blurb: "Two groups of quotes, two prices: is the difference in conversion real or noise?",
+    blocks: [
+      { kind: "p", text: "A price test sends some quotes the current price (control) and some a new price (treated). The question is whether the difference in conversion is bigger than chance would produce." },
+      { kind: "code", text: guideTest },
+      { kind: "expect", text: "Two conversion rates, their difference and z, the difference divided by its standard error. Beyond about 2, the difference is unlikely to be noise." },
+      { kind: "steps", items: ["Change the seed and run again: the result moves. That is noise.", "Double quotes to 10,000: the standard error shrinks, so the same true difference is easier to see.", "In a real test, check that testing prices this way is permitted where you operate, and fair to customers."] },
+    ] },
+  { id: "monthly-report", title: "A one-page monthly portfolio report", asOf: "2026-12",
+    blurb: "KPI tiles and a control chart on one A4 page, saved as a PDF.",
+    blocks: [
+      { kind: "p", text: "A monthly report leads with the few numbers that matter against plan, then shows whether this month is signal or noise." },
+      { kind: "code", text: guideReport },
+      { kind: "expect", text: "monthly_report.pdf: three tiles on top, a control chart below with month 11 above the dashed line." },
+      { kind: "note", text: "Replace the simulated counts with your own book's figures, one line per segment if you have them. Keep the definitions written down beside the report." },
+    ] },
+];
+
 // ---- content/practice/practice.js ----
 /**
- * practice.js — The Lab: build-from-scratch exercises that play like episodes
- * (ids `lab1` ...) and hands-on guides.
+ * practice.js — The Lab: build-from-scratch exercises that play like episodes (ids `lab1` ...)
+ * and hands-on guides for the learner's own computer.
  *
- * Exercise: a playable episode plus `kicker` ("Exercise 1"), `blurb` (one
- * sentence for its card) and `quizHeading` ("The check").
+ * Exercise: a playable episode plus `kicker` ("Exercise 1"), `blurb` and `quizHeading`.
  * Guide: `{ id, title, blurb, asOf, blocks: [{ kind: "h"|"p"|"steps"|"code"|"expect"|"note", text?, items? }] }`.
  */
 
+
 /** The build-from-scratch exercises, in order. */
-const practiceEpisodes = [];
+const practiceEpisodes = [lab1Exercise, lab2Exercise, lab3Exercise, lab4Exercise];
 
 /** The hands-on guides, in order. */
-const practiceGuides = [];
+const practiceGuides = practiceGuidesList;
 
 // ---- content/forum/forum.js ----
 /**
