@@ -30,7 +30,8 @@ def gather():
     """The course bible: the Tiny Book (tiny_book_model.py) and its scenarios."""
     from tiny_book_model import tiny_book
     from tiny_book_scenarios import scenarios
-    return {"as_of": AS_OF, "tiny_book": tiny_book(), "scenarios": scenarios()}
+    from tiny_book_more import more
+    return {"as_of": AS_OF, "tiny_book": tiny_book(), "scenarios": scenarios(), "tiny_more": more()}
 
 
 def plugins(figures):

@@ -11,7 +11,7 @@ import make_figures  # noqa: E402
 class TestFigures(unittest.TestCase):
     def test_bible_has_the_tiny_book_and_its_scenarios(self):
         figures = make_figures.gather()
-        self.assertEqual(set(figures), {"as_of", "tiny_book", "scenarios"})
+        self.assertEqual(set(figures), {"as_of", "tiny_book", "scenarios", "tiny_more"})
         json.dumps(figures)  # must not raise
 
 
