@@ -1,0 +1,493 @@
+{
+ "episode": 10,
+ "title": "Distribution and partners",
+ "station": "The Partners' Room",
+ "subtitle": "What each pipe into the book really leaves, and what a partner can fairly be paid",
+ "in_this_chapter": [
+  "Channels: acquisition cost and payback",
+  "Break-even commission and the partner's ask",
+  "Profit share, scorecard, delegated authority"
+ ],
+ "columns": [
+  [
+   {
+    "h": "The one-line idea"
+   },
+   {
+    "p": "Judge every **channel** and **partner** on what it **leaves** after claims, running costs and the cost of winning the customer, not on how much it sells. The tools are a combined ratio that includes **acquisition cost**, a **break-even commission**, a profit share that counts every claim, and a **scorecard** with oversight behind it."
+   },
+   {
+    "h": "Two pipes into the Tiny Book"
+   },
+   {
+    "p": "A **channel** is a route by which customers reach the book. Conversion = sales ÷ quotes. **Acquisition cost** is everything spent to win one new customer, counted per sale and paid once, at the start."
+   },
+   {
+    "table": {
+     "header": [
+      "Measure",
+      "Direct",
+      "Price sites"
+     ],
+     "widths": [
+      0.4,
+      0.28,
+      0.32
+     ],
+     "rows": [
+      [
+       "Quotes",
+       "10,000",
+       "60,000"
+      ],
+      [
+       "Sales",
+       "700",
+       "1,400"
+      ],
+      [
+       "Conversion",
+       "7.0%",
+       "2.33%"
+      ],
+      [
+       "Cost per sale",
+       "90",
+       "55"
+      ],
+      [
+       "Year's bill",
+       "63,000",
+       "77,000"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Bills: 700 × 90 = 63,000 and 1,400 × 55 = 77,000, together **140,000** for 2,100 new customers. The sites cost less per customer but bring twice as many, so their total is larger."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  acquisition cost on top of claims",
+    "body": [
+     "Start from the Tiny Book: loss ratio 60.5 + running costs 30 = **90.5**.",
+     "Turn a cost per sale into a share of premium by dividing by the average premium, 605.88 (5,150,000 ÷ 8,500). Direct: 90 ÷ 605.88 = **14.9%**. Sites: 55 ÷ 605.88 = **9.1%**.",
+     "Direct: 60.5 + 30 + 14.9 = **105.4**, a first-year loss. Sites: 60.5 + 30 + 9.1 = **99.6**, just under 100."
+    ]
+   },
+   {
+    "chart": {
+     "id": "ep10-combined",
+     "type": "bar",
+     "title": "First-year combined ratio (100 = break-even)",
+     "labels": [
+      "Before acq. cost",
+      "Direct",
+      "Price sites"
+     ],
+     "values": [
+      90.5,
+      105.4,
+      99.6
+     ],
+     "colors": [
+      "grey",
+      "coral",
+      "green"
+     ],
+     "texts": [
+      "90.5",
+      "105.4",
+      "99.6"
+     ]
+    }
+   },
+   {
+    "h": "What a customer is worth"
+   },
+   {
+    "p": "A policy leaves 100 − 60.5 − 30 = 9.5% of 605.88, about **58** a year. Year one, less the acquisition cost: direct 58 − 90 = **−32**; sites 58 − 55 = **+3**. But year one is not the whole story: customers who stay pay it back."
+   },
+   {
+    "box": "worked",
+    "body": [
+     "**Years a customer stays** = 100 ÷ (100 − retention). Direct, 84% retention: 100 ÷ 16 = 6.25, shown as **6.3** years. Sites, 76%: 100 ÷ 24 = **4.2** years.",
+     "**Margin over life**: direct 58 × 6.3 = 365, less 90 = **275**; sites 58 × 4.2 = 244, less 55 = **189**.",
+     "**Payback** = acquisition cost ÷ margin a year: direct 90 ÷ 58 = **1.6** years; sites 55 ÷ 58 = **0.9** years."
+    ]
+   },
+   {
+    "chart": {
+     "id": "ep10-life",
+     "type": "hbar",
+     "title": "Margin over a customer's life, after acquisition cost",
+     "labels": [
+      "Direct",
+      "Price sites"
+     ],
+     "values": [
+      275,
+      189
+     ],
+     "colors": [
+      "navy",
+      "gold"
+     ],
+     "texts": [
+      "275",
+      "189"
+     ]
+    }
+   },
+   {
+    "box": "key",
+    "body": [
+     "**A channel that looks worse in year one can be worth more.** Direct starts with a loss but keeps customers longer (275 against 189 over a life). The sites start just ahead and pay back faster. Compare both views, and note the years come from a simple average that ignores later price changes.",
+     "Marketing return: 700 × 365 + 1,400 × 244 = 597,100 of margin from 140,000 spent, 597,100 ÷ 140,000 = **4.3** for each 1 spent."
+    ]
+   },
+   {
+    "h": "Who sells for you"
+   },
+   {
+    "bullets": [
+     "**Broker**: an intermediary that sells for the customer across several insurers and is paid commission. It keeps your business only while your price and service compete.",
+     "**Affinity scheme**: a deal to sell to the members of a group, such as a club or employer, on terms agreed for the whole group.",
+     "**Partnership**: a standing deal with a firm that sells your cover beside its own products.",
+     "**Embedded insurance**: cover offered as a step inside another purchase, such as buying a car."
+    ]
+   }
+  ],
+  [
+   {
+    "h": "Break-even commission"
+   },
+   {
+    "p": "One affinity scheme states its own figures: **2,000 policies** at an average premium of **520**, loss ratio **62%**, commission **15%**, other costs **18%** (the Tiny Book's non-commission running cost). Check partners' own figures against your records."
+   },
+   {
+    "box": "worked",
+    "body": [
+     "Premium 2,000 × 520 = **1,040,000**. Claims 62% = 644,800; commission 15% = 156,000; other 18% = 187,200.",
+     "Combined ratio 62 + 15 + 18 = **95.0**. Result 1,040,000 − 644,800 − 156,000 − 187,200 = **52,000**, a 5% margin.",
+     "**Break-even commission** = 100 − loss ratio − other costs = 100 − 62 − 18 = **20%**. Each point of commission is 1% of 1,040,000 = **10,400** of result."
+    ]
+   },
+   {
+    "table": {
+     "header": [
+      "Comm. %",
+      "Result"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "12",
+       "83,200"
+      ],
+      [
+       "15 (now)",
+       "52,000"
+      ],
+      [
+       "18",
+       "20,800"
+      ],
+      [
+       "20",
+       "0"
+      ],
+      [
+       "22",
+       "−20,800"
+      ],
+      [
+       "24",
+       "−41,600"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "A partner paid beyond break-even costs the book money on every policy."
+   },
+   {
+    "h": "The partner's ask"
+   },
+   {
+    "p": "\"Raise our commission by **3 points** (15% to 18%) and we bring **20% more policies**.\""
+   },
+   {
+    "box": "worked",
+    "body": [
+     "**The 3 points apply to all the premium**, not only the new 20%: 3% × 1,040,000 = **31,200** more commission.",
+     "New business: 2,000 × 1.2 = 2,400 policies, premium 1,248,000, so 208,000 more. At 18% commission the margin on it is 100 − 62 − 18 − 18 = **2%**, so it earns 208,000 × 2% = **4,160**.",
+     "Result: 52,000 − 31,200 + 4,160 = **24,960**. Check: 1,248,000 × 2% = 24,960. A fall of **27,040**, so a simple yes loses more than half the result."
+    ]
+   },
+   {
+    "box": "key",
+    "body": [
+     "**What can the extra volume pay?** Protect 52,000 on 1,248,000 premium: 52,000 ÷ 1,248,000 = 4.2% margin, so commission can be 100 − 62 − 18 − 4.2 = **15.8%**, that is **0.8 points** (result then 52,416). Or, to stay level at 18%, the scheme needs 52,000 ÷ 2% = 2,600,000 of premium: **5,000 policies**, 150% more. The right call: counter with about 0.8 points, not 3."
+    ]
+   },
+   {
+    "box": "try",
+    "body": [
+     "Another scheme: loss ratio 58%, other costs 18%, commission now 14%. What is its break-even commission, and how many points of headroom does it have?"
+    ],
+    "answer": "Break-even = 100 − 58 − 18 = **24%**. Headroom = 24 − 14 = **10 points**."
+   },
+   {
+    "h": "A share of the profit"
+   },
+   {
+    "p": "A **profit share** pays the partner a slice of profit: 20% of 52,000 = **10,400**. It only works if profit is measured honestly. **Claims incurred** are every claim that has happened, paid or not: paid 451,360 + unpaid 193,440 = 644,800 (62%). Paid so far is only 43.4% of premium."
+   },
+   {
+    "table": {
+     "header": [
+      "Basis",
+      "Partner",
+      "Book keeps"
+     ],
+     "widths": [
+      0.44,
+      0.26,
+      0.3
+     ],
+     "rows": [
+      [
+       "3% of premium",
+       "31,200",
+       "20,800"
+      ],
+      [
+       "20% of paid-claims profit",
+       "49,088",
+       "2,912"
+      ],
+      [
+       "20% of every-claim profit",
+       "10,400",
+       "41,600"
+      ]
+     ]
+    }
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT",
+    "body": [
+     "**Terms reward what they measure.** A premium bonus rewards volume, even loss-making volume. A paid-claims basis (1,040,000 − 451,360 − 156,000 − 187,200 = 245,440 profit, 20% = 49,088) rewards paying slowly and leaves the book to meet the 193,440 still unpaid. **Count every claim and settle up later.**"
+    ]
+   },
+   {
+    "h": "The partner scorecard"
+   },
+   {
+    "p": "Put volume, loss ratio, commission, combined ratio and result side by side (A is the scheme; B and C are brokers). Combined ratio = loss ratio + commission + 18. Result = premium × (100 − combined ratio) ÷ 100."
+   },
+   {
+    "table": {
+     "header": [
+      "Partner",
+      "Pol.",
+      "LR",
+      "Comm.",
+      "CR",
+      "Result"
+     ],
+     "widths": [
+      0.2,
+      0.14,
+      0.12,
+      0.16,
+      0.16,
+      0.22
+     ],
+     "rows": [
+      [
+       "A",
+       "2,000",
+       "62",
+       "15",
+       "95.0",
+       "52,000"
+      ],
+      [
+       "B",
+       "4,000",
+       "70",
+       "15",
+       "103.0",
+       "−60,000"
+      ],
+      [
+       "C",
+       "800",
+       "56",
+       "12",
+       "86.0",
+       "62,720"
+      ]
+     ]
+    }
+   },
+   {
+    "chart": {
+     "id": "ep10-score",
+     "type": "hbar",
+     "title": "Combined ratio by partner (100 = break-even)",
+     "labels": [
+      "Partner A",
+      "Partner B",
+      "Partner C"
+     ],
+     "values": [
+      95.0,
+      103.0,
+      86.0
+     ],
+     "colors": [
+      "navy",
+      "coral",
+      "green"
+     ],
+     "texts": [
+      "95.0",
+      "103.0",
+      "86.0"
+     ]
+    }
+   },
+   {
+    "box": "worked",
+    "body": [
+     "B: 70 + 15 + 18 = **103.0**; premium 4,000 × 500 = 2,000,000 × (100 − 103)% = **−60,000**.",
+     "C: 56 + 12 + 18 = **86.0**; premium 800 × 560 = 448,000 × 14% = **62,720**. The three together leave 52,000 − 60,000 + 62,720 = **54,720**."
+    ]
+   },
+   {
+    "box": "key",
+    "body": [
+     "**B tops the volume league and asks for better terms.** Ranked by result the order reverses: C first, A second, B last. Do not reward the biggest seller; **put B on review** (its prices and claims). More volume at a combined ratio of 103 only loses more. Dropping C because it is smallest would throw away the best partner."
+    ]
+   },
+   {
+    "h": "Authority you hand over"
+   },
+   {
+    "p": "**Delegated authority** lets a partner price, sell or settle claims in your name within written limits. The partner acts; the risk and the responsibility stay with you. Oversight has **four parts**: limits in writing, regular reports, audits of a sample of files, and a review that acts on what it finds."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  the audit finding",
+    "body": [
+     "Audit 50 of Partner B's files: 9 outside authority, 9 ÷ 50 = **18%** (A had 2, 4%; C none). The quotes were 12% under the agreed guide.",
+     "Short on each: 500 × 12% = **60**. Policies outside: 4,000 × 18% = **720**. Premium short: 720 × 60 = **43,200**, most of B's 60,000 loss.",
+     "**Right call:** a fix with tighter limits, monthly reports and a repeat audit, withdrawing authority if breaches continue. Leaving it alone lets the problem run; ending the deal at once loses all 2,000,000 of premium and strands its customers."
+    ]
+   },
+   {
+    "box": "remember",
+    "body": [
+     "Judge a channel on its **combined ratio with acquisition cost** and its **payback**. Judge a partner on what it **leaves**, not what it sells. More commission applies to **all** the premium. Authority is trust with checking: **audit, act, re-audit**."
+    ]
+   }
+  ]
+ ],
+ "key_terms": [
+  [
+   "Acquisition cost",
+   "what it costs to win one new customer, counted per sale."
+  ],
+  [
+   "Broker",
+   "an intermediary that sells for the customer across several insurers, paid commission."
+  ],
+  [
+   "Affinity scheme",
+   "a deal to sell to the members of a group, such as a club or employer."
+  ],
+  [
+   "Delegated authority",
+   "a partner's power to price, sell or settle claims in your name, within written limits."
+  ],
+  [
+   "Profit share",
+   "a payment to a partner out of the profit on its business."
+  ],
+  [
+   "Partner scorecard",
+   "each partner's volume, loss ratio, commission, combined ratio and result side by side."
+  ]
+ ],
+ "check": [
+  {
+   "q": "A channel has loss ratio 60.5, running costs 30 and acquisition cost 10.0 of premium. Combined ratio?",
+   "options": [
+    "100.5",
+    "90.5",
+    "70.5"
+   ]
+  },
+  {
+   "q": "A scheme has loss ratio 62 and other costs 18. Break-even commission?",
+   "options": [
+    "80%",
+    "20%",
+    "38%"
+   ]
+  },
+  {
+   "q": "Which profit-share basis best keeps a partner's interests aligned with yours?",
+   "options": [
+    "A percentage of premium written",
+    "A share of profit on paid claims only",
+    "A share of profit counting every claim, settled up later"
+   ]
+  }
+ ],
+ "answers": "1 a (60.5 + 30 + 10.0), 2 b (100 − 62 − 18), 3 c (a premium bonus rewards volume and paid claims reward slow settlement).",
+ "formulas": [
+  [
+   "Channel combined ratio",
+   "loss ratio + running costs + (acquisition cost ÷ premium)",
+   "Direct: 60.5 + 30 + 14.9 = 105.4"
+  ],
+  [
+   "Years a customer stays",
+   "100 ÷ (100 − retention %)",
+   "Direct: 100 ÷ 16 = 6.3 years"
+  ],
+  [
+   "Payback",
+   "acquisition cost ÷ margin a year",
+   "Direct: 90 ÷ 58 = 1.6 years"
+  ],
+  [
+   "Break-even commission",
+   "100 − loss ratio − other costs",
+   "Scheme: 100 − 62 − 18 = 20%"
+  ],
+  [
+   "More commission",
+   "applies to all the partner's premium",
+   "3 points × 1,040,000 = 31,200; result 52,000 falls to 24,960"
+  ],
+  [
+   "Partner result",
+   "premium × (100 − combined ratio) ÷ 100",
+   "Partner C: 448,000 × 14% = 62,720"
+  ],
+  [
+   "Profit share basis",
+   "count every claim incurred; settle up later",
+   "20% × 52,000 = 10,400, against 49,088 on paid claims"
+  ]
+ ]
+}

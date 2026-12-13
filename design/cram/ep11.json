@@ -1,0 +1,387 @@
+{
+ "episode": 11,
+ "title": "Taking action and testing it",
+ "station": "The Lever Room",
+ "subtitle": "Pick the narrowest lever, estimate before you pull it, change it safely, then prove what it did",
+ "in_this_chapter": [
+  "The action cycle and the narrowest lever",
+  "Impact assessment and safe change control",
+  "Price tests, standard errors, luck or real"
+ ],
+ "columns": [
+  [
+   {
+    "h": "The one-line idea"
+   },
+   {
+    "p": "Spotting a problem is half the job. The other half is a repeatable routine: **diagnose, list options, estimate the impact, decide, implement, measure**. Write the expected impact down **before** the change, pull the **narrowest** lever that reaches the cause, change it under control, and prove the effect with a **test**."
+   },
+   {
+    "h": "The action plan"
+   },
+   {
+    "p": "An **action plan** lists each action with what changes, an **owner**, a **date**, the **expected impact** and **how it will be measured**. Without the expected impact written down, a bad result cannot be told from a surprise."
+   },
+   {
+    "h": "Choosing the lever"
+   },
+   {
+    "bullets": [
+     "**Price levers** (base rate, relativities, discounts, prices of optional extras) go through pricing.",
+     "**Underwriting rules** decide who is accepted and on what terms.",
+     "**Excess structures** change what the customer pays towards a claim.",
+     "**Marketing and channel terms** change who arrives and at what cost.",
+     "**Claims initiatives**, with the claims team, change what each claim costs."
+    ]
+   },
+   {
+    "p": "The **base rate** is the starting price every customer's price is built from: raising it moves every segment. A **relativity** is one segment's factor against that base: raising it moves only that segment. Every lever moves three gauges: **premium, volume and loss ratio**."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  four points above plan",
+    "body": [
+     "Month-end: the book's loss ratio is **64.5%** against a plan of **60.5%**, **4.0 points** above.",
+     "Young drivers' claim frequency rose from 0.20 to 0.24 in both channels; the average claim is unchanged. Loss cost: 0.24 × 4,000 = **960**, up from 800, so 160 more on each of 1,000 policies = **160,000**.",
+     "160,000 ÷ 5,150,000 = **3.1 points** of the book's loss ratio. The other three segments add the remaining **0.9** (46,000 ÷ 5,150,000).",
+     "**The right call:** the young-driver rate, the narrowest lever that reaches the cause, then the whole cycle. A base-rate rise for everyone overcharges three segments that are close to plan; cutting marketing ignores that claims per young driver are the problem; four levers at once means nobody can tell which one worked."
+    ]
+   },
+   {
+    "chart": {
+     "id": "ep11-gap",
+     "type": "hbar",
+     "title": "Points above plan, by cause (total 4.0)",
+     "labels": [
+      "Young drivers",
+      "Other three"
+     ],
+     "values": [
+      3.1,
+      0.9
+     ],
+     "colors": [
+      "young",
+      "grey"
+     ],
+     "texts": [
+      "3.1",
+      "0.9"
+     ]
+    }
+   },
+   {
+    "box": "key",
+    "body": [
+     "Young drivers' loss ratio is now 960 ÷ 1,200 = **80.0%**. A 5% rise alone gives 960 ÷ 1,260 = **76.2%**: still high, so the impact assessment must size the full change. Ask claims and underwriting why frequency rose; that may add a second lever later, **measured separately**."
+    ]
+   },
+   {
+    "h": "Impact assessment: +5% on young drivers"
+   },
+   {
+    "p": "Assume that without the change the segment stands still: **800 renew** (80% retention) and **200 new sales** replace the leavers. New customers shop around: elasticity **−3**, so sales after = sales × (1 + rate change) ^ elasticity. Renewals react a third as strongly: elasticity **−1**."
+   },
+   {
+    "box": "worked",
+    "body": [
+     "**New sales:** 1.05 ^ −3 = 1 ÷ (1.05 × 1.05 × 1.05) = 1 ÷ 1.158 = **0.864**. 200 × 0.864 = 172.8, about **173** (−13.5%).",
+     "**Renewals:** 1.05 ^ −1 = 1 ÷ 1.05 = **0.952**. 800 × 0.952 = 761.6, about **762**.",
+     "**Policies:** 173 + 762 = **935**, down 6.5%. New price 1,200 × 1.05 = **1,260**.",
+     "**Premium:** 935 × 1,260 = **1,178,100**, down 21,900 from 1,200,000.",
+     "**Loss ratio:** each policy still costs 800, so 800 ÷ 1,260 = **63.5%** (from 66.7%).",
+     "**Result:** 1,178,100 − 353,430 (30% costs) − 935 × 800 (748,000) = **76,670**, up 36,670 from 40,000."
+    ]
+   },
+   {
+    "table": {
+     "header": [
+      "Young drivers",
+      "Before",
+      "+5%"
+     ],
+     "widths": [
+      0.42,
+      0.29,
+      0.29
+     ],
+     "rows": [
+      [
+       "New sales",
+       "200",
+       "173"
+      ],
+      [
+       "Renewals",
+       "800",
+       "762"
+      ],
+      [
+       "Policies",
+       "1,000",
+       "935"
+      ],
+      [
+       "Premium",
+       "1,200,000",
+       "1,178,100"
+      ],
+      [
+       "Loss ratio",
+       "66.7%",
+       "63.5%"
+      ],
+      [
+       "Result",
+       "40,000",
+       "76,670"
+      ]
+     ]
+    }
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT",
+    "body": [
+     "**A 5% rate rise is not 5% more premium.** Premium here falls, because 6.5% fewer policies outweigh the 5% higher price. The whole book moves too: premium 5,150,000 − 21,900 = 5,128,100; claims 3,114,000 − 52,000 = 3,062,000; loss ratio 3,062,000 ÷ 5,128,100 = **59.7%**, from 60.5%."
+    ]
+   }
+  ],
+  [
+   {
+    "h": "Second-order effects and big moves"
+   },
+   {
+    "p": "A **second-order effect** is a knock-on: the customers who leave may be the careful ones who shop around, so the loss ratio improves less than worked out; a rival may copy the rise (fewer leave) or hold (more leave). The arithmetic above supposes leavers cost the average, 800: name that assumption."
+   },
+   {
+    "chart": {
+     "id": "ep11-panel",
+     "type": "line",
+     "title": "Young-driver result by rate change (%)",
+     "labels": [
+      "-5",
+      "",
+      "",
+      "",
+      "",
+      "0",
+      "",
+      "",
+      "",
+      "",
+      "5",
+      "",
+      "",
+      "",
+      "",
+      "10"
+     ],
+     "series": [
+      {
+       "name": "Result",
+       "color": "navy",
+       "values": [
+        -2150,
+        6784,
+        15451,
+        23850,
+        32042,
+        40000,
+        47722,
+        55210,
+        62592,
+        69773,
+        76670,
+        83349,
+        90007,
+        96480,
+        102653,
+        108748
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "p": "Down the lever the book grows but the result falls (at −5%: 1,075 policies, result **−2,150**); up the lever the reverse (at +10%: 877 policies, loss ratio 60.6%, result 108,748). On paper the result keeps rising, but elasticity was estimated near today's price, so **big moves are guesses**: make them in small tested steps."
+   },
+   {
+    "h": "Change control and roll-back"
+   },
+   {
+    "p": "The **rating engine** turns a customer's details into a price, for every new quote and renewal. **Change control** changes it safely: a written request, pricing builds it, **test quotes** (sample customers priced on old and new side by side, checked by someone other than the builder), approval, a set go-live date, and a recorded trail. Keep the old version ready: **roll-back** means switching straight back, then fixing calmly."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  week one",
+    "body": [
+     "A week after go-live, young-driver new sales are down **70.5%**, against 13.5% expected. Other segments and rivals are normal.",
+     "Live quotes show +50%, not +5%: the factor was keyed as **1.50** instead of 1.05. 1.5 ^ −3 = 1 ÷ 3.375 = **0.296**; 200 × 0.296 = **59** new sales, a fall of 70.5%.",
+     "**The right call:** check live quotes and **roll back today**, fix, retest, relaunch. Cutting price answers a market problem when rivals have not moved; waiting loses customers every day. The written expectation (173) is what made the gap stand out; test quotes in live would have caught it on day one."
+    ]
+   },
+   {
+    "h": "Proving it: before and after misleads"
+   },
+   {
+    "p": "Young-driver conversion fell from 3.0% in August to 2.45% in September, a fall of **0.55** points. Septembers usually run 0.30 lower, leaving 0.25, but a rival also cut prices that week and nobody knows its size. Three causes, one number: a before-and-after comparison cannot pull them apart, and changing several levers at once makes it worse."
+   },
+   {
+    "p": "A **control group** fixes this. Quotes are split **at random**: the control group keeps today's price, the treated group pays +5%. Same weeks, same rivals, same mix of customers: the only systematic difference is the price. This **price test** (an **A/B test**) is run only where the rules allow, agreed in advance with compliance, with every customer treated fairly."
+   },
+   {
+    "h": "Real, or luck?"
+   },
+   {
+    "p": "A rate from n quotes wobbles by its **standard error** = √(p × (1 − p) ÷ n). Two groups wobble independently, so the gap's error is √(a² + b²). **A gap beyond about 2 standard errors is rarely luck** (about 1 time in 20)."
+   },
+   {
+    "box": "worked",
+    "body": [
+     "**Small test, 4,000 quotes each.** Control 120 sales = 3.0%; treated 104 = 2.6%; gap **0.40**.",
+     "Control: √(0.03 × 0.97 ÷ 4,000) = **0.27** points. Treated: **0.25**. Gap: √(0.27² + 0.25²) = √(0.0729 + 0.0625) = **0.37**.",
+     "0.40 ÷ 0.37 = **1.1** standard errors: inside the band, where luck easily reaches (2 × 0.37 = 0.74).",
+     "**Big test, 20,000 each.** 600 sales (3.0%) against 518 (2.59%): gap 0.41; errors 0.12 and 0.11; gap error **0.16**; 0.41 ÷ 0.16 = **2.6** standard errors: real."
+    ]
+   },
+   {
+    "chart": {
+     "id": "ep11-ses",
+     "type": "bar",
+     "title": "Gap in standard errors (above about 2: rarely luck)",
+     "labels": [
+      "4,000 quotes",
+      "20,000 quotes"
+     ],
+     "values": [
+      1.1,
+      2.6
+     ],
+     "colors": [
+      "grey",
+      "green"
+     ],
+     "texts": [
+      "1.1",
+      "2.6"
+     ]
+    }
+   },
+   {
+    "box": "key",
+    "body": [
+     "**Roll out on the small test? Not yet.** 1.1 standard errors is inside the noise, but that does not prove no effect: the test is too small to tell. Keep it running. Five times the quotes makes each error √5 ≈ 2.2 times smaller. At 20,000 each, 3.0% to 2.59% is exactly what elasticity −3 predicted (1.05 ^ −3 = 0.864; 3.0% × 0.864 = 2.59%), so the impact assessment holds and the rise can go to everyone."
+    ]
+   },
+   {
+    "box": "try",
+    "body": [
+     "Young drivers, 200 new sales, elasticity −3. The price rises 2%. How many new sales remain?"
+    ],
+    "answer": "1.02 ^ −3 = 1 ÷ (1.02 × 1.02 × 1.02) = 1 ÷ 1.061 = 0.942. 200 × 0.942 = 188.4, about **188**."
+   },
+   {
+    "box": "remember",
+    "body": [
+     "Write the expected impact **before** the change. Pull the **narrowest** lever, **one change at a time**. Control the change, with test quotes and a roll-back ready: switch back first, investigate second. Prove the effect with a **control group**, and trust a gap only beyond about **2 standard errors**."
+    ]
+   }
+  ]
+ ],
+ "key_terms": [
+  [
+   "Impact assessment",
+   "a written estimate of what a change does to premium, volume, loss ratio and result, made before it."
+  ],
+  [
+   "Second-order effect",
+   "a knock-on effect: who leaves, how rivals react, how the book's mix shifts."
+  ],
+  [
+   "Rating engine",
+   "the system that turns a customer's details into a price."
+  ],
+  [
+   "Control group",
+   "customers chosen at random who keep today's price, to compare against."
+  ],
+  [
+   "Price test",
+   "a randomised comparison of two prices (an A/B test), within the rules."
+  ],
+  [
+   "Roll-back",
+   "switching straight back to the previous version when a change misbehaves."
+  ]
+ ],
+ "check": [
+  {
+   "q": "Young drivers, 200 new sales, elasticity −3, a 5% rise. New sales after?",
+   "options": [
+    "173",
+    "190",
+    "227"
+   ]
+  },
+  {
+   "q": "A test gap is 0.40 points with a standard error of 0.37. Read it as:",
+   "options": [
+    "Real: roll out now",
+    "Inside the noise: keep testing",
+    "Proof of no effect"
+   ]
+  },
+  {
+   "q": "Only young drivers are short of margin. Which lever first?",
+   "options": [
+    "A base-rate rise for every segment",
+    "The young-driver rate",
+    "Four levers at once"
+   ]
+  }
+ ],
+ "answers": "1 a (200 × 0.864 = 172.8), 2 b (0.40 ÷ 0.37 = 1.1 standard errors, below about 2), 3 b (the narrowest lever that reaches the cause).",
+ "formulas": [
+  [
+   "Sales after a rate change",
+   "sales × (1 + rate change) ^ elasticity",
+   "New: 200 × 1.05 ^ −3 = 200 × 0.864 = 173; renewals 800 × 0.952 = 762"
+  ],
+  [
+   "Premium after",
+   "policies after × new price (rate is not premium)",
+   "935 × 1,260 = 1,178,100, less than 1,200,000"
+  ],
+  [
+   "Loss ratio after",
+   "loss cost per policy ÷ new price",
+   "800 ÷ 1,260 = 63.5%"
+  ],
+  [
+   "Result after",
+   "premium − 30% costs − policies × loss cost",
+   "1,178,100 − 353,430 − 748,000 = 76,670"
+  ],
+  [
+   "Points of loss ratio from a segment",
+   "extra claims ÷ book premium",
+   "160,000 ÷ 5,150,000 = 3.1 points"
+  ],
+  [
+   "Standard error of a rate",
+   "√(p × (1 − p) ÷ n)",
+   "Control: √(0.03 × 0.97 ÷ 4,000) = 0.27 points"
+  ],
+  [
+   "Standard error of a gap",
+   "√(a² + b²)",
+   "√(0.27² + 0.25²) = 0.37"
+  ],
+  [
+   "The 2-error rule",
+   "gap ÷ standard error beyond about 2 is rarely luck",
+   "0.41 ÷ 0.16 = 2.6: real; 0.40 ÷ 0.37 = 1.1: not yet"
+  ]
+ ]
+}
