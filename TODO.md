@@ -37,16 +37,19 @@ schemas,content}`, `tests/` mirroring `src/`, `tools/{bible,checks,probes}`, `de
 
 ### 0. Keeping the work safe
 - [ ] GitHub repository (owner's choice): set it up, commit and push after each task.
+  - [x] Local git repository and first commit.
+  - [ ] **Blocked:** this session cannot create repositories (GitHub API 403). Owner creates an
+        empty private repo `jibuv/motor-portfolio-course`; then attach and push.
 
 ### 1. Decisions and syllabus
-- [ ] Fill `COURSE-DESIGN.md` Part 2 with the decisions above.
-- [ ] Replace the template `SYLLABUS.md` with the owner's syllabus, then apply the fixes:
-  - [ ] Term order: introduce **segment** and **channel** (basic meaning) in Ep 1-2; add a
+- [x] Fill `COURSE-DESIGN.md` Part 2 with the decisions above.
+- [x] Replace the template `SYLLABUS.md` with the owner's syllabus, then apply the fixes:
+  - [x] Term order: introduce **segment** and **channel** (basic meaning) in Ep 1-2; add a
         short **mix** introduction in Ep 2 (Ep 6 keeps the depth: price-volume-mix,
         adverse selection); move **claims inflation** to "assumed from pricing"; reword Ep 1's
         numbers so **combined ratio** is named in Ep 2; reword **conversion** in Ep 3.
-  - [ ] Spine gaps: add sales (4), growth strategy (6), assumption (12).
-  - [ ] Section 16 open questions marked as answered.
+  - [x] Spine gaps: add sales (4), growth strategy (6), assumption (12).
+  - [x] Section 16 open questions marked as answered.
 - [ ] Owner approves the revised syllabus (checkpoint).
 
 ### 2. Course bible

@@ -84,9 +84,25 @@ answers; two depths per episode; a limit on episode length.
 
 # Part 2: this course (fill in with the owner)
 
-- **Subject and goal:**
-- **Learner and starting level:**
-- **The running example (small, hand-calculable, reused everywhere):**
-- **The story / home-screen journey:**
-- **Real-world material for the Lab and the Forum, and who supplies it:**
-- **Anything the owner adds or overrides from Part 1:**
+- **Subject and goal:** Motor insurance portfolio management (private car, insurer side). The
+  learner can own a motor book's results: read its numbers at every cadence, explain every
+  movement as volume, price, mix or claims, tell signal from noise, choose and implement the
+  right lever, measure its effect, and report to management and committees (`SYLLABUS.md`).
+- **Learner and starting level:** analysts and actuaries moving into portfolio, product or
+  trading roles; pricing, reserving, underwriting and product staff. They have taken the pricing
+  and reserving courses: those terms are used freely and not re-taught.
+- **The running example (small, hand-calculable, reused everywhere):** the Tiny Book: four
+  segments (young drivers, mature drivers, families, prestige cars), 8,500 policies, premium
+  5,150,000, expected claims 3,114,000, expenses and commission 30%. Amounts in neutral
+  "currency units". Computed by `tools/bible/` from the owner's `tiny_book.py`.
+- **The story / home-screen journey:** a year in the life of the Tiny Book's portfolio manager;
+  the home screen is a calendar map of that trading year with 16 stations on the trading floor
+  (The Desk, The Ledger, ... The Horizon).
+- **Real-world material for the Lab and the Forum, and who supplies it:** public sources only
+  (insurers' annual reports and results presentations, regulator publications, industry
+  statistics, inflation and repair-cost indices), found and logged with URL and date by the
+  builder; the public French motor datasets (`freMTPL2freq`, `freMTPL2sev`) for trend work;
+  simulated trading data (labelled "simulated") and a simulated capstone year.
+- **Anything the owner adds or overrides from Part 1:** market-neutral (no market-specific
+  material added; existing dated examples kept and labelled); Python notebooks optional and
+  light; 16 episodes (owner decisions 2026-12-13).
