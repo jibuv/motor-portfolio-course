@@ -1,0 +1,441 @@
+{
+ "episode": 7,
+ "title": "Claims trends from the portfolio view",
+ "station": "The Claims Floor",
+ "subtitle": "Look cover by cover, weigh each trend by its share, and never mistake one big claim or one storm for a trend",
+ "in_this_chapter": [
+  "Five covers, five trends",
+  "A cover moves the book by its share",
+  "Large claims, storms and claims levers"
+ ],
+ "columns": [
+  [
+   {
+    "h": "The one-line idea"
+   },
+   {
+    "p": "A book's claims trend is only the **weighted sum of its covers' trends**. Work **cover by cover**, split every trend into frequency and severity, and separate real trends from one-off events before telling pricing and reserving."
+   },
+   {
+    "h": "Severity and the five covers"
+   },
+   {
+    "p": "**Severity** is the average claim: claims paid ÷ number of claims. The Tiny Book paid 3,114,000 on 865 claims: 3,114,000 ÷ 865 = **3,600**. **Frequency** is claims per policy: 865 ÷ 8,500 = 0.1018. A **cover** is one kind of loss the policy pays for."
+   },
+   {
+    "table": {
+     "header": [
+      "Cover",
+      "Share",
+      "Claims",
+      "No.",
+      "Avg claim"
+     ],
+     "widths": [
+      0.3,
+      0.16,
+      0.2,
+      0.1,
+      0.24
+     ],
+     "rows": [
+      [
+       "Accidental damage",
+       "40%",
+       "1,245,600",
+       "400",
+       "3,114"
+      ],
+      [
+       "TP property",
+       "25%",
+       "778,500",
+       "300",
+       "2,595"
+      ],
+      [
+       "TP bodily injury",
+       "25%",
+       "778,500",
+       "50",
+       "15,570"
+      ],
+      [
+       "Theft",
+       "5%",
+       "155,700",
+       "25",
+       "6,228"
+      ],
+      [
+       "Windscreen",
+       "5%",
+       "155,700",
+       "90",
+       "1,730"
+      ],
+      [
+       "Book",
+       "100%",
+       "3,114,000",
+       "865",
+       "3,600"
+      ]
+     ]
+    }
+   },
+   {
+    "bullets": [
+     "**Accidental damage:** repairs the policyholder's own car, whoever is at fault. Driven by labour, parts and paint.",
+     "**Third-party property damage:** other people's cars and property. Repair costs and hire cars.",
+     "**Third-party bodily injury:** injuries to other people. **Few, large and slow**: 50 claims at 15,570 each.",
+     "**Theft:** car values, area and security.",
+     "**Windscreen:** frequent and small, dearer when cameras behind the glass (ADAS) need recalibrating."
+    ]
+   },
+   {
+    "h": "Each cover has its own trend"
+   },
+   {
+    "chart": {
+     "id": "ep07-index",
+     "type": "line",
+     "title": "Loss cost per policy, index (start = 100)",
+     "labels": [
+      "Start",
+      "",
+      "",
+      "",
+      "Now"
+     ],
+     "series": [
+      {
+       "name": "Bodily injury",
+       "values": [
+        100,
+        101.9,
+        103.9,
+        105.9,
+        108.0
+       ],
+       "color": "coral"
+      },
+      {
+       "name": "Accid. damage",
+       "values": [
+        100,
+        101.7,
+        103.5,
+        105.3,
+        107.1
+       ],
+       "color": "navy"
+      },
+      {
+       "name": "Theft",
+       "values": [
+        100,
+        99.5,
+        98.9,
+        98.4,
+        97.9
+       ],
+       "color": "green"
+      }
+     ]
+    }
+   },
+   {
+    "p": "**Loss cost trend = (1 + frequency trend) × (1 + severity trend) − 1.** Trends **multiply**, they do not add."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  accidental damage",
+    "body": [
+     "Frequency +1%, severity +6%. 1.01 × 1.06 = 1.0706, so loss cost trend **+7.1%**. (Adding gives 7.0%: slightly wrong.)",
+     "Bodily injury: frequency 0%, severity +8%: 1.00 × 1.08 = **+8.0%**. Theft: 0.96 × 1.02 = 0.9792, **−2.1%**."
+    ]
+   }
+  ],
+  [
+   {
+    "table": {
+     "header": [
+      "Cover",
+      "Freq.",
+      "Sev.",
+      "Loss cost",
+      "Adds"
+     ],
+     "widths": [
+      0.32,
+      0.14,
+      0.14,
+      0.22,
+      0.18
+     ],
+     "rows": [
+      [
+       "Accid. damage",
+       "+1%",
+       "+6%",
+       "+7.1%",
+       "+2.8"
+      ],
+      [
+       "TP property",
+       "−2%",
+       "+4%",
+       "+1.9%",
+       "+0.5"
+      ],
+      [
+       "TP injury",
+       "0%",
+       "+8%",
+       "+8.0%",
+       "+2.0"
+      ],
+      [
+       "Theft",
+       "−4%",
+       "+2%",
+       "−2.1%",
+       "−0.1"
+      ],
+      [
+       "Windscreen",
+       "+3%",
+       "+5%",
+       "+8.2%",
+       "+0.4"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "A cover moves the book by its share"
+   },
+   {
+    "p": "What a cover **adds** to the book = its share of claims × its trend. Accidental damage: 40% × 7.1% = **2.8** points. Bodily injury: 25% × 8.0% = **2.0**. Theft falls but is only 5% of claims, so it takes just 0.1 off."
+   },
+   {
+    "p": "Add them up: 2.8 + 0.5 + 2.0 − 0.1 + 0.4 = **5.6**. The book's claims trend is **+5.6%**, and the two big covers carry most of it."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  bodily injury severity +10%",
+    "body": [
+     "Share of claims 25%, so book claims rise 25% × 10% = **2.5%**, not 10%. That is 77,850 on top of 778,500.",
+     "With premium unchanged: loss ratio 60.5% × 1.025 = **62.0%**.",
+     "The same 10% on accidental damage (40%) gives 4.0% more claims and 62.9%; on theft or windscreen (5%) only 0.5% and 60.8%."
+    ]
+   },
+   {
+    "h": "Telling pricing and reserving"
+   },
+   {
+    "p": "The cover trends go to two teams. **Pricing** sets next year's rates. **Reserving** estimates what recent months will finally cost. With no rate change, a 5.6% claims trend lifts the loss ratio: 60.5% × 1.056 = **63.9%**. A rate rise of about **5.6%** brings it back: 63.9% ÷ 1.056 = **60.5%**. The trend is what you tell pricing; the rate is their decision, and it takes a year to earn through (Episode 5)."
+   },
+   {
+    "p": "For reserving: if bodily-injury severity runs 8% higher, the ultimate loss ratio is 60.5% × 1.02 = **61.7%**; at 10%, **62.0%**."
+   },
+   {
+    "h": "What drives claims inflation"
+   },
+   {
+    "p": "**Claims inflation drivers** are separate causes, not a shopping-basket index: repair labour and parts, paint and materials, ADAS calibration, electric-vehicle repairs, used-car values (which set **total loss** payments), hire cars and injury awards. Each lands on certain covers."
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT",
+    "body": [
+     "**A jump is not always inflation.** More electric or prestige cars lift the average claim with no price rise: that is **mix**. Compare like with like (same vehicle type, same cover, this period against last). Flat means mix; up means inflation."
+    ]
+   }
+  ],
+  [
+   {
+    "h": "Large claims and weather"
+   },
+   {
+    "p": "A **large-loss watch-list** names every claim above a set size and follows it one by one, outside the trend. A **weather event** (hail, flood, storm) brings many claims in a few days: a spike, not a trend."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  severity jumped this quarter",
+    "body": [
+     "Average claim: **3,600 to 15,475** on 212 claims. Inflation, mix, or a large claim?",
+     "Take out the one 2,500,000 bodily-injury claim: 3,280,700 − 2,500,000 = 780,700, over 211 claims = **3,700**. 3,700 ÷ 3,600 = 1.028, so **+2.8%**: a modest steady drift.",
+     "Segment shares of claims were the same in both quarters, so mix is ruled out. **Right call:** list the large claim, price and reserve on the other 211."
+    ]
+   },
+   {
+    "chart": {
+     "id": "ep07-lr",
+     "type": "bar",
+     "title": "Loss ratio (%): once versus keeps lifting",
+     "labels": [
+      "Today",
+      "One 2.5m claim",
+      "10% BI trend"
+     ],
+     "values": [
+      60.5,
+      109.0,
+      62.0
+     ],
+     "colors": [
+      "grey",
+      "coral",
+      "gold"
+     ],
+     "texts": [
+      "60.5%",
+      "109.0%",
+      "62.0%"
+     ]
+    }
+   },
+   {
+    "p": "One claim: 2,500,000 ÷ 5,150,000 = **48.5 points**, so 60.5 + 48.5 = **109.0%**, once. A 10% bodily-injury severity trend adds only **1.5 points** (62.0%), but it **keeps** adding. The claim is about 32 times bigger; the trend is what repeats."
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT  one large claim is not a trend",
+    "body": [
+     "A large claim has its own handling (claims, reserving, reinsurance). Putting it in the trend makes a quarter look worse than the business, or hides a real drift behind one big number."
+    ]
+   },
+   {
+    "box": "key",
+    "title": "KEY IDEA  a spike in claims",
+    "body": [
+     "**Situation:** 41 claims on day 16, then 14, then 6, against 2 or 3 on a normal day; 125 in the month. **Right call:** a **weather event**: a cause, a quick fade, a return to normal. Tag the claims to the event, keep them out of the frequency trend, and tell reserving they are real and will be paid. If 6 a day stayed for months, that would be a trend."
+    ]
+   },
+   {
+    "h": "Working the claim"
+   },
+   {
+    "bullets": [
+     "**Cycle time:** days from report to closing. Longer means more hire-car days and cost. Compare like with like: a windscreen closes in days, injury in years. Speed must not be bought by skipping checks.",
+     "**Repair network:** garages that take claims at agreed prices and quality.",
+     "**Total loss:** repair would cost more than the car is worth, so the insurer pays its value.",
+     "**Recovery:** money won back from an at-fault insurer or from selling a written-off car."
+    ]
+   },
+   {
+    "p": "Claims initiatives are **levers owned by claims**. A repair network cutting accidental-damage severity 2% cuts book claims 40% × 2% = **0.8%**, and the loss ratio 60.5% × 0.992 = **60.0%**. Match each problem to a lever: long hire days to cycle time, dear paint to the network, not-our-fault to recovery, repair above value to the total-loss decision."
+   },
+   {
+    "box": "remember",
+    "body": [
+     "Look cover by cover, weigh by share, strip out large claims and weather, then tell pricing and reserving. A trend repeats; an event happens once."
+    ]
+   },
+   {
+    "box": "try",
+    "body": [
+     "Windscreen: frequency +3%, severity +5%, 5% of claims. What is its loss cost trend and what does it add to the book trend?"
+    ],
+    "answer": "1.03 × 1.05 = 1.0815, so **+8.2%** (rounded). It adds 5% × 8.2% = **0.4** points."
+   }
+  ]
+ ],
+ "key_terms": [
+  [
+   "Third-party bodily injury",
+   "the cover that pays for injuries the policyholder causes to other people: few claims, large and slow."
+  ],
+  [
+   "Total loss",
+   "a car written off because repair would cost more than it is worth; the insurer pays its value."
+  ],
+  [
+   "Cycle time",
+   "the days a claim takes from report to closing; longer means more hire-car days and cost."
+  ],
+  [
+   "Repair network",
+   "garages the insurer directs claims to at agreed prices and quality."
+  ],
+  [
+   "Large-loss watch-list",
+   "claims above a set size, followed one by one and kept out of the trend."
+  ],
+  [
+   "Weather event",
+   "hail, flood or a storm that brings many claims in a few days: a spike, not a trend."
+  ]
+ ],
+ "check": [
+  {
+   "q": "Accidental damage: frequency +1%, severity +6%. Loss cost trend?",
+   "options": [
+    "+7.1%",
+    "+7.0%",
+    "+6.0%"
+   ]
+  },
+  {
+   "q": "Average claim jumps 3,600 to 15,475, with one 2,500,000 claim in 212. First step?",
+   "options": [
+    "Call it inflation",
+    "Remove the large claim and re-average",
+    "Cut prices"
+   ]
+  },
+  {
+   "q": "Bodily injury is 25% of claims and its severity rises 10%. Book claims rise by?",
+   "options": [
+    "2.5%",
+    "10%",
+    "25%"
+   ]
+  }
+ ],
+ "answers": "1 a (1.01 × 1.06 = 1.0706: trends multiply), 2 b (780,700 ÷ 211 = 3,700, only +2.8%), 3 a (25% × 10% = 2.5%: a cover moves the book by its share).",
+ "formulas": [
+  [
+   "Severity (average claim)",
+   "claims paid ÷ number of claims",
+   "3,114,000 ÷ 865 = 3,600"
+  ],
+  [
+   "Loss cost trend",
+   "(1 + frequency trend) × (1 + severity trend) − 1",
+   "Accidental damage: 1.01 × 1.06 = 1.0706, +7.1%"
+  ],
+  [
+   "What a cover adds",
+   "share of claims × its loss cost trend",
+   "40% × 7.1% = 2.8; all five sum to 5.6"
+  ],
+  [
+   "Cover change to book claims",
+   "share of claims × cover's trend",
+   "Bodily injury 25% × 10% = 2.5%; loss ratio 60.5% → 62.0%"
+  ],
+  [
+   "Loss ratio, no rate",
+   "loss ratio × (1 + claims trend)",
+   "60.5% × 1.056 = 63.9%; a rate of about 5.6% restores 60.5%"
+  ],
+  [
+   "One large claim, in points",
+   "claim ÷ premium",
+   "2,500,000 ÷ 5,150,000 = 48.5 points: 109.0%, once"
+  ],
+  [
+   "Severity without large claims",
+   "(total − large) ÷ (count − large count)",
+   "(3,280,700 − 2,500,000) ÷ 211 = 3,700, +2.8%"
+  ],
+  [
+   "Claims lever",
+   "cover share × severity cut = cut in book claims",
+   "40% × 2% = 0.8%; loss ratio 60.5% → 60.0%"
+  ]
+ ]
+}

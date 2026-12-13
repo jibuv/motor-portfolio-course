@@ -1,0 +1,409 @@
+{
+ "episode": 8,
+ "title": "Market and competitors",
+ "station": "The Window",
+ "subtitle": "Know where you stand, know what a price cut costs, and follow a rival only when the volume truly pays",
+ "in_this_chapter": [
+  "Relative price and position",
+  "What matching a cut really costs",
+  "The cycle, and the limits of intelligence"
+ ],
+ "columns": [
+  [
+   {
+    "h": "The one-line idea"
+   },
+   {
+    "p": "The market's prices are a **signal**, never your own loss cost. Before following a rival, work out your **position**, the **margin a cut gives up** and the **sales it needs**. Most rival moves need watching, not matching."
+   },
+   {
+    "h": "Where we stand"
+   },
+   {
+    "p": "**Relative price** = our price ÷ the market's average for similar customers × 100. Above 100 we are dearer; below 100, cheaper. **Competitive position** is that picture across segments."
+   },
+   {
+    "table": {
+     "header": [
+      "Segment",
+      "Ours",
+      "Market",
+      "Rel."
+     ],
+     "widths": [
+      0.4,
+      0.19,
+      0.21,
+      0.2
+     ],
+     "rows": [
+      [
+       "Young drivers",
+       "1,200",
+       "1,150",
+       "104.3"
+      ],
+      [
+       "Mature drivers",
+       "450",
+       "465",
+       "96.8"
+      ],
+      [
+       "Families",
+       "550",
+       "540",
+       "101.9"
+      ],
+      [
+       "Prestige cars",
+       "1,000",
+       "1,050",
+       "95.2"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Young drivers: 1,200 ÷ 1,150 × 100 = **104.3**, so 4.3% above the market. Prestige: 1,000 ÷ 1,050 × 100 = **95.2**, 4.8% below."
+   },
+   {
+    "box": "key",
+    "title": "KEY IDEA  the cheapest segment",
+    "body": [
+     "**Situation:** prestige cars sit at 95.2, the cheapest of our segments against the market. **Right call:** check our own loss cost first. Their loss ratio is 54.0%, our lowest: cheap and still profitable (100 − 54.0 − 30 = **16** left of every 100). **Not** raise to the market at once (could lose good customers) and **not** cut further because the cheapest wins."
+    ]
+   },
+   {
+    "h": "Two shares, two questions"
+   },
+   {
+    "bullets": [
+     "**Market share:** our premium ÷ all premium in the market. 5,150,000 ÷ 515,000,000 = **1.0%**.",
+     "**Quote share:** the share of site searches in which we give a price. 60,000 ÷ 1,200,000 = **5.0%**."
+    ]
+   },
+   {
+    "h": "A market index"
+   },
+   {
+    "p": "A **market index** follows the market's average price, set to 100 in January. Published versions arrive late and average many customers, so they **confirm** a trend rather than warn of it. Simulated young-driver index: it peaks at 101.1 in April, is 100.6 in June and falls to **97.5** in August, about **3.1%** below June (97.5 ÷ 100.6)."
+   },
+   {
+    "chart": {
+     "id": "ep08-index",
+     "type": "line",
+     "title": "Market index, young drivers (Jan = 100)",
+     "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug"
+     ],
+     "series": [
+      {
+       "name": "Market",
+       "values": [
+        100,
+        100.4,
+        100.9,
+        101.1,
+        100.8,
+        100.6,
+        98.2,
+        97.5
+       ],
+       "color": "blue"
+      }
+     ]
+    }
+   }
+  ],
+  [
+   {
+    "h": "A rival moves"
+   },
+   {
+    "p": "One young driver, five prices on a comparison site. We charge 1,200 and rank **2nd** (Rival B 1,185 is cheaper). Rival A cuts 5%: 1,220 becomes 1,159, and we drop to **3rd**. Follow, partly follow, or hold?"
+   },
+   {
+    "h": "What matching costs"
+   },
+   {
+    "p": "Today a young-driver policy: price 1,200, loss cost 800, running costs 30% = 360. Margin = 1,200 − 800 − 360 = **40** (3.33% of the price). Claims do not fall when the price does."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  match the 5% cut",
+    "body": [
+     "Price 1,200 × 0.95 = **1,140**. Costs 30% × 1,140 = 342. Margin 1,140 − 800 − 342 = **−2**: every matched policy loses money.",
+     "**Margin given up** = cut × price × (1 − cost ratio) = 5% × 1,200 × 0.70 = 60 × 0.70 = **42**. Check: 40 − (−2) = 42, more than the whole margin.",
+     "Loss ratio 800 ÷ 1,140 = **70.2%**; combined ratio 70.2 + 30 = **100.2**. Any cut above about 4.8% (40 ÷ 840) wipes out the margin."
+    ]
+   },
+   {
+    "p": "**Half way, 2.5%:** price 1,170, costs 351, margin 1,170 − 800 − 351 = **19**; given up 21; loss ratio 68.4%, combined ratio 98.4."
+   },
+   {
+    "h": "Break-even volume"
+   },
+   {
+    "p": "**Break-even volume** is the sales a cut needs just to keep the same **total margin**. Total margin = sales × margin per policy. Holding, per 100 sales: 100 × 40 = **4,000**."
+   },
+   {
+    "p": "Half way: margin falls to 19, so 4,000 ÷ 19 = **210.5** sales are needed, **+110.5%** just to stand still."
+   },
+   {
+    "h": "What the cut would win"
+   },
+   {
+    "p": "**Predicted sales** = (new price ÷ old price) ^ elasticity, with elasticity −3 (Episode 4). Half way: 0.975 ^ −3 = **1.079**, so 107.9 sales, a gain of only **7.9%**, worth 107.9 × 19 = **2,050**. Match: 0.95 ^ −3 = 1.166, so 116.6 sales, but 116.6 × (−2) = **−233**."
+   },
+   {
+    "chart": {
+     "id": "ep08-breakeven",
+     "type": "bar",
+     "title": "Sales per 100 held: half-way cut",
+     "labels": [
+      "Hold",
+      "Predicted",
+      "Needed"
+     ],
+     "values": [
+      100,
+      107.9,
+      210.5
+     ],
+     "colors": [
+      "grey",
+      "gold",
+      "coral"
+     ],
+     "texts": [
+      "100",
+      "107.9",
+      "210.5"
+     ]
+    }
+   }
+  ],
+  [
+   {
+    "table": {
+     "header": [
+      "Cut",
+      "Price",
+      "Marg.",
+      "Sales",
+      "Total",
+      "Rank"
+     ],
+     "widths": [
+      0.14,
+      0.18,
+      0.14,
+      0.17,
+      0.2,
+      0.17
+     ],
+     "rows": [
+      [
+       "0%",
+       "1,200",
+       "40",
+       "100.0",
+       "4,000",
+       "3rd"
+      ],
+      [
+       "1.5%",
+       "1,182",
+       "27",
+       "104.6",
+       "2,824",
+       "2nd"
+      ],
+      [
+       "2.5%",
+       "1,170",
+       "19",
+       "107.9",
+       "2,050",
+       "2nd"
+      ],
+      [
+       "3.5%",
+       "1,158",
+       "11",
+       "111.3",
+       "1,224",
+       "1st"
+      ],
+      [
+       "5%",
+       "1,140",
+       "−2",
+       "116.6",
+       "−233",
+       "1st"
+      ]
+     ]
+    }
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT  rank is not profit",
+    "body": [
+     "At a 5% cut we rank **first** and sell 116.6 per 100, yet lose 2 on each policy. When the cut exceeds the margin, **no volume can pay for it**: there is no break-even volume at all."
+    ]
+   },
+   {
+    "box": "key",
+    "title": "KEY IDEA  follow, partly follow, or hold?",
+    "body": [
+     "**Situation:** Rival A cut 5%. **Right call: hold, and watch** rank, sales and the rival daily. Holding keeps 4,000 per 100 sales; half way earns 2,050; following loses 233. The extra volume never closes the gap. Ask whether the rival's 1,159 can pay for its claims, and decide again within weeks. Following every move starts a **race to the bottom**."
+    ]
+   },
+   {
+    "h": "The underwriting cycle"
+   },
+   {
+    "p": "The **underwriting cycle** is the long wave of market prices: years falling, then years rising. It is a way of thinking, not a prediction (the course's wave is an illustration, not real data)."
+   },
+   {
+    "bullets": [
+     "**Soft market:** prices falling as insurers chase growth; margins thin; rivals cutting. Following a cut costs most here.",
+     "**Hard market:** prices rising after losses; insurers retreat and turn risks away. More margin to spend, so a cut may buy profitable growth."
+    ]
+   },
+   {
+    "p": "Ask of every rival move: is this insurer **growing, or repairing**? A chaser may be pricing below its claims and will correct later, often sharply."
+   },
+   {
+    "h": "Intelligence and its limits"
+   },
+   {
+    "p": "Sources: site rank reports, our own test quotes, published indices, rivals' results. Each sees only part of the market: rank reports cover sampled profiles, test quotes a handful, indices arrive late, rival results come a year after. Combine them and say how sure each is."
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT  one firm limit",
+    "body": [
+     "**Never share or agree prices with a rival**, directly or through anyone else (a supplier, a trade body, a former colleague). Competition law forbids it. Watching prices rivals show to customers is public and fine."
+    ]
+   },
+   {
+    "box": "remember",
+    "body": [
+     "Know your position, know your margin, and follow only if the **predicted** sales gain beats the **break-even** gain."
+    ]
+   },
+   {
+    "box": "try",
+    "body": [
+     "Families: ours 550, market 540. Relative price? If we cut 2% (price 539) is it below the market?"
+    ],
+    "answer": "550 ÷ 540 × 100 = **101.9**. After a 2% cut, 550 × 0.98 = 539, which is **just below** 540 (relative price 99.8)."
+   }
+  ]
+ ],
+ "key_terms": [
+  [
+   "Relative price",
+   "our price as a share of the market's average for similar customers, × 100."
+  ],
+  [
+   "Competitive position",
+   "where our prices stand against the market, segment by segment."
+  ],
+  [
+   "Break-even volume",
+   "the sales a price cut needs just to keep the same total margin."
+  ],
+  [
+   "Underwriting cycle",
+   "the long wave of market prices: years falling, then years rising."
+  ],
+  [
+   "Soft market",
+   "prices falling as insurers chase growth; margins thin."
+  ],
+  [
+   "Hard market",
+   "prices rising after losses; insurers turn risks away."
+  ]
+ ],
+ "check": [
+  {
+   "q": "Mature drivers: ours 450, market 465. Relative price?",
+   "options": [
+    "96.8",
+    "103.3",
+    "93.5"
+   ]
+  },
+  {
+   "q": "A 5% cut on a price of 1,200 with costs at 30%. Margin given up per policy?",
+   "options": [
+    "60",
+    "42",
+    "18"
+   ]
+  },
+  {
+   "q": "A half-way cut needs +110.5% sales to break even; elasticity predicts +7.9%. Verdict?",
+   "options": [
+    "Follow",
+    "Do not follow: hold and watch",
+    "Cut by 10% instead"
+   ]
+  }
+ ],
+ "answers": "1 a (450 ÷ 465 × 100 = 96.8), 2 b (5% × 1,200 × 0.70 = 42; the 30% costs would have taken the rest), 3 b (predicted gain falls far short of the break-even gain).",
+ "formulas": [
+  [
+   "Relative price",
+   "our price ÷ market average × 100",
+   "Young: 1,200 ÷ 1,150 × 100 = 104.3"
+  ],
+  [
+   "Margin per policy",
+   "price − loss cost − running costs",
+   "1,200 − 800 − 360 = 40"
+  ],
+  [
+   "Margin given up",
+   "cut × price × (1 − cost ratio)",
+   "5% × 1,200 × 0.70 = 42"
+  ],
+  [
+   "Total margin",
+   "sales × margin per policy",
+   "Hold 100 × 40 = 4,000; half way 107.9 × 19 = 2,050"
+  ],
+  [
+   "Break-even sales",
+   "margin now ÷ margin after (gain = that − 1)",
+   "4,000 ÷ 19 = 210.5 sales per 100: +110.5%"
+  ],
+  [
+   "Predicted sales",
+   "(new price ÷ old price) ^ elasticity",
+   "0.975 ^ −3 = 1.079: +7.9%; follow only if this beats break-even"
+  ],
+  [
+   "Market share and quote share",
+   "our premium ÷ market premium; our quotes ÷ searches",
+   "5,150,000 ÷ 515,000,000 = 1.0%; 60,000 ÷ 1,200,000 = 5.0%"
+  ],
+  [
+   "Market index move",
+   "latest ÷ earlier − 1",
+   "97.5 ÷ 100.6: about −3.1% since June"
+  ]
+ ]
+}

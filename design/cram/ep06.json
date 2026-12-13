@@ -1,0 +1,450 @@
+{
+ "episode": 6,
+ "title": "Mix and segmentation",
+ "station": "The Mixing Room",
+ "subtitle": "The book is a blend: change the blend and the result moves, even when no segment does",
+ "in_this_chapter": [
+  "Mix moves the book on its own",
+  "Price, volume and mix add up exactly",
+  "Maps, thin cells and adverse selection"
+ ],
+ "columns": [
+  [
+   {
+    "h": "The one-line idea"
+   },
+   {
+    "p": "The book is a **blend** of segments. **Mix** is the shares of segments, channels or covers in the book. Change the shares and the book's results move, **even when no segment has changed at all**."
+   },
+   {
+    "h": "The book as a weighted average"
+   },
+   {
+    "p": "Picture four blocks. Each block's **width** is its share of premium; its **height** is its own loss ratio. The book's loss ratio is the average height, **weighted by width**. No segment has the book's figure itself."
+   },
+   {
+    "table": {
+     "header": [
+      "Segment",
+      "Share now",
+      "LR",
+      "Share after",
+      "LR"
+     ],
+     "widths": [
+      0.28,
+      0.2,
+      0.14,
+      0.24,
+      0.14
+     ],
+     "rows": [
+      [
+       "Young drivers",
+       "23.3%",
+       "66.7%",
+       "31.3%",
+       "66.7%"
+      ],
+      [
+       "Mature drivers",
+       "35.0%",
+       "56.9%",
+       "31.3%",
+       "56.9%"
+      ],
+      [
+       "Families",
+       "32.0%",
+       "61.8%",
+       "28.7%",
+       "61.8%"
+      ],
+      [
+       "Prestige cars",
+       "9.7%",
+       "54.0%",
+       "8.7%",
+       "54.0%"
+      ],
+      [
+       "Book",
+       "100%",
+       "60.5%",
+       "100%",
+       "61.1%"
+      ]
+     ]
+    }
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  young drivers grow 1,000 to 1,500",
+    "body": [
+     "Nothing else changes: no price, no claims cost per policy, no other segment. Premium goes from 5,150,000 to 5,750,000 (young drivers 1,200,000 to 1,800,000). Their share: 1,800,000 ÷ 5,750,000 = **31.3%**, up from 23.3%.",
+     "**Before:** 23.3% × 66.7 + 35.0% × 56.9 + 32.0% × 61.8 + 9.7% × 54.0 = **60.5%**.",
+     "**After:** 31.3% × 66.7 + 31.3% × 56.9 + 28.7% × 61.8 + 8.7% × 54.0 = **61.1%**.",
+     "Check with totals: 3,514,000 ÷ 5,750,000 = 61.1%. The book moved **0.6 points** and every block kept its height."
+    ]
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT",
+    "body": [
+     "**Do not read mix as deterioration.** If the book loss ratio rises while every segment's own loss ratio is unchanged, the whole rise is mix. Check each segment first, then blame none of them. Where the book is growing is a question about growth, not about claims."
+    ]
+   },
+   {
+    "h": "Sliding the mix"
+   },
+   {
+    "p": "A weighted average always lies **between its lowest and highest parts**. Young drivers have the highest loss ratio (66.7%), so more of them pulls the book up towards 66.7% but never past it. Each 100 young policies add 120,000 of premium and 80,000 of claims."
+   },
+   {
+    "chart": {
+     "id": "ep06-slide",
+     "type": "line",
+     "title": "Book loss ratio (%) by young-driver policies",
+     "labels": [
+      "500",
+      "1,000",
+      "1,500",
+      "2,000"
+     ],
+     "series": [
+      {
+       "name": "Book LR",
+       "values": [
+        59.6,
+        60.5,
+        61.1,
+        61.6
+       ],
+       "color": "young"
+      }
+     ]
+    }
+   },
+   {
+    "p": "At 500 young policies they hold 13.2% of premium and the book sits at 59.6%; at 2,000 they hold 37.8% and it is 61.6%. Average premium also drifts with mix: 568.75 at 500, **605.88** at 1,000, 668.42 at 2,000."
+   },
+   {
+    "h": "Average premium with no price change"
+   },
+   {
+    "p": "Average premium = total premium ÷ policies. After the shift: 5,750,000 ÷ 9,000 = **638.89**, against 605.88 before. 638.89 ÷ 605.88 = **1.05448**, so average premium is up **5.45%** with no price changed. The dearest segment simply weighs more. This is the mix step of Episode 5's price walk."
+   }
+  ],
+  [
+   {
+    "h": "Price, volume and mix"
+   },
+   {
+    "p": "**Price-volume-mix** splits a change into three parts that **add up exactly** to the total. Example: young drivers grow and an 8% rate is taken. Premium goes 5,150,000 to 6,210,000, a change of **1,060,000**."
+   },
+   {
+    "table": {
+     "header": [
+      "Part",
+      "How it is found",
+      "Amount"
+     ],
+     "widths": [
+      0.18,
+      0.56,
+      0.26
+     ],
+     "rows": [
+      [
+       "Volume",
+       "5,150,000 × 500 ÷ 8,500",
+       "302,941"
+      ],
+      [
+       "Mix",
+       "5,750,000 − 5,150,000 − 302,941",
+       "297,059"
+      ],
+      [
+       "Price",
+       "5,750,000 × 8%",
+       "460,000"
+      ],
+      [
+       "Total",
+       "302,941 + 297,059 + 460,000",
+       "1,060,000"
+      ]
+     ]
+    }
+   },
+   {
+    "bullets": [
+     "**Volume:** more policies at last year's blend and prices. Premium grows in proportion to the policy count (500 more on 8,500).",
+     "**Mix:** the new blend at last year's prices, less last year's premium, less volume. The rest of the growth comes from the extra policies being the dearest segment.",
+     "**Price:** the rate applied to the new book, 8% of 5,750,000."
+    ]
+   },
+   {
+    "h": "Volume is not profit"
+   },
+   {
+    "p": "Split the **underwriting result** the same way: 491,000 now, 511,000 after the shift. At the old blend each policy leaves 491,000 ÷ 8,500 = **57.76**, so 500 more would add 491,000 × 500 ÷ 8,500 = **28,882**. But the new policies are young drivers, each leaving 1,200 × 70% − 800 = **40**."
+   },
+   {
+    "chart": {
+     "id": "ep06-result",
+     "type": "waterfall",
+     "title": "Underwriting result: volume then mix",
+     "labels": [
+      "This year",
+      "Volume",
+      "Mix",
+      "After"
+     ],
+     "values": [
+      491000,
+      28882,
+      -8882,
+      511000
+     ],
+     "colors": [
+      "profit",
+      "blue",
+      "young",
+      "profit"
+     ],
+     "texts": [
+      "491,000",
+      "+28,882",
+      "−8,882",
+      "511,000"
+     ]
+    }
+   },
+   {
+    "p": "Mix takes back 8,882: 28,882 − 8,882 = **20,000**, exactly the change. Also 500 × 40 = 20,000. Policies grew 5.9%, premium 11.7%, result only **4.1%**."
+   },
+   {
+    "box": "key",
+    "title": "KEY IDEA  celebrate the growth?",
+    "body": [
+     "**Situation:** all the growth came from young drivers and sales want a party. **Right call:** ask why the result grew so much less than the book. Premium grew fastest because the new policies are the dearest and bring the most claims. **Not** stop selling to young drivers (each still leaves 40); **grow where each new policy adds margin.**"
+    ]
+   },
+   {
+    "h": "The profitability map"
+   },
+   {
+    "p": "A **profitability map** lays results out two ways at once, here segment by channel. Each cell is a loss ratio, with its expected claims in brackets. Cells add back to each segment, each channel and the book."
+   },
+   {
+    "table": {
+     "header": [
+      "Segment",
+      "Direct",
+      "Comp. sites"
+     ],
+     "widths": [
+      0.34,
+      0.33,
+      0.33
+     ],
+     "rows": [
+      [
+       "Young",
+       "56.7% (50)",
+       "70.0% (150)"
+      ],
+      [
+       "Mature",
+       "53.3% (192)",
+       "62.2% (128)"
+      ],
+      [
+       "Families",
+       "58.2% (140)",
+       "65.0% (160)"
+      ],
+      [
+       "Prestige",
+       "48.0% (18)",
+       "58.0% (27)"
+      ],
+      [
+       "Channel",
+       "54.9%",
+       "65.1%"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Channel check: direct 1,290,000 ÷ 2,350,000 = 54.9%; comparison sites 1,824,000 ÷ 2,800,000 = 65.1%; together 3,114,000 ÷ 5,150,000 = 60.5%. Comparison sites carry most young drivers, so part of their higher loss ratio is **mix, not the channel**."
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT",
+    "body": [
+     "**Thin cells.** Prestige cars direct look best at 48.0%, but on only **18 claims**. Under 30 claims a cell's loss ratio may be luck: one large claim moves it many points. Blend it with its segment or channel, or wait for data, before acting."
+    ]
+   }
+  ],
+  [
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  which cell to grow?",
+    "body": [
+     "Marketing can fund one push. The **hottest** cell is young drivers on comparison sites (70.0%): growing it adds claims faster than margin. The **coolest** is prestige direct (48.0%), but it is thin (18 claims).",
+     "**Right call:** mature drivers buying direct, **53.3% on 192 claims**: cool and credible. That is the **target segment**: a cell the book wants more of."
+    ]
+   },
+   {
+    "p": "A **growth strategy** says where the book will grow, how (price, channel, marketing) and what it will not chase. It follows the map: grow where margin is proven, reprice or hold where it is not."
+   },
+   {
+    "h": "Adverse selection"
+   },
+   {
+    "p": "**Adverse selection** is being cheapest exactly where the risk is worse. In the simulated example, a young-driver price cut at month 4 lifts their share of new business from **14% to 31%**, and the new arrivals claim **0.24** a policy early on against the segment's **0.20**. The cut drew in worse risks: volume up, margin down."
+   },
+   {
+    "chart": {
+     "id": "ep06-select",
+     "type": "bar",
+     "title": "Young drivers' share of new business (%)",
+     "labels": [
+      "Month 3",
+      "Month 4",
+      "Month 5",
+      "Month 6"
+     ],
+     "values": [
+      14,
+      22,
+      27,
+      31
+     ],
+     "colors": [
+      "grey",
+      "young",
+      "young",
+      "young"
+     ],
+     "texts": [
+      "14%",
+      "22%",
+      "27%",
+      "31%"
+     ]
+    }
+   },
+   {
+    "p": "Signs to watch: one profile's **share of new business jumps** after a price change; sales rise **only on comparison sites**; **early claims run above** the segment's. Mix in new business moves months before the loss ratio does, so it is a leading indicator. Early claims are few: check the gap is not noise first."
+   },
+   {
+    "box": "remember",
+    "body": [
+     "When a book figure moves, ask three things in order: did a segment change, did the **mix** change, did the **price** change? Growth is only good where each new policy adds margin, and a thin cell never justifies action alone."
+    ]
+   },
+   {
+    "box": "try",
+    "body": [
+     "Prestige cars grow from 500 to 1,000 policies, nothing else changing (premium 1,000 and claims 540 a policy). Will the book loss ratio rise or fall? New premium and claims?"
+    ],
+    "answer": "Prestige adds 500,000 premium and 270,000 claims: premium 5,650,000, claims 3,384,000. 3,384,000 ÷ 5,650,000 = 59.9%, so it **falls** from 60.5%, because prestige (54.0%) is the lowest block."
+   }
+  ]
+ ],
+ "key_terms": [
+  [
+   "Mix",
+   "the shares of segments, channels or covers in the book; it moves the book's result with no segment changing."
+  ],
+  [
+   "Price-volume-mix",
+   "splitting a change into price, volume and mix parts that add up exactly to the total."
+  ],
+  [
+   "Profitability map",
+   "results laid out two ways at once, such as segment by channel, to find hot and cool cells."
+  ],
+  [
+   "Adverse selection",
+   "being cheapest where the risk is worst, so the book wins the risks others price higher."
+  ],
+  [
+   "Target segment",
+   "a segment, or cell, the book wants more of: cool and credible."
+  ],
+  [
+   "Growth strategy",
+   "where the book will grow, how, and what it will not chase."
+  ]
+ ],
+ "check": [
+  {
+   "q": "Young drivers grow 1,000 to 1,500, nothing else changes. The book loss ratio?",
+   "options": [
+    "Stays at 60.5%",
+    "Rises to 61.1%",
+    "Rises to 66.7%"
+   ]
+  },
+  {
+   "q": "Volume part of the premium change: 5,150,000 × 500 ÷ 8,500 =",
+   "options": [
+    "302,941",
+    "297,059",
+    "460,000"
+   ]
+  },
+  {
+   "q": "A cell shows 48.0% on 18 expected claims. Best reading?",
+   "options": [
+    "Grow it now",
+    "Too thin: blend or wait",
+    "Cut its price"
+   ]
+  }
+ ],
+ "answers": "1 b (weights shift towards 66.7%: 3,514,000 ÷ 5,750,000 = 61.1%, never past 66.7%), 2 a (302,941; mix 297,059 and price 460,000 make up the rest), 3 b (under 30 claims the figure may be luck).",
+ "formulas": [
+  [
+   "Book loss ratio",
+   "sum of (share of premium × segment loss ratio), or claims ÷ premium",
+   "Before 60.5%; after 61.1% with no segment moved"
+  ],
+  [
+   "Average premium",
+   "total premium ÷ total policies",
+   "5,750,000 ÷ 9,000 = 638.89; factor 1.05448 (+5.45%)"
+  ],
+  [
+   "Volume (premium)",
+   "old premium × change in policies ÷ old policies",
+   "5,150,000 × 500 ÷ 8,500 = 302,941"
+  ],
+  [
+   "Mix (premium)",
+   "new premium at old prices − old premium − volume",
+   "5,750,000 − 5,150,000 − 302,941 = 297,059"
+  ],
+  [
+   "Price (premium)",
+   "rate × new premium",
+   "8% × 5,750,000 = 460,000; total 1,060,000 exactly"
+  ],
+  [
+   "Volume (result)",
+   "old result × change in policies ÷ old policies",
+   "491,000 × 500 ÷ 8,500 = 28,882; mix −8,882; total 20,000"
+  ],
+  [
+   "Credibility of a cell",
+   "act only on cells with enough claims (under 30 is thin)",
+   "Prestige direct: 48.0% on 18 claims, not trusted"
+  ]
+ ]
+}

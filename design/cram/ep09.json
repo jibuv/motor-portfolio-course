@@ -1,0 +1,380 @@
+{
+ "episode": 9,
+ "title": "Underwriting appetite, rules and fraud",
+ "station": "The Gate",
+ "subtitle": "Decline only where no fair price exists, watch every rule, and treat red flags as a reason to look closer",
+ "in_this_chapter": [
+  "Appetite and rules at the gate",
+  "Decline, load or excess: the right tool",
+  "Watching rules, and fraud red flags"
+ ],
+ "columns": [
+  [
+   {
+    "h": "The one-line idea"
+   },
+   {
+    "p": "Every quote passes a **gate** before it can become a policy. **Underwriting rules** decide who gets in and on what terms. A good rule is written down, measured, watched and reviewed; the right tool is a **decline** only where no fair price exists."
+   },
+   {
+    "h": "Appetite and rules"
+   },
+   {
+    "p": "**Underwriting appetite** is the book's written statement of which risks it **wants**, which it takes **only on terms**, and which it **will not take**. It is agreed with senior management and reviewed at least yearly."
+   },
+   {
+    "p": "An **underwriting rule** is a written test at quote, on the driver, the car or the history, with a set outcome: **accept, refer, load or decline**."
+   },
+   {
+    "bullets": [
+     "**Refer:** the quote goes to an underwriter, who decides by judgement.",
+     "**Load:** keep the customer and charge more. A **loading** is an extra charge for a risk feature the price does not fully reflect.",
+     "**Decline:** refuse to quote. Premium and claims both go.",
+     "**Excess change:** the customer pays the first part of every claim."
+    ]
+   },
+   {
+    "p": "A rule is only as good as its information. Where checks on claims history, licence and vehicle are available, use them at quote; where not, the rule relies on the customer's word and **leaks** more."
+   },
+   {
+    "h": "A new decline rule"
+   },
+   {
+    "p": "A proposed rule would decline **3%** of quotes. Their risks run at a **110%** loss ratio: every 100 of premium pays 110 in claims and 30 in costs, a loss of **40**. Apply it to the Tiny Book as if it had run all year."
+   },
+   {
+    "table": {
+     "header": [
+      "Segment",
+      "Pol.",
+      "Prem.",
+      "Claims",
+      "LR now"
+     ],
+     "widths": [
+      0.3,
+      0.12,
+      0.2,
+      0.2,
+      0.18
+     ],
+     "rows": [
+      [
+       "Young",
+       "30",
+       "36,000",
+       "39,600",
+       "65.3%"
+      ],
+      [
+       "Mature",
+       "120",
+       "54,000",
+       "59,400",
+       "55.2%"
+      ],
+      [
+       "Families",
+       "90",
+       "49,500",
+       "54,450",
+       "60.3%"
+      ],
+      [
+       "Prestige",
+       "15",
+       "15,000",
+       "16,500",
+       "52.3%"
+      ],
+      [
+       "Book",
+       "255",
+       "154,500",
+       "169,950",
+       "58.9%"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "The columns show what the rule **removes**; the last shows each segment's loss ratio after (was 66.7, 56.9, 61.8, 54.0). Declined claims are 110% of declined premium: 36,000 × 1.10 = 39,600."
+   }
+  ],
+  [
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  the book after the rule",
+    "body": [
+     "**Premium:** 5,150,000 − 154,500 = **4,995,500**. **Claims:** 3,114,000 − 169,950 = **2,944,050**.",
+     "**Loss ratio:** 2,944,050 ÷ 4,995,500 = **58.9%**, against 60.5%: 1.6 points better.",
+     "**Result:** costs 30% × 4,995,500 = 1,498,650; 4,995,500 − 1,498,650 − 2,944,050 = **552,800**, up from 491,000.",
+     "Check: the declined business made 154,500 − 46,350 − 169,950 = **−61,800**, and 491,000 + 61,800 = 552,800. Volume fell 3.0% (8,500 to 8,245); profit rose."
+    ]
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT  state the basis of the gain",
+    "body": [
+     "The 61,800 gain assumes costs **fall with premium**. If every cost stays at 1,545,000, the result is 4,995,500 − 1,545,000 − 2,944,050 = 506,450, a gain of only **15,450**. The truth lies between (commission falls, staff and systems do not). The 1.6-point loss-ratio gain holds either way."
+    ]
+   },
+   {
+    "chart": {
+     "id": "ep09-result",
+     "type": "hbar",
+     "title": "Underwriting result after the rule",
+     "labels": [
+      "Before the rule",
+      "Costs fall",
+      "Costs fixed"
+     ],
+     "values": [
+      491000,
+      552800,
+      506450
+     ],
+     "colors": [
+      "grey",
+      "profit",
+      "gold"
+     ],
+     "texts": [
+      "491,000",
+      "552,800",
+      "506,450"
+     ]
+    }
+   },
+   {
+    "h": "Conversion dips: the rule working"
+   },
+   {
+    "p": "On 70,000 quotes, 2,100 are declined. If they would have bought like everyone else, 3% of the 2,100 sales are lost: **63**, leaving **2,037**. Conversion 2,037 ÷ 70,000 = **2.9%**, not 3.0%. On the 67,900 quotes we still priced, 2,037 ÷ 67,900 = **3.0%**: nothing changed for them. Explain it in the MI before anyone tries to fix the price."
+   },
+   {
+    "h": "Three tools: decline, load or excess"
+   },
+   {
+    "p": "A loading prices the risk instead of refusing it. To break even where claims are 110 per 100 of price, claims may only be **70%** of the price (100 − 30 costs)."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  break-even loading",
+    "body": [
+     "**Loading** = loss ratio ÷ (100 − costs) − 1.",
+     "The 3% group: 110 ÷ 70 = 1.571, a loading of **57.1%**, and even then they only break even and most customers would leave.",
+     "A group at 77%: 77 ÷ 70 = 1.10, a loading of **10.0%**: a modest, fair price most would accept."
+    ]
+   },
+   {
+    "chart": {
+     "id": "ep09-loading",
+     "type": "bar",
+     "title": "Loading needed to break even (%)",
+     "labels": [
+      "Group at 110%",
+      "Group at 77%"
+     ],
+     "values": [
+      57.1,
+      10.0
+     ],
+     "colors": [
+      "coral",
+      "green"
+     ],
+     "texts": [
+      "57.1%",
+      "10.0%"
+     ]
+    }
+   }
+  ],
+  [
+   {
+    "box": "key",
+    "title": "KEY IDEA  decline, loading or excess?",
+    "body": [
+     "**Situation:** the 3% group runs at 110%. **Right call: decline.** No fair, sellable price exists (+57.1% only breaks even and drives customers away), and an **excess** cannot close a 40-point gap: it trims many small claims but barely touches large ones. Write down why, and review the rule every quarter.",
+     "**Matching:** +10% needed gives a **loading**; many small claims gives an **excess**; no fair price gives a **decline**."
+    ]
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT",
+    "body": [
+     "**Never decline a whole segment when a price change would do.** It throws away good customers and can treat groups unfairly. Rules written for last year's problem can quietly turn away good customers this year."
+    ]
+   },
+   {
+    "h": "Watching the rules"
+   },
+   {
+    "table": {
+     "header": [
+      "Measure",
+      "Working",
+      "Rate"
+     ],
+     "widths": [
+      0.3,
+      0.45,
+      0.25
+     ],
+     "rows": [
+      [
+       "Decline rate",
+       "2,100 ÷ 70,000",
+       "3.0%"
+      ],
+      [
+       "Referral rate",
+       "1,400 ÷ 70,000",
+       "2.0%"
+      ],
+      [
+       "Override rate",
+       "840 ÷ 1,400",
+       "60%"
+      ],
+      [
+       "Leakage",
+       "105 ÷ (2,100 + 105)",
+       "4.8%"
+      ]
+     ]
+    }
+   },
+   {
+    "bullets": [
+     "**Override:** an underwriter setting a rule's outcome aside. Healthy in small numbers. At 60% either the rule is too wide or the overrides too loose: **compare the loss ratio of overridden business with the rest.**",
+     "**Rule leakage:** business a rule should have stopped but did not, found later in claims checks. Each leaked policy carries the 110% loss ratio into the book.",
+     "Watch rates by rule, segment and channel. A sudden jump usually means a data feed or form changed, not the customers."
+    ]
+   },
+   {
+    "h": "Fraud at the gate"
+   },
+   {
+    "bullets": [
+     "**Misrepresentation:** a false or incomplete answer at quote (wrong address, undeclared main driver) that lowers the price.",
+     "**Application fraud:** deliberate deception to get cover, or far cheaper cover: false identity, borrowed licence, invented claims history.",
+     "**Ghost broking:** fraudsters posing as sellers of insurance, selling forged or quickly cancelled policies. Customers may drive uninsured.",
+     "**Staged claim:** a crash caused or invented on purpose. Flags: a claim soon after the start, several injury claims, linked people."
+    ]
+   },
+   {
+    "p": "Signs at the gate: many policies sharing one email, phone number or card; details changing soon after sale; cancellations within days."
+   },
+   {
+    "box": "remember",
+    "body": [
+     "**Red flags mean look closer, not proof.** Pass them to the counter-fraud team, keep honest customers moving, and never decline or accuse on a hunch. Your part: the right data at the gate, flags reaching specialists fast, findings coming back as rule changes."
+    ]
+   },
+   {
+    "box": "try",
+    "body": [
+     "A rule referred 1,400 quotes and underwriters accepted 700 of them. Override rate? Is that the same worry as 60%?"
+    ],
+    "answer": "700 ÷ 1,400 = **50%**. Still high: at half or more, review the rule and compare the loss ratio of the overridden business with the rest."
+   }
+  ]
+ ],
+ "key_terms": [
+  [
+   "Underwriting rule",
+   "a written test at quote with a set outcome: accept, refer, load or decline."
+  ],
+  [
+   "Loading",
+   "an extra charge for a risk feature the price does not fully reflect."
+  ],
+  [
+   "Override",
+   "an underwriter setting a rule's outcome aside."
+  ],
+  [
+   "Rule leakage",
+   "business a rule should have stopped but did not."
+  ],
+  [
+   "Misrepresentation",
+   "a false or incomplete answer at quote that lowers the price."
+  ],
+  [
+   "Ghost broking",
+   "fraudsters posing as sellers of insurance, selling forged or cancelled policies."
+  ]
+ ],
+ "check": [
+  {
+   "q": "Risks at a 110% loss ratio, costs 30%. Loading to break even?",
+   "options": [
+    "57.1%",
+    "40%",
+    "10%"
+   ]
+  },
+  {
+   "q": "Underwriters override 840 of 1,400 referrals. Best next step?",
+   "options": [
+    "Ban overrides",
+    "Review the rule and compare loss ratios",
+    "Leave it"
+   ]
+  },
+  {
+   "q": "After a decline rule, conversion on 70,000 quotes slips from 3.0% to 2.9%. Reading?",
+   "options": [
+    "A pricing problem",
+    "The rule working",
+    "A rating error"
+   ]
+  }
+ ],
+ "answers": "1 a (110 ÷ 70 = 1.571), 2 b (60% means a too-wide rule or loose overrides: compare the loss ratio of overridden business), 3 b (2,037 ÷ 67,900 = 3.0% on quotes still priced).",
+ "formulas": [
+  [
+   "Loss ratio after a rule",
+   "(claims − declined claims) ÷ (premium − declined premium)",
+   "2,944,050 ÷ 4,995,500 = 58.9% (was 60.5%)"
+  ],
+  [
+   "Result gained",
+   "what the declined business was losing",
+   "491,000 → 552,800 (+61,800); only +15,450 if costs stay fixed"
+  ],
+  [
+   "Break-even loading",
+   "loss ratio ÷ (100 − costs) − 1",
+   "110 ÷ 70 = 1.571, +57.1%; 77 ÷ 70 = 1.10, +10.0%"
+  ],
+  [
+   "Conversion after a rule",
+   "sales ÷ quotes, or sales ÷ quotes still priced",
+   "2,037 ÷ 70,000 = 2.9%; 2,037 ÷ 67,900 = 3.0%"
+  ],
+  [
+   "Decline, referral rates",
+   "declined ÷ quotes; referred ÷ quotes",
+   "2,100 ÷ 70,000 = 3.0%; 1,400 ÷ 70,000 = 2.0%"
+  ],
+  [
+   "Override rate",
+   "overridden ÷ referred",
+   "840 ÷ 1,400 = 60%: review the rule"
+  ],
+  [
+   "Rule leakage",
+   "leaked ÷ (stopped + leaked)",
+   "105 ÷ 2,205 = 4.8%"
+  ],
+  [
+   "Which tool?",
+   "decline where no fair price; load where one exists; excess for small claims",
+   "+57.1% needed: decline; +10%: load"
+  ]
+ ]
+}
