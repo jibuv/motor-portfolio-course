@@ -107,9 +107,9 @@ price-comparison sites) and a quote and renewal funnel are added in episode 4.
 | Situation | Result |
 |---|---|
 | Young drivers grow 50%, no rate change | premium 5,750,000; loss ratio 60.5% → **61.1%**; average premium 605.88 → 638.89 (+5.45%) with no rate taken |
-| Next year: +8% rate plus that mix shift | average premium **+13.88%** = (1.08 × 1.0545) − 1: rate 8% is not premium change |
+| Next year: +8% rate plus that mix shift | average premium **+13.88%** = (1.08 × 1.05448) − 1: rate 8% is not premium change |
 | +8% rate written evenly from 1 January on annual policies | earned rate change **+4% in year 1**, +8% in year 2 |
-| 10% claims inflation against 8% rate | loss ratio 60.5% → **64.0%** in year 1 (× 1.10 ÷ 1.04) → **67.7%** in year 2 with no further rate |
+| 10% claims inflation against 8% rate | loss ratio 60.5% → **64.0%** in year 1 (× 1.10 ÷ 1.04) → **67.8%** in year 2 with no further rate (60.5% × 1.10² ÷ 1.08) |
 | Volume funnel | conversion 2,100 ÷ 70,000 = **3.0%**; retention 6,800 ÷ 8,500 = **80%**; policies next year 8,900 (**+4.7%**); standing still needs 1,700 sales (2.4% conversion) |
 | Price sensitivity (illustrative elasticity −3) | price −5% → conversion 3.00% → **3.50%**; +5% → **2.59%** |
 | Customer value | margin 500 × (1 − 0.62 − 0.20) = 90 a year; value ≈ 90 ÷ (1 − 0.80) − 80 acquisition = **370**; at 85% retention **520** |
@@ -174,7 +174,8 @@ quiz focus · traps · terms introduced.
 **Purpose.** Understand what a motor portfolio manager owns, decides and does.
 
 **Topics.**
-- Ownership of the book's results: profit, growth, customer outcomes, risk within appetite.
+- Ownership of the book's results: profit, growth, fair treatment of customers, risk within
+  appetite.
 - The levers the manager controls or influences: price (through the pricing team), underwriting
   rules, product features, discounts and add-ons, distribution and marketing, claims initiatives
   (with claims), reinsurance (with reinsurance).
@@ -184,7 +185,7 @@ quiz focus · traps · terms introduced.
 - What "good" looks like: profitable, growing where intended, fair to customers, no surprises.
 
 **The numbers.** The Tiny Book at a glance: four segments, 8,500 policies, 5.15m premium, loss
-ratio 60.5%; expenses and commission take another 30% of premium, leaving 9.5 of every 100 (the
+ratio 60.5%; running costs take another 30% of premium, leaving 9.5 of every 100 (the
 ratio that measures this is named in episode 2); which segment earns most and which is closest to
 loss-making.
 
@@ -210,7 +211,8 @@ rhythm, appetite.
   force, PIF) and vehicle-years.
 - Incurred claims = paid + case reserves + IBNR (from reserving); attritional, large and
   catastrophe claims; claims handling costs.
-- Loss ratio, expense ratio, commission ratio, combined ratio; underwriting result; the role of
+- Loss ratio, expense ratio, commission (what distributors are paid) and the commission ratio,
+  combined ratio; underwriting result; the role of
   investment income and reinsurance.
 - **Accident-year versus calendar-year** views; prior-year development and why calendar-year
   results can surprise.
@@ -235,8 +237,8 @@ versus net.
 underwriting improvement; ratios on different bases in one table.
 
 **Terms.** Gross written premium, earned premium, unearned premium, policies in force,
-vehicle-year, attritional claims, large claims, catastrophe claims, expense ratio, commission
-ratio, combined ratio, underwriting result, accident-year view, calendar-year view, prior-year
+vehicle-year, attritional claims, large claims, catastrophe claims, expense ratio, commission,
+commission ratio, combined ratio, underwriting result, accident-year view, calendar-year view, prior-year
 development, gross, net, mix.
 
 ### Episode 3. Management information and dashboards (The Control Room)
@@ -319,7 +321,7 @@ seasonality.
 
 **The numbers.** +8% rate with the mix shift gives +13.88% average premium; +8% written evenly
 earns 4% in year 1 and 8% in year 2; with 10% claims inflation the loss ratio goes 60.5% → 64.0%
-→ 67.7%; holding the loss ratio needs +10%, so 8% leaves a 1.85% gap.
+→ 67.8%; holding the loss ratio needs +10%, so 8% leaves a 1.85% gap.
 
 **Python.** Price-walk decomposition; earned-rate calculator; rate-adequacy chart.
 
@@ -453,8 +455,7 @@ decline rule, a loading, or an excess change?"
 **Traps.** Rules that drift out of date; rules that create unfair outcomes; declining whole
 segments when a price change would do.
 
-**Terms.** Underwriting appetite, underwriting rule, decline, referral, loading, excess,
-misrepresentation, application fraud, ghost broking, staged claim, override, rule leakage.
+**Terms.** Underwriting appetite, underwriting rule, loading, misrepresentation, application fraud, ghost broking, staged claim, override, rule leakage.
 
 ### Episode 10. Distribution and partners (The Partners' Room)
 
@@ -481,8 +482,9 @@ a partner's business breaks even.
 **Traps.** Judging partners on volume alone; profit-share terms that reward the wrong behaviour;
 weak oversight of delegated authority.
 
-**Terms.** Acquisition cost, commission, broker, affinity scheme, partnership, embedded insurance,
-delegated authority, profit share, partner scorecard (channel was met in episode 1).
+**Terms.** Acquisition cost, broker, affinity scheme, partnership, embedded insurance,
+delegated authority, profit share, partner scorecard (channel was met in episode 1, commission in
+episode 2).
 
 ### Episode 11. Taking action and testing it (The Lever Room)
 
@@ -490,7 +492,7 @@ delegated authority, profit share, partner scorecard (channel was met in episode
 
 **Topics.**
 - The action cycle: diagnose → options → expected impact → decision → implementation → measurement.
-- Lever menu: base rate, relativities by segment, underwriting rules, discounts, add-on prices,
+- Lever menu: base rate, relativities by segment, underwriting rules, discounts, prices of optional extra covers,
   excess structures, marketing, channel terms, claims initiatives.
 - Estimating impact: premium, volume (elasticity), mix, loss ratio; second-order effects.
 - Working with pricing to implement a change; change control and testing in the rating engine.
@@ -736,15 +738,15 @@ plan-to-actual waterfall (12).
 | Episode | Terms introduced |
 |---|---|
 | 1 | portfolio manager, book, segment, channel, levers, trading, stakeholders, business rhythm, appetite |
-| 2 | gross written premium, earned premium, unearned premium, policies in force, vehicle-year, attritional claims, large claims, catastrophe claims, expense ratio, commission ratio, combined ratio, underwriting result, accident-year view, calendar-year view, prior-year development, gross, net, mix |
+| 2 | gross written premium, earned premium, unearned premium, policies in force, vehicle-year, attritional claims, large claims, catastrophe claims, expense ratio, commission, commission ratio, combined ratio, underwriting result, accident-year view, calendar-year view, prior-year development, gross, net, mix |
 | 3 | MI pack, dashboard, cut, leading indicator, lagging indicator, trigger, tolerance, RAG status, control chart, control limit, reconciliation |
 | 4 | quote, conversion rate, sales, decline, referral, renewal invitation, retention rate, lapse rate, mid-term cancellation, price-comparison site, aggregator, rank position, elasticity, seasonality |
 | 5 | rate change, premium change, like-for-like, price walk, risk change, written rate, earned rate, earning-through, rate adequacy, margin squeeze, renewal price change |
 | 6 | price-volume-mix, profitability map, adverse selection, target segment, growth strategy |
 | 7 | accidental damage, third-party property damage, third-party bodily injury, theft, windscreen, ADAS, total loss, cycle time, repair network, recovery, large-loss watch-list, weather event |
 | 8 | market index, competitive position, relative price, market share, quote share, underwriting cycle, soft market, hard market, break-even volume |
-| 9 | underwriting appetite, underwriting rule, loading, excess, misrepresentation, application fraud, ghost broking, staged claim, override, rule leakage |
-| 10 | acquisition cost, commission, broker, affinity scheme, partnership, embedded insurance, delegated authority, profit share, partner scorecard |
+| 9 | underwriting appetite, underwriting rule, loading, misrepresentation, application fraud, ghost broking, staged claim, override, rule leakage |
+| 10 | acquisition cost, broker, affinity scheme, partnership, embedded insurance, delegated authority, profit share, partner scorecard |
 | 11 | action plan, impact assessment, second-order effect, change control, rating engine, control group, price test, A/B test, roll-back |
 | 12 | business plan, budget, assumption, forecast, reforecast, variance, volume variance, price variance, mix variance, claims variance, scenario, sensitivity, waterfall chart |
 | 13 | customer lifetime value, cohort, tenure, add-on, ancillary income, fair value, renewal discount |
@@ -754,7 +756,7 @@ plan-to-actual waterfall (12).
 
 Assumed from the sister courses (not re-taught): loss cost, frequency, severity, relativity,
 GLM, rating factor, base rate, credibility, loss ratio, ultimate loss ratio, IBNR, case reserve,
-development, actual versus expected, earned/written basics, claims inflation (loss-cost trend).
+development, actual versus expected, earned/written basics, claims inflation (loss-cost trend), excess (deductible).
 
 ---
 
@@ -784,7 +786,9 @@ development, actual versus expected, earned/written basics, claims inflation (lo
 and mix (in one line) in episode 2, because the Tiny Book and the MI cuts use them from the
 start; episode 1 no longer names the combined ratio before episode 2; episode 3 no longer uses
 "conversion" before episode 4; claims inflation is assumed from the pricing course; sales,
-growth strategy and assumption added to the spine.
+growth strategy and assumption added to the spine; commission introduced in episode 2;
+excess assumed from the pricing course; episode 1 says "fair treatment of customers" and
+episode 11 "optional extra covers" so customer outcomes (15) and add-on (13) are not used early.
 
 ---
 
@@ -792,5 +796,11 @@ growth strategy and assumption added to the spine.
 
 All Tiny Book figures were produced by one script (`tiny_book.py`, standard-library Python) and
 reconcile: segment premiums and claims sum to the book totals (5,150,000 and 3,114,000); the
-price walk multiplies exactly (1.08 × 1.0545 = 1.1388); the variance example's underwriting
+price walk multiplies exactly (1.08 × 1.05448 = 1.13884); the variance example's underwriting
 results follow from premium × (1 − loss ratio − 30%).
+
+**Rounding corrections (2026-12-13, from the course bible's rounding rule).** Figures shown
+together are computed from the rounded numbers shown beside them: the mix factor is shown to five
+decimals (1.05448) so that 1.08 × 1.05448 = 1.13884 gives exactly +13.88%; the year-2 loss ratio is
+60.5% × 1.10² ÷ 1.08 = **67.8%** (the first draft's 67.7% came from the unrounded 60.47%).
+Generated by `tools/bible/` and checked by `tests/unit/tools/bible/test_tiny_book.py`.

@@ -4,7 +4,7 @@ and src/content/bible/figures.js (one named export, `bibleFigures`, that scenes 
 The rule: no figure is typed by hand into a scene, caption, question or More info text.
 Every number comes from a script here, so it is computed once, checked by tests, and the
 same everywhere. Put your running example's model in its own module (e.g. example.py) and
-compute figures from it.
+compute figures from it. Here: tiny_book_model.py and tiny_book_scenarios.py.
 
 Optional per-episode plug-ins: figures_ep01.py ... figures_ep30.py, each with
 `extra() -> dict`, merged into that episode's figures. A failing plug-in is reported and
@@ -22,21 +22,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 JSON_OUT = os.path.join(ROOT, "design", "bible-figures.json")
 JS_OUT = os.path.join(ROOT, "src", "content", "bible", "figures.js")
-AS_OF = "YYYY-MM"  # the date real-world figures are true as of; shown on screen as "Illustration, as of ..."
+AS_OF = "2026-12"  # the date real-world figures are true as of; shown on screen as "Illustration, as of ..."
 sys.path.insert(0, HERE)
 
 
-def example_figures():
-    """A worked example: replace with your running example's real calculations."""
-    sides = [2, 3, 4]
-    return {"squares": [{"side": s, "area": s * s} for s in sides], "total_area": sum(s * s for s in sides)}
-
-
 def gather():
-    return {
-        "as_of": AS_OF,
-        "example": example_figures(),
-    }
+    """The course bible: the Tiny Book (tiny_book_model.py) and its scenarios."""
+    from tiny_book_model import tiny_book
+    from tiny_book_scenarios import scenarios
+    return {"as_of": AS_OF, "tiny_book": tiny_book(), "scenarios": scenarios()}
 
 
 def plugins(figures):

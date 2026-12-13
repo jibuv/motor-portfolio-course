@@ -50,18 +50,18 @@ schemas,content}`, `tests/` mirroring `src/`, `tools/{bible,checks,probes}`, `de
         numbers so **combined ratio** is named in Ep 2; reword **conversion** in Ep 3.
   - [x] Spine gaps: add sales (4), growth strategy (6), assumption (12).
   - [x] Section 16 open questions marked as answered.
-- [ ] Owner approves the revised syllabus (checkpoint).
+- [x] Owner approves the revised syllabus (checkpoint).
 
 ### 2. Course bible
-- [ ] Move `tiny_book.py` into `tools/bible/` as modules (book model, scenarios), each <200 lines.
-- [ ] Wire it into `make_figures.py`; generate `bible-figures.json` and `figures.js`.
-- [ ] Reconcile tests (`tests/unit/tools/bible/`): segment sums equal book totals, price walk
+- [x] Move `tiny_book.py` into `tools/bible/` as modules (book model, scenarios), each <200 lines.
+- [x] Wire it into `make_figures.py`; generate `bible-figures.json` and `figures.js`.
+- [x] Reconcile tests (`tests/unit/tools/bible/`): segment sums equal book totals, price walk
       multiplies exactly, rounding rule (figures shown are computed from the rounded numbers beside them),
       scenes say which book (before or after the mix shift) they use.
-- [ ] Fill `tools/checks/spine.py` from the revised spine; write the spine table into the bible.
-- [ ] Dated market data file for the syllabus's real-world examples (each fact with source URL
-      and date read; nothing invented; anything unverifiable is dropped).
-- [ ] Bible document: story and map (16 stations), running example, plants and payoffs.
+- [x] Fill `tools/checks/spine.py` from the revised spine; write the spine table into the bible.
+- [ ] Dated real-world data (`design/real-world-data.md`): moved to each episode that uses it
+      (Eps 5, 7, 8, 13, 15, 16), so sources are found when the scene that needs them is designed.
+- [x] Bible document: story and map (16 stations), running example, plants and payoffs.
 
 ### 3. Look and feel
 - [ ] Visual design plan: a colour world for each of the 16 episodes, the trading-floor calendar map, motion rules.
@@ -87,6 +87,12 @@ cheat sheet → register → tests, term check, build, page screenshots → stat
 
 ### 7. Release
 - [ ] Page-by-page review of the whole course; full checks; `CHANGELOG.md`; `LEARNINGS.md`.
+
+## Discovered Tasks
+- [x] Term check found 6 more early terms in the syllabus (commission, customer outcomes, excess,
+      add-on): reworded or moved; checker now reports 0 early terms on all 16 episodes.
+- [x] Rounding rule corrections: year-2 loss ratio 67.8% (not 67.7%); mix factor shown as 1.05448.
+- [x] Kit's term-order test pointed at real spine terms.
 
 ## Notes & Risks
 - **Market facts must be verified:** nothing real-world goes on screen without a dated source;

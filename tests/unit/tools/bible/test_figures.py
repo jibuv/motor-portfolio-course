@@ -1,6 +1,5 @@
-"""Reconcile tests: every figure must agree with the numbers shown beside it.
-Add one test per figure family you compute (e.g. a probability list sums to 1,
-a total equals the sum of its parts as shown, rounded)."""
+"""The generator gathers the whole bible and it serialises cleanly."""
+import json
 import os
 import sys
 import unittest
@@ -10,9 +9,10 @@ import make_figures  # noqa: E402
 
 
 class TestFigures(unittest.TestCase):
-    def test_example_total_is_the_sum_of_the_areas_shown(self):
-        figures = make_figures.example_figures()
-        self.assertEqual(figures["total_area"], sum(row["area"] for row in figures["squares"]))
+    def test_bible_has_the_tiny_book_and_its_scenarios(self):
+        figures = make_figures.gather()
+        self.assertEqual(set(figures), {"as_of", "tiny_book", "scenarios"})
+        json.dumps(figures)  # must not raise
 
 
 if __name__ == "__main__":
