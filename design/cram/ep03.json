@@ -1,0 +1,443 @@
+{
+ "episode": 3,
+ "title": "Management information and dashboards",
+ "station": "The Control Room",
+ "subtitle": "What the monthly numbers say, what is only noise, and why you reconcile before you act",
+ "in_this_chapter": [
+  "The MI pack, cuts and one source of truth",
+  "Tolerances, RAG and leading versus lagging",
+  "Signal or noise, and reconcile first"
+ ],
+ "columns": [
+  [
+   {
+    "h": "The one-line idea"
+   },
+   {
+    "p": "**MI** (management information) is the agreed monthly set of tables and charts everyone who runs the book reads. Your job is to turn it into decisions in this order: **data first, then noise, then cause**. A number that does not reconcile, or that is inside normal wobble, is not yet a reason to act."
+   },
+   {
+    "h": "The MI pack"
+   },
+   {
+    "p": "The **MI pack** has the same layout every month, so a change jumps out at once. It goes to the portfolio manager, pricing, finance, claims and senior management, so its figures must mean the same to all of them."
+   },
+   {
+    "bullets": [
+     "**One source of truth**: every figure from one agreed dataset, every definition written down. In a new book's first year, written premium was 5,150,000 and earned premium 2,575,000. Both are correct, so write down which premium, counted on which date, with which claims beside it.",
+     "A **cut** slices the book one way: by segment, channel, cover, region, new or renewal, accident period. Cuts nest (the book, then segment, then channel) and must **add back up to the total**, or something is missing."
+    ]
+   },
+   {
+    "box": "key",
+    "body": [
+     "Most MI arguments are about **definitions**, not the business. Settle the definition once, in writing, before arguing about the number."
+    ]
+   },
+   {
+    "h": "The dashboard"
+   },
+   {
+    "p": "A **dashboard** puts the few key numbers on one screen, each against what was expected, with a lamp for how far off it is. February in the Tiny Book (PIF = policies in force, YTD = year to date):"
+   },
+   {
+    "table": {
+     "header": [
+      "Tile",
+      "Actual",
+      "Plan",
+      "Gap",
+      "RAG"
+     ],
+     "widths": [
+      0.3,
+      0.16,
+      0.16,
+      0.19,
+      0.19
+     ],
+     "rows": [
+      [
+       "Written prem.",
+       "416,000",
+       "440,000",
+       "−5.5%",
+       "Amber"
+      ],
+      [
+       "PIF",
+       "8,500",
+       "8,500",
+       "0.0%",
+       "Green"
+      ],
+      [
+       "New policies",
+       "172",
+       "175",
+       "−1.7%",
+       "Green"
+      ],
+      [
+       "Young cl.",
+       "25",
+       "16.67",
+       "+2.04 sd",
+       "Amber"
+      ],
+      [
+       "Prestige cl.",
+       "4",
+       "3.75",
+       "+0.13 sd",
+       "Green"
+      ],
+      [
+       "LR, YTD",
+       "61.0%",
+       "60.5%",
+       "+0.5 pts",
+       "Green"
+      ]
+     ]
+    }
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  a tolerance and a RAG",
+    "body": [
+     "Premium: 416,000 ÷ 440,000 − 1 = **−5.5%**.",
+     "A **tolerance** is the band inside which a number is left alone: ±3% for premium. Beyond a wider limit, 6%, it is red.",
+     "−5.5% is outside ±3% but inside ±6%, so **amber**. The loss ratio, +0.5 points from plan, is inside its ±2-point tolerance (red at 4): green."
+    ]
+   },
+   {
+    "p": "**RAG status** (red, amber, green) says how far a number sits outside tolerance. A **trigger** is a threshold agreed in advance: crossing it obliges a named person to investigate and report. Setting tolerances beforehand stops two mistakes: chasing every wobble, and explaining away a real problem afterwards. A noisy number gets a wider band."
+   },
+   {
+    "box": "remember",
+    "body": [
+     "Two ambers out of six. A pack of sixty numbers with no triggers gets read and ignored. Keep the few that matter, each with a trigger and an owner."
+    ]
+   },
+   {
+    "h": "Leading and lagging"
+   },
+   {
+    "p": "A **leading indicator** moves early: who is buying this week, in which segment, at what price. A **lagging indicator** confirms later: a loss ratio settles only as claims arrive and are paid, months or years after the sale."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  the first warning",
+    "body": [
+     "A rival has raised young-driver prices, so riskier customers may start choosing your book. Which warns you first?",
+     "**New policies by segment**: a shift towards young drivers shows this week. The quarter's loss ratio and claims paid so far both lag: their claims reach the numbers months later, when the price is long set."
+    ]
+   },
+   {
+    "box": "key",
+    "body": [
+     "Watch both. Leading indicators let you act early; lagging indicators prove what really happened. A dashboard with only one kind is half blind. New business by segment goes on the daily or weekly view; the loss ratio, monthly."
+    ]
+   }
+  ],
+  [
+   {
+    "h": "Signal or noise"
+   },
+   {
+    "p": "Claim counts bounce about even when nothing changes underneath. They follow a **Poisson** pattern, so the typical wobble, the **standard deviation** (sd), is the **square root of the expected count**."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  young drivers, step by step",
+    "body": [
+     "Expected claims a month = 1,000 ÷ 12 = 83.33 policies × 0.20 = **16.67**.",
+     "sd = √16.67 = **4.08** claims a month.",
+     "2 sd = 2 × 4.08 = 8.16, so the 2 sd limits are 16.67 ± 8.16 = **8.51 to 24.83**. 3 sd = 12.24: **4.43 to 28.91**.",
+     "February: 25 claims. Distance = (25 − 16.67) ÷ 4.08 = **2.04 sd**: just past the 2 sd limit."
+    ]
+   },
+   {
+    "chart": {
+     "id": "ep03-control",
+     "type": "line",
+     "title": "Young-driver claims a month (simulated)",
+     "labels": [
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec",
+      "Jan"
+     ],
+     "series": [
+      {
+       "name": "Claims",
+       "values": [
+        17,
+        14,
+        20,
+        15,
+        18,
+        13,
+        16,
+        22,
+        15,
+        19,
+        12,
+        17
+       ],
+       "color": "navy"
+      },
+      {
+       "name": "Expected 16.67",
+       "values": [
+        16.67,
+        16.67,
+        16.67,
+        16.67,
+        16.67,
+        16.67,
+        16.67,
+        16.67,
+        16.67,
+        16.67,
+        16.67,
+        16.67
+       ],
+       "color": "grey"
+      },
+      {
+       "name": "+2 sd 24.83",
+       "values": [
+        24.83,
+        24.83,
+        24.83,
+        24.83,
+        24.83,
+        24.83,
+        24.83,
+        24.83,
+        24.83,
+        24.83,
+        24.83,
+        24.83
+       ],
+       "color": "coral"
+      },
+      {
+       "name": "-2 sd 8.51",
+       "values": [
+        8.51,
+        8.51,
+        8.51,
+        8.51,
+        8.51,
+        8.51,
+        8.51,
+        8.51,
+        8.51,
+        8.51,
+        8.51,
+        8.51
+       ],
+       "color": "gold"
+      }
+     ]
+    }
+   },
+   {
+    "p": "A **control chart** sets a series against its expected value with ±2 and ±3 sd **control limits**. Months inside the band are noise; the simulated twelve months above average 16.5 and never sit exactly on the expected line. About 95% of noisy months fall inside 2 sd and almost all inside 3, so a point beyond 3 sd is treated as a real signal."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  act, watch or ignore?",
+    "body": [
+     "25 claims is 2.04 sd above expected: past 2 sd, inside 3. The right call is **watch, and check the data**.",
+     "Noise alone gives a month this high about **1 in 30** (3.4%). Over a year the chance of at least one such month is 1 − (1 − 0.034)¹² ≈ **34%**, and a dozen tiles make it likelier still.",
+     "Check the claims data is right, look at which claims they were, and wait for March. In the simulation March brings 17 claims (0.08 sd): February was noise."
+    ]
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT",
+    "body": [
+     "**Acting on one point past 2 sd is a mistake, and so is ignoring it.** It is a warning, not proof. Act on a point beyond 3 sd, or on repeated points beyond 2 sd."
+    ]
+   },
+   {
+    "h": "Small segments are noisier"
+   },
+   {
+    "chart": {
+     "id": "ep03-sd",
+     "type": "hbar",
+     "title": "Distance from expected (sd)",
+     "labels": [
+      "Young: 25 vs 16.67",
+      "Prestige: 8 vs 3.75"
+     ],
+     "values": [
+      2.04,
+      2.19
+     ],
+     "colors": [
+      "young",
+      "prestige"
+     ],
+     "texts": [
+      "2.04",
+      "2.19"
+     ]
+    }
+   },
+   {
+    "p": "Prestige cars: 500 ÷ 12 = 41.67 policies × 0.09 = **3.75** claims a month; sd = √3.75 = **1.94**. A month of 8 is 2.13 times the expected count, yet (8 − 3.75) ÷ 1.94 = **2.19 sd**. In a small segment percentages swing wildly: judge them in standard deviations, or add months together before reading them. (Prestige in February, with 4 claims, is only 0.13 sd.)"
+   },
+   {
+    "h": "Reconcile first"
+   },
+   {
+    "p": "**Reconciliation** checks the MI against another source, usually the finance ledger. In January both say 436,000, so the MI can be trusted."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  premium short of plan",
+    "body": [
+     "February's MI shows premium 5.5% short of plan: amber. The finance ledger says 429,000, the MI 416,000. What first?",
+     "**Reconcile MI with finance.** The gap is 429,000 − 416,000 = **13,000** of policies sold but loaded after the MI ran.",
+     "Restated: 429,000 ÷ 440,000 − 1 = **−2.5%**, inside ±3%. The tile turns green; a price cut made on the amber tile would have answered a problem that did not exist."
+    ]
+   },
+   {
+    "bullets": [
+     "**Late data**: sold at the month end, loaded days later.",
+     "**A different definition**: premium counted at start date in one source, sale date in the other.",
+     "**A restated period**: last month corrected after the pack went out."
+    ]
+   },
+   {
+    "box": "key",
+    "body": [
+     "A trigger is a reason to look, not an answer. Check the **data** first, then whether the move is beyond **noise**, then find the **cause** and act. Lowering the plan to match hides the question."
+    ]
+   },
+   {
+    "box": "try",
+    "body": [
+     "Prestige expects 3.75 claims a month, sd 1.94. A month brings 6 claims. How many sd above expected, and is it past the 2 sd limit?"
+    ],
+    "answer": "(6 − 3.75) ÷ 1.94 = 2.25 ÷ 1.94 = **1.16 sd**: inside the 2 sd limit (7.63), so noise."
+   },
+   {
+    "box": "try",
+    "body": [
+     "A dashboard shows premium 416,000 against a plan of 440,000 and an amber lamp. Before any price move, what do you do and what might you find?"
+    ],
+    "answer": "**Reconcile** with finance first. Here finance has 429,000, so the true gap is −2.5%, inside tolerance: late data, not customers."
+   }
+  ]
+ ],
+ "key_terms": [
+  [
+   "MI pack",
+   "the agreed monthly tables and charts of management information."
+  ],
+  [
+   "Dashboard",
+   "the few key numbers on one screen, each against what was expected."
+  ],
+  [
+   "Tolerance",
+   "the band inside which a number is left alone."
+  ],
+  [
+   "RAG status",
+   "red, amber or green: how far a number sits outside tolerance."
+  ],
+  [
+   "Control chart",
+   "a series against its expected value with ±2 and ±3 sd limits."
+  ],
+  [
+   "Reconciliation",
+   "checking the MI agrees with another source, such as finance."
+  ]
+ ],
+ "check": [
+  {
+   "q": "Young drivers expect 16.67 claims a month. What is the sd?",
+   "options": [
+    "8.34",
+    "4.08",
+    "16.67"
+   ]
+  },
+  {
+   "q": "A rival raises young-driver prices. Which indicator warns you first?",
+   "options": [
+    "This quarter's loss ratio",
+    "Claims paid so far",
+    "This week's new policies by segment"
+   ]
+  },
+  {
+   "q": "MI premium 416,000, finance 429,000, plan 440,000. First step?",
+   "options": [
+    "Reconcile MI with finance",
+    "Cut prices to win volume",
+    "Lower the plan to 416,000"
+   ]
+  }
+ ],
+ "answers": "1 b (√16.67 = 4.08), 2 c (new business by segment leads; the loss ratio lags), 3 a (the 13,000 gap is late data, so the true shortfall is 2.5%).",
+ "formulas": [
+  [
+   "Expected claims a month",
+   "policies ÷ 12 × frequency",
+   "1,000 ÷ 12 × 0.20 = 16.67"
+  ],
+  [
+   "Standard deviation of a count",
+   "√ expected count",
+   "√16.67 = 4.08"
+  ],
+  [
+   "Distance from expected",
+   "(actual − expected) ÷ sd",
+   "(25 − 16.67) ÷ 4.08 = 2.04 sd"
+  ],
+  [
+   "Control limits",
+   "expected ± 2 sd and ± 3 sd",
+   "16.67 ± 8.16 = 8.51 to 24.83; ± 12.24 = 4.43 to 28.91"
+  ],
+  [
+   "Gap to plan",
+   "actual ÷ plan − 1",
+   "416,000 ÷ 440,000 − 1 = −5.5%"
+  ],
+  [
+   "RAG rule",
+   "green inside tolerance, amber outside, red beyond the wider limit",
+   "Premium −5.5%: outside ±3%, inside ±6%, amber"
+  ],
+  [
+   "Chance of a high month in a year",
+   "1 − (1 − monthly chance)¹²",
+   "1 − (1 − 0.034)¹² ≈ 34%"
+  ],
+  [
+   "Reconciliation gap",
+   "finance − MI",
+   "429,000 − 416,000 = 13,000; restated gap −2.5%"
+  ]
+ ]
+}

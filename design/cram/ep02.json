@@ -1,0 +1,595 @@
+{
+ "episode": 2,
+ "title": "The motor P&L and its KPIs",
+ "station": "The Ledger",
+ "subtitle": "From premium written to the underwriting result, and how to read the ratios without being fooled",
+ "in_this_chapter": [
+  "Written, earned and unearned premium",
+  "Claims incurred and the combined ratio",
+  "Accident year, calendar year, gross and net"
+ ],
+ "columns": [
+  [
+   {
+    "h": "The one-line idea"
+   },
+   {
+    "p": "A book's **P&L** reads from the top down: **earned premium**, less **claims incurred**, less **commission** and **other expenses**, leaves the **underwriting result**. Every ratio is a line divided by **earned** premium, because earned premium pays for the same cover the claims came from."
+   },
+   {
+    "h": "Written, earned, unearned"
+   },
+   {
+    "p": "**Gross written premium** (GWP) is the full premium of every policy sold in the year, counted on the day it is sold, before reinsurance. The Tiny Book wrote **5,150,000**. Written means sold, not yet earned."
+   },
+   {
+    "p": "**Earned premium** pays for cover already given; **unearned premium** pays for cover still to come. Premium is earned day by day as the cover is used."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  one policy",
+    "body": [
+     "A young driver buys a year's cover on 1 July for **1,200**. By 31 December six of twelve months are used: 6 ÷ 12 × 1,200 = **600 earned**.",
+     "Unearned = 1,200 − 600 = **600**. It pays for next year's six months.",
+     "Written on 1 April, nine months are used: 9 ÷ 12 × 1,200 = **900 earned**."
+    ]
+   },
+   {
+    "p": "Policies written evenly through the year earn, on average, **half** in the year of writing. A steady book also earns the unearned half of last year's writing."
+   },
+   {
+    "table": {
+     "header": [
+      "Line",
+      "Amount",
+      "Where from"
+     ],
+     "widths": [
+      0.34,
+      0.24,
+      0.42
+     ],
+     "rows": [
+      [
+       "Written",
+       "5,150,000",
+       "this year's sales"
+      ],
+      [
+       "Earned, this year's",
+       "2,575,000",
+       "half of 5,150,000"
+      ],
+      [
+       "Earned, last year's",
+       "2,575,000",
+       "its unearned half"
+      ],
+      [
+       "Earned in total",
+       "5,150,000",
+       "2,575,000 + 2,575,000"
+      ],
+      [
+       "Unearned, year end",
+       "2,575,000",
+       "carried to next year"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Earned equals written only for a **steady** book. A growing book has more written than earned. **Policies in force** (PIF) counts the policies live on one date: 8,500 on 31 December. A **vehicle-year** is one car insured for one year, so six months of cover is half."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  a new book's first year",
+    "body": [
+     "5,150,000 written, 2,575,000 earned, and **1,557,000** of claims on the cover given so far. Which loss ratio is right?",
+     "Claims belong to cover already given, so divide by earned: 1,557,000 ÷ 2,575,000 = **60.5%**, the same as the steady Tiny Book.",
+     "Dividing by written gives 1,557,000 ÷ 5,150,000 = 30.2%: it halves the ratio."
+    ]
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT",
+    "body": [
+     "**Written premium flatters growth.** Part of it pays for cover not yet given, so no claims can have happened on it. Any growing book has more written than earned, so the trap always makes growth look better than it is."
+    ]
+   },
+   {
+    "h": "Claims incurred"
+   },
+   {
+    "p": "**Claims incurred** are the year's full claims cost as best known today: what has been **paid**, plus **case reserves** (the claims team's estimates for open claims), plus **IBNR** (incurred but not reported: reserving's estimate for accidents nobody has told the insurer about yet). Only the paid part is certain."
+   },
+   {
+    "chart": {
+     "id": "ep02-claims",
+     "type": "waterfall",
+     "title": "Claims incurred build-up",
+     "labels": [
+      "Paid",
+      "Case res.",
+      "IBNR",
+      "Incurred"
+     ],
+     "values": [
+      1800000,
+      800000,
+      514000,
+      3114000
+     ],
+     "colors": [
+      "claims",
+      "claims",
+      "grey",
+      "claims"
+     ],
+     "texts": [
+      "1,800,000",
+      "+800,000",
+      "+514,000",
+      "3,114,000"
+     ]
+    }
+   },
+   {
+    "p": "The same total by **type**: attritional 2,664,000 + large 300,000 + catastrophe 150,000 = **3,114,000**. **Attritional** claims are the many everyday ones; **large** claims are rare, costly and reported apart; **catastrophe** claims come from one event damaging many cars, such as a flood or a hailstorm."
+   },
+   {
+    "box": "key",
+    "body": [
+     "Large and catastrophe claims swing from year to year; two more or fewer can move a small book's loss ratio by several points. Read the **attritional** claims for the steady signal, and report large and catastrophe claims as separate lines. Say whether a loss ratio includes claims handling costs."
+    ]
+   }
+  ],
+  [
+   {
+    "h": "The P&L, line by line"
+   },
+   {
+    "p": "The Tiny Book writes the same each year, so earned premium equals written: **5,150,000**. The 30 of running costs splits in two:"
+   },
+   {
+    "chart": {
+     "id": "ep02-pnl",
+     "type": "waterfall",
+     "title": "From premium to result",
+     "labels": [
+      "Premium",
+      "Claims",
+      "Comm.",
+      "Other exp.",
+      "Result"
+     ],
+     "values": [
+      5150000,
+      -3114000,
+      -618000,
+      -927000,
+      491000
+     ],
+     "colors": [
+      "premium",
+      "claims",
+      "expense",
+      "expense",
+      "profit"
+     ],
+     "texts": [
+      "5,150,000",
+      "−3,114,000",
+      "−618,000",
+      "−927,000",
+      "491,000"
+     ]
+    }
+   },
+   {
+    "table": {
+     "header": [
+      "Line",
+      "Amount",
+      "÷ premium"
+     ],
+     "widths": [
+      0.4,
+      0.32,
+      0.28
+     ],
+     "rows": [
+      [
+       "Claims incurred",
+       "3,114,000",
+       "60.5%"
+      ],
+      [
+       "Commission",
+       "618,000",
+       "12.0%"
+      ],
+      [
+       "Other expenses",
+       "927,000",
+       "18.0%"
+      ],
+      [
+       "Combined ratio",
+       "",
+       "90.5%"
+      ]
+     ]
+    }
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  the ratios and the result",
+    "body": [
+     "**Loss ratio** = claims ÷ earned premium = 3,114,000 ÷ 5,150,000 = **60.5%**.",
+     "**Commission** (what the book pays the firms that sell its policies) is 12% of premium: 12 ÷ 100 × 5,150,000 = **618,000**. **Other expenses** (staff, systems, marketing) are 18%: 927,000. Together 1,545,000, the 30%.",
+     "**Combined ratio** = 60.5% + 12.0% + 18.0% = **90.5%**. Below 100%, premium covers claims and costs; of every 100 of premium, about 9.5 is left.",
+     "**Underwriting result** = 5,150,000 − 3,114,000 − 618,000 − 927,000 = **491,000**, before any investment income."
+    ]
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT",
+    "body": [
+     "**Say which expense ratio you mean.** Some firms fold commission into it (12.0% + 18.0% = 30.0% here), so two reports can disagree on this alone. And work the result in money: the ratios are rounded."
+    ]
+   },
+   {
+    "box": "key",
+    "title": "KEY IDEA  line by line",
+    "body": [
+     "Four items reach the ledger. An **IBNR estimate** is a claims cost (loss ratio). A **seller's fee** is commission. **Staff salaries** are other expenses. **Unearned premium** is not in this year's P&L: it is on the balance sheet and becomes earned as the cover is given."
+    ]
+   },
+   {
+    "h": "Per policy, per segment"
+   },
+   {
+    "table": {
+     "header": [
+      "Per policy",
+      "Working",
+      "Result"
+     ],
+     "widths": [
+      0.3,
+      0.45,
+      0.25
+     ],
+     "rows": [
+      [
+       "Avg premium",
+       "5,150,000 ÷ 8,500",
+       "605.88"
+      ],
+      [
+       "Frequency",
+       "865 claims ÷ 8,500",
+       "0.1018"
+      ],
+      [
+       "Avg claim",
+       "3,114,000 ÷ 865",
+       "3,600"
+      ],
+      [
+       "Loss cost",
+       "3,114,000 ÷ 8,500",
+       "366.35"
+      ],
+      [
+       "Loss ratio",
+       "366.35 ÷ 605.88",
+       "60.5%"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Per-policy figures let you compare a book with last year's even when it has grown or shrunk."
+   },
+   {
+    "p": "**Mix** is the shares of segments in the book. The book's combined ratio is the premium-weighted average of the segments':"
+   },
+   {
+    "chart": {
+     "id": "ep02-mix",
+     "type": "hbar",
+     "title": "Combined ratio by segment (%)",
+     "labels": [
+      "Young drivers",
+      "Mature drivers",
+      "Families",
+      "Prestige cars",
+      "Book"
+     ],
+     "values": [
+      96.7,
+      86.9,
+      91.8,
+      84.0,
+      90.5
+     ],
+     "colors": [
+      "young",
+      "mature",
+      "families",
+      "prestige",
+      "navy"
+     ],
+     "texts": [
+      "96.7",
+      "86.9",
+      "91.8",
+      "84.0",
+      "90.5"
+     ]
+    }
+   },
+   {
+    "table": {
+     "header": [
+      "Segment",
+      "Share",
+      "CR"
+     ],
+     "widths": [
+      0.45,
+      0.27,
+      0.28
+     ],
+     "rows": [
+      [
+       "Young drivers",
+       "23.3%",
+       "96.7%"
+      ],
+      [
+       "Mature drivers",
+       "35.0%",
+       "86.9%"
+      ],
+      [
+       "Families",
+       "32.0%",
+       "91.8%"
+      ],
+      [
+       "Prestige cars",
+       "9.7%",
+       "84.0%"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "23.3% × 96.7% + 35.0% × 86.9% + 32.0% × 91.8% + 9.7% × 84.0% = **90.5%**. If a wide, low bar became narrower and a high bar wider, the book's ratio would rise with no segment changing at all."
+   },
+   {
+    "h": "Gross and net"
+   },
+   {
+    "p": "**Gross** is before reinsurance: the book's own premium and claims. **Net** is after: premium less what the reinsurer is paid, claims less what the reinsurer pays. Reinsurance insures the insurer against big claims; the book pays 150,000 of premium and this year the reinsurer pays 50,000 of large claims."
+   },
+   {
+    "table": {
+     "header": [
+      "Line",
+      "Gross",
+      "Net"
+     ],
+     "widths": [
+      0.34,
+      0.33,
+      0.33
+     ],
+     "rows": [
+      [
+       "Premium",
+       "5,150,000",
+       "5,000,000"
+      ],
+      [
+       "Claims",
+       "3,114,000",
+       "3,064,000"
+      ],
+      [
+       "Costs",
+       "1,545,000",
+       "1,545,000"
+      ],
+      [
+       "Result",
+       "491,000",
+       "391,000"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Net premium 5,150,000 − 150,000 = 5,000,000. Net claims 3,114,000 − 50,000 = 3,064,000. Net result 5,000,000 − 3,064,000 − 1,545,000 = 391,000, which is 150,000 − 50,000 = **100,000** below gross: the price of a steadier result. Net loss ratio 3,064,000 ÷ 5,000,000 = **61.3%**."
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT",
+    "body": [
+     "**Never put gross and net ratios side by side unlabelled.** The loss ratio is 60.5% gross and 61.3% net, and a table that mixes the two bases misleads."
+    ]
+   },
+   {
+    "h": "Accident year and calendar year"
+   },
+   {
+    "p": "The **accident-year view** places each claim in the year its accident happened. The **calendar-year view** books everything that happened in this year's accounts, including changes to old years' estimates. **Prior-year development** is such a change: a **release** when old estimates fall, **strengthening** when they rise."
+   },
+   {
+    "chart": {
+     "id": "ep02-years",
+     "type": "bar",
+     "title": "Loss ratio, three views (%)",
+     "labels": [
+      "Last year AY",
+      "This year AY",
+      "This year cal."
+     ],
+     "values": [
+      59.2,
+      60.5,
+      57.6
+     ],
+     "colors": [
+      "grey",
+      "claims",
+      "navy"
+     ],
+     "texts": [
+      "59.2",
+      "60.5",
+      "57.6"
+     ]
+    }
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  a better year?",
+    "body": [
+     "Last year's accidents were booked at 3,050,000 (loss ratio 59.2%). This year reserving lowered them to 2,900,000: a **release** of 3,050,000 − 2,900,000 = **150,000**.",
+     "This year's accidents: 3,114,000, a loss ratio of 60.5%. Calendar-year claims = 3,114,000 − 150,000 = **2,964,000**; ÷ 5,150,000 = **57.6%**.",
+     "The board sees 59.2% fall to 57.6%, down 1.6 points. But accident years went from 59.2% to 60.5%, **up 1.3**. The release is worth 150,000 ÷ 5,150,000 = 2.9 points, and +1.3 − 2.9 = −1.6."
+    ]
+   },
+   {
+    "box": "key",
+    "body": [
+     "**Judge the business on accident years; explain the calendar year.** The release is real money (the calendar-year result rises to 491,000 + 150,000 = 641,000) but it belongs to old years and will not repeat by itself. A lower estimate for old claims says nothing about this year's drivers."
+    ]
+   },
+   {
+    "box": "remember",
+    "body": [
+     "Match numerator and denominator: claims on cover given, over premium for that cover. Check each P&L line against the figures before it, and state the basis (gross or net, accident or calendar year) every time."
+    ]
+   },
+   {
+    "box": "try",
+    "body": [
+     "The same young-driver policy of 1,200 is written on 1 October. How much is earned by 31 December?"
+    ],
+    "answer": "October to December is 3 months: 3 ÷ 12 × 1,200 = **300** earned, and 900 unearned."
+   },
+   {
+    "box": "try",
+    "body": [
+     "Suppose reserving had instead raised last year's 3,050,000 by 150,000. What is the calendar-year loss ratio?"
+    ],
+    "answer": "Calendar claims = 3,114,000 + 150,000 = 3,264,000; ÷ 5,150,000 = **63.4%**, worse than the 60.5% accident year."
+   }
+  ]
+ ],
+ "key_terms": [
+  [
+   "Earned premium",
+   "the part of premium that pays for cover already given."
+  ],
+  [
+   "Commission",
+   "what the book pays the firms that sell its policies."
+  ],
+  [
+   "Combined ratio",
+   "claims, commission and other expenses as a share of earned premium."
+  ],
+  [
+   "Accident-year view",
+   "claims placed in the year the accident happened."
+  ],
+  [
+   "Calendar-year view",
+   "everything booked in the year's accounts, old years' changes included."
+  ],
+  [
+   "Mix",
+   "the shares of segments in the book; the book is their weighted average."
+  ]
+ ],
+ "check": [
+  {
+   "q": "A 1,200 policy is written on 1 April. Earned by 31 December?",
+   "options": [
+    "300",
+    "600",
+    "900"
+   ]
+  },
+  {
+   "q": "Loss ratio 60.5%, commission 12.0%, other expenses 18.0%. Combined ratio?",
+   "options": [
+    "72.5%",
+    "90.5%",
+    "100.0%"
+   ]
+  },
+  {
+   "q": "The calendar-year loss ratio fell, but a 150,000 release helped. Best reading?",
+   "options": [
+    "The business improved",
+    "The release is a mistake",
+    "Accident years show whether it did"
+   ]
+  }
+ ],
+ "answers": "1 c (9 ÷ 12 × 1,200 = 900), 2 b (60.5 + 12.0 + 18.0 = 90.5), 3 c (the release belongs to old years, so judge on accident years).",
+ "formulas": [
+  [
+   "Earned premium, one policy",
+   "months of cover used ÷ 12 × premium",
+   "1 July, 1,200: 6 ÷ 12 × 1,200 = 600 earned, 600 unearned"
+  ],
+  [
+   "Claims incurred",
+   "paid + case reserves + IBNR",
+   "1,800,000 + 800,000 + 514,000 = 3,114,000"
+  ],
+  [
+   "Loss, commission, expense ratios",
+   "each line ÷ earned premium",
+   "3,114,000 ÷ 5,150,000 = 60.5%; 618,000 → 12.0%; 927,000 → 18.0%"
+  ],
+  [
+   "Combined ratio",
+   "loss + commission + expense ratios",
+   "60.5% + 12.0% + 18.0% = 90.5%"
+  ],
+  [
+   "Underwriting result",
+   "premium − claims − commission − other expenses",
+   "5,150,000 − 3,114,000 − 618,000 − 927,000 = 491,000"
+  ],
+  [
+   "Loss cost per policy",
+   "claims ÷ policies",
+   "3,114,000 ÷ 8,500 = 366.35; ÷ 605.88 = 60.5%"
+  ],
+  [
+   "Book's ratio from mix",
+   "sum of share × segment ratio",
+   "23.3% × 96.7% + 35.0% × 86.9% + 32.0% × 91.8% + 9.7% × 84.0% = 90.5%"
+  ],
+  [
+   "Net result",
+   "net premium − net claims − costs",
+   "5,000,000 − 3,064,000 − 1,545,000 = 391,000"
+  ],
+  [
+   "Calendar-year claims",
+   "accident-year claims − release (or + strengthening)",
+   "3,114,000 − 150,000 = 2,964,000; ÷ 5,150,000 = 57.6%"
+  ]
+ ]
+}

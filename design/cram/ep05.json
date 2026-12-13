@@ -1,0 +1,532 @@
+{
+ "episode": 5,
+ "title": "Rate monitoring",
+ "station": "The Price Board",
+ "subtitle": "What rate the book is really getting, how long it takes to earn, and whether it keeps pace with claims",
+ "in_this_chapter": [
+  "Premium change versus rate change: the price walk",
+  "Written rate, earned rate, earning-through",
+  "Rate adequacy, renewals and the missing rate"
+ ],
+ "columns": [
+  [
+   {
+    "h": "The one-line idea"
+   },
+   {
+    "p": "**Premium change** is what average premium did. **Rate change** is the price increase the book chose to take. They are different numbers, and the second is the one that must keep pace with **claims inflation**. Report them separately, and judge adequacy on **earned rate**, never on average premium."
+   },
+   {
+    "h": "Rate is not premium change"
+   },
+   {
+    "p": "**Average premium** is total written premium ÷ number of policies. In April the board says it rose from **605.88** to **690.00**: 690.00 ÷ 605.88 = 1.13884, up **13.88%**. Before celebrating, ask what moved it."
+   },
+   {
+    "p": "A **rate change** is **like-for-like**: the same customer, car and cover, priced on new rates against old. One young driver: 1,200 × 1.08 = **1,296**, +8%. Averaged over every policy, weighted by premium, that is the rate change."
+   },
+   {
+    "p": "**Mix** (the shares of segments change), **risk change** (cars, cover, excess shift inside the policies) and **exposure** (how much cover is bought) also move average premium. None of them is rate."
+   },
+   {
+    "h": "The price walk"
+   },
+   {
+    "p": "A **price walk** takes the average premium from last year to this year in steps, each one a **factor**: rate × mix × risk change."
+   },
+   {
+    "chart": {
+     "id": "ep05-walk",
+     "type": "waterfall",
+     "title": "Average premium, last year to this",
+     "labels": [
+      "Last year",
+      "Mix",
+      "Risk",
+      "Rate",
+      "This year"
+     ],
+     "values": [
+      605.88,
+      33.01,
+      0,
+      51.11,
+      690.0
+     ],
+     "colors": [
+      "premium",
+      "young",
+      "expense",
+      "premium",
+      "navy"
+     ],
+     "texts": [
+      "605.88",
+      "+33.01",
+      "0.00",
+      "+51.11",
+      "690.00"
+     ]
+    }
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  the walk, step by step",
+    "body": [
+     "**Mix.** Young drivers, who pay most, grew from 1,000 to 1,500 policies. With no price changed, average premium rises to 5,750,000 ÷ 9,000 = **638.89**: 638.89 ÷ 605.88 = × **1.05448** (+5.45%).",
+     "**Risk change** this year is × 1.00, so the average stays at 638.89. (Rarely exactly zero in a real book.)",
+     "**Rate:** +8% on every like-for-like price: 638.89 × 1.08 = **690.00**."
+    ]
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  add or multiply?",
+    "body": [
+     "Mix gave +5.45% and rate +8%. By how much did average premium change?",
+     "**Multiply the factors:** 1.05448 × 1.00 × 1.08 = **1.13884**, so **+13.88%**. Check from the board: 690.00 ÷ 605.88 = 1.13884.",
+     "Adding gives 8% + 5.45% = 13.45%, which is short: the 8% rate is charged on the higher, mixed average, not on last year's."
+    ]
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT",
+    "body": [
+     "**Never call the 13.88% \"rate\".** Report it as premium change +13.88%, of which rate 8% and mix 5.45%. Chained percentages multiply; they do not add."
+    ]
+   },
+   {
+    "box": "try",
+    "body": [
+     "Average premium rose from 605.88 to 690.00 and the rate was 8% with no risk change. What was the mix factor?"
+    ],
+    "answer": "Total factor 1.13884 ÷ rate factor 1.08 = **1.05448**: mix added 5.45%."
+   }
+  ],
+  [
+   {
+    "h": "Written rate and earned rate"
+   },
+   {
+    "p": "The **written rate** is the rate change carried by policies written in a period. It moves the day new rates go live. The **earned rate** is the rate change carried by the premium **earned** in a period, and it **lags**: premium is earned a twelfth a month over the twelve months after each policy is written. **Earning-through** is the time a written rate takes to reach earned premium: two years for annual policies written evenly."
+   },
+   {
+    "chart": {
+     "id": "ep05-earned",
+     "type": "line",
+     "title": "8% written from 1 January: earned rate by month (%)",
+     "labels": [
+      "1",
+      "",
+      "",
+      "",
+      "",
+      "6",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "12",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "18",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "24"
+     ],
+     "series": [
+      {
+       "name": "Written",
+       "values": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+       ],
+       "color": "gold"
+      },
+      {
+       "name": "Earned",
+       "values": [
+        0.33,
+        1.0,
+        1.67,
+        2.33,
+        3.0,
+        3.67,
+        4.33,
+        5.0,
+        5.67,
+        6.33,
+        7.0,
+        7.67,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+       ],
+       "color": "navy"
+      }
+     ]
+    }
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  what has been earned?",
+    "body": [
+     "The 8% rate goes live on 1 January and policies are written evenly. The **average** policy is written on 1 July, so by December it has earned half its year.",
+     "Year 1 earned rate = 8% × ½ = **4.0%**. In year 2 every policy earning carries the new rate: **8.0%**.",
+     "A January policy has earned almost all its year by December and a December policy almost none; the average of the twelve months is 4.0%."
+    ]
+   },
+   {
+    "h": "Rate adequacy and the squeeze"
+   },
+   {
+    "p": "**Rate adequacy** asks whether earned rate keeps pace with claims inflation, so the loss ratio holds. Claims inflation of **10%** a year **compounds**: 1.10 × 1.10 = 1.21 after two years. Take 100 of premium per policy, claims 60.5 and costs 30:"
+   },
+   {
+    "table": {
+     "header": [
+      "Year",
+      "Prem.",
+      "Claims",
+      "Costs",
+      "Margin",
+      "LR"
+     ],
+     "widths": [
+      0.14,
+      0.17,
+      0.19,
+      0.17,
+      0.17,
+      0.16
+     ],
+     "rows": [
+      [
+       "0",
+       "100",
+       "60.5",
+       "30.0",
+       "9.5",
+       "60.5%"
+      ],
+      [
+       "1",
+       "104",
+       "66.6",
+       "31.2",
+       "6.2",
+       "64.0%"
+      ],
+      [
+       "2",
+       "108",
+       "73.2",
+       "32.4",
+       "2.4",
+       "67.8%"
+      ]
+     ]
+    }
+   },
+   {
+    "chart": {
+     "id": "ep05-squeeze",
+     "type": "line",
+     "title": "Premium against claims plus costs, per 100",
+     "labels": [
+      "Year 0",
+      "Year 1",
+      "Year 2"
+     ],
+     "series": [
+      {
+       "name": "Premium",
+       "values": [
+        100,
+        104,
+        108
+       ],
+       "color": "navy"
+      },
+      {
+       "name": "Claims + costs",
+       "values": [
+        90.5,
+        97.8,
+        105.6
+       ],
+       "color": "coral"
+      }
+     ]
+    }
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  the next loss ratio",
+    "body": [
+     "Claims: 60.5 × 1.10 = **66.6**, then 60.5 × 1.21 = **73.2**. Premium earns the rate: 104, then 108. Costs are 30% of premium: 31.2, then 32.4.",
+     "Margin = premium − claims − costs: 104 − 66.6 − 31.2 = **6.2**; 108 − 73.2 − 32.4 = **2.4**. The margin has shrunk from 9.5: a **margin squeeze**.",
+     "As loss ratios: year 1 = 60.5% × 1.10 ÷ 1.04 = **64.0%**; year 2 = 60.5% × 1.21 ÷ 1.08 = **67.8%**, with no further rate."
+    ]
+   },
+   {
+    "p": "Holding the loss ratio needs +10% a year; 8% leaves a gap of 1.10 ÷ 1.08 = 1.0185: **1.85% a year**, and that is once the rate is fully earned. Over two years it takes **21%** (1.10 × 1.10 = 1.21): at 21% year 2 is 73.2 ÷ 121 = 60.5%."
+   },
+   {
+    "table": {
+     "header": [
+      "Rate taken",
+      "Premium",
+      "Yr 2 LR"
+     ],
+     "widths": [
+      0.34,
+      0.33,
+      0.33
+     ],
+     "rows": [
+      [
+       "0%",
+       "100",
+       "73.2%"
+      ],
+      [
+       "8%",
+       "108",
+       "67.8%"
+      ],
+      [
+       "10%",
+       "110",
+       "66.5%"
+      ],
+      [
+       "21%",
+       "121",
+       "60.5%"
+      ]
+     ]
+    }
+   }
+  ],
+  [
+   {
+    "box": "key",
+    "title": "KEY IDEA  premium is up 14%",
+    "body": [
+     "The finance director: \"Premium is up 14%, so we are well priced.\" Is the book adequately priced? **No.** Mix (+5.45%) came from more young drivers, who bring their own claims, so it buys no margin. Rate is 8%, and only 4% of it is earned this year, against 10% claims inflation.",
+     "The loss ratio goes 60.5% → **64.0%** this year and **67.8%** next without more rate. Report premium change, rate change and earned rate separately, and judge adequacy by earned rate against claims inflation."
+    ]
+   },
+   {
+    "box": "remember",
+    "body": [
+     "Claims inflation never stops, so rate is not a one-off fix: it has to be taken, and earned through, every year just to stand still."
+    ]
+   },
+   {
+    "h": "Renewals, one by one"
+   },
+   {
+    "p": "A **renewal price change** is what one customer's price did at renewal: the rate change combined with their own risk change (a year older, a claim, a new car). Behind an average of +8% the customers spread out:"
+   },
+   {
+    "chart": {
+     "id": "ep05-renew",
+     "type": "bar",
+     "title": "Renewal customers by price change (simulated)",
+     "labels": [
+      "+0%",
+      "+4%",
+      "+8%",
+      "+12%",
+      "+16%"
+     ],
+     "values": [
+      425,
+      1700,
+      4250,
+      1700,
+      425
+     ],
+     "colors": [
+      "grey",
+      "blue",
+      "gold",
+      "blue",
+      "grey"
+     ],
+     "texts": [
+      "425",
+      "1,700",
+      "4,250",
+      "1,700",
+      "425"
+     ]
+    }
+   },
+   {
+    "p": "425 + 1,700 + 4,250 + 1,700 + 425 = 8,500 invitations. The average is +8.0%, the rate change, but few customers saw exactly that. Watch the spread to see who takes the largest rises, and who might leave."
+   },
+   {
+    "p": "**Dated example, UK, from January 2022:** the regulator required that a renewing customer is not charged more than a new customer would be for the same cover through the same channel. Rules like this change how renewal prices can move, so check renewal pricing against them every month. Other markets have their own rules."
+   },
+   {
+    "h": "The missing rate"
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  intended against achieved",
+    "body": [
+     "Measured like-for-like, this month's rate is **6.14%** against **8.00%** intended. One segment's change was never switched on. Which?",
+     "The achieved rate is the premium-weighted average of each segment's rate. If the 8% went everywhere except young drivers, who hold 23.3% of premium (1,200,000 of 5,150,000): 8% × (100 − 23.3)% = 8% × 76.7% = **6.14%**. That is the match.",
+     "A rating error caught in the first month costs a month, not a year. Check intended against achieved rate every week."
+    ]
+   },
+   {
+    "box": "try",
+    "body": [
+     "If instead mature drivers (35.0% of premium) had missed the 8%, what achieved rate would you see?"
+    ],
+    "answer": "8% × (100 − 35.0)% = 8% × 65.0% = **5.20%**, not the 6.14% observed, so it is not mature drivers."
+   }
+  ]
+ ],
+ "key_terms": [
+  [
+   "Rate change",
+   "the like-for-like change in price: same customer, car and cover, new rates against old."
+  ],
+  [
+   "Premium change",
+   "what average premium did: rate, mix, risk change and exposure together."
+  ],
+  [
+   "Price walk",
+   "average premium change taken apart into factors that multiply to the total."
+  ],
+  [
+   "Earned rate",
+   "the rate change carried by premium earned in a period; it lags the written rate."
+  ],
+  [
+   "Rate adequacy",
+   "whether earned rate keeps pace with claims inflation, so the loss ratio holds."
+  ],
+  [
+   "Margin squeeze",
+   "the margin shrinking because claims rise faster than premium."
+  ]
+ ],
+ "check": [
+  {
+   "q": "Mix factor 1.05448, rate factor 1.08, no risk change. Premium change?",
+   "options": [
+    "+13.45%",
+    "+13.88%",
+    "+8.00%"
+   ]
+  },
+  {
+   "q": "An 8% rate is written evenly from 1 January. Earned rate in year 1?",
+   "options": [
+    "8.0%",
+    "0%",
+    "4.0%"
+   ]
+  },
+  {
+   "q": "Claims inflation 10% a year, earned rate 8% a year. Gap per year?",
+   "options": [
+    "1.85%",
+    "2.00%",
+    "18%"
+   ]
+  }
+ ],
+ "answers": "1 b (1.05448 × 1.08 = 1.13884; adding gives 13.45%), 2 c (the average policy is written on 1 July: 8% × ½), 3 a (1.10 ÷ 1.08 = 1.0185).",
+ "formulas": [
+  [
+   "Like-for-like rate",
+   "old price × rate factor",
+   "1,200 × 1.08 = 1,296"
+  ],
+  [
+   "Price walk",
+   "last year's average × mix × risk change × rate",
+   "605.88 × 1.05448 × 1.00 × 1.08 = 690.00"
+  ],
+  [
+   "Multiply, never add",
+   "combined factor = product of the steps",
+   "1.05448 × 1.08 = 1.13884 (+13.88%), not 13.45%"
+  ],
+  [
+   "Earned rate, year 1",
+   "written rate × share earned",
+   "8% × ½ = 4.0%; year 2: 8.0%"
+  ],
+  [
+   "Next loss ratio",
+   "loss ratio × (1 + inflation) ÷ (1 + earned rate)",
+   "60.5% × 1.10 ÷ 1.04 = 64.0%; × 1.21 ÷ 1.08 = 67.8%"
+  ],
+  [
+   "Margin per 100 of premium",
+   "premium − claims − costs",
+   "104 − 66.6 − 31.2 = 6.2"
+  ],
+  [
+   "Adequacy gap",
+   "(1 + inflation) ÷ (1 + rate) − 1",
+   "1.10 ÷ 1.08 = 1.0185: 1.85% a year"
+  ],
+  [
+   "Rate to hold the loss ratio",
+   "(1 + inflation) compounded, less 1",
+   "1.10 × 1.10 = 1.21: 21% over two years"
+  ],
+  [
+   "Achieved rate if a segment missed",
+   "intended rate × (100 − segment share)%",
+   "8% × 76.7% = 6.14% (young drivers)"
+  ]
+ ]
+}

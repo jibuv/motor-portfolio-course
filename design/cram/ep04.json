@@ -1,0 +1,543 @@
+{
+ "episode": 4,
+ "title": "Volume: the funnel",
+ "station": "The Funnel",
+ "subtitle": "How many customers the book wins and keeps, what price does to that, and how to read a fall in volume",
+ "in_this_chapter": [
+  "Funnel, conversion, retention, next year's count",
+  "Rank, elasticity and the cost of a price cut",
+  "Channels, seasons and why volume falls"
+ ],
+ "columns": [
+  [
+   {
+    "h": "The one-line idea"
+   },
+   {
+    "p": "**Volume** is how many customers the book wins and keeps. Follow it in two steps: the **funnel** from quote request to sale, and the **renewal** a year later. Price moves both, so every volume decision is also a margin decision."
+   },
+   {
+    "h": "Filling the funnel"
+   },
+   {
+    "p": "In a year the Tiny Book receives **74,000** requests for a price. We **decline** 3,000 outright (the rules say we will not quote, for example a risk outside appetite) and **refer** 1,000 to an underwriter to decide by hand. That leaves 74,000 − 3,000 − 1,000 = **70,000 quotes**, the prices we actually offer."
+   },
+   {
+    "chart": {
+     "id": "ep04-funnel",
+     "type": "hbar",
+     "title": "The funnel, one year",
+     "labels": [
+      "Requests",
+      "Quotes",
+      "Sales"
+     ],
+     "values": [
+      74000,
+      70000,
+      2100
+     ],
+     "colors": [
+      "navy",
+      "blue",
+      "gold"
+     ],
+     "texts": [
+      "74,000",
+      "70,000",
+      "2,100"
+     ]
+    }
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  conversion",
+    "body": [
+     "**2,100** quotes are accepted: those are **sales**, policies written for the first time.",
+     "**Conversion rate** = sales ÷ quotes = 2,100 ÷ 70,000 = 0.03 = **3.0%**. Of every 100 quotes, 3 become policies.",
+     "Declined and referred requests are not in the bottom of the sum, because they were never offered a price. Always name what you divide by: quotes, not requests."
+    ]
+   },
+   {
+    "p": "The funnel narrows at every step. **Conversion** is the narrowest, and it is where a rival's lower price shows first."
+   },
+   {
+    "h": "Renewals"
+   },
+   {
+    "p": "A year on, each policy gets a **renewal invitation**: 8,500 are sent, and 6,800 accept."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  retention and lapse",
+    "body": [
+     "**Retention rate** = renewed ÷ invited = 6,800 ÷ 8,500 = 0.8 = **80.0%**.",
+     "The other 8,500 − 6,800 = 1,700 let the policy lapse: **lapse rate** = 1,700 ÷ 8,500 = **20.0%**. Retention and lapse always add to 100%."
+    ]
+   },
+   {
+    "p": "A **mid-term cancellation** ends a policy before its renewal invitation (the car was sold, a cheaper price was found, payment stopped). Retention only counts customers who reach the invitation, so it never sees them."
+   },
+   {
+    "h": "Next year's count"
+   },
+   {
+    "chart": {
+     "id": "ep04-count",
+     "type": "waterfall",
+     "title": "Next year's policies",
+     "labels": [
+      "Renewed",
+      "New sales",
+      "Next year"
+     ],
+     "values": [
+      6800,
+      2100,
+      8900
+     ],
+     "colors": [
+      "blue",
+      "gold",
+      "navy"
+     ],
+     "texts": [
+      "6,800",
+      "+2,100",
+      "8,900"
+     ]
+    }
+   },
+   {
+    "p": "Next year's policies = renewed + new sales = 6,800 + 2,100 = **8,900**. Growth = 8,900 ÷ 8,500 − 1 = 0.047 = **+4.7%**."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  standing still",
+    "body": [
+     "To keep next year at today's 8,500, renewals bring 6,800, so sales must bring 8,500 − 6,800 = **1,700**: exactly the lapses.",
+     "As a conversion rate on 70,000 quotes: 1,700 ÷ 70,000 = **2.4%**. Actual conversion, 3.0%, beats it, so the book grows. If retention falls, the conversion needed to stand still rises."
+    ]
+   }
+  ],
+  [
+   {
+    "box": "watch",
+    "title": "WATCH OUT  a count that grows",
+    "body": [
+     "Finance reports 8,900 policies next year, +4.7%. But **170** customers cancelled mid-term. 8,900 − 170 = **8,730**, which is 8,730 ÷ 8,500 − 1 = **+2.7%**, not +4.7%. So 170 of the 400 extra policies reported were never there. Track mid-term cancellations beside retention."
+    ]
+   },
+   {
+    "h": "The comparison page"
+   },
+   {
+    "p": "A **price-comparison site** (also called an **aggregator**) lists many insurers' prices for one customer, cheapest first, with a link to buy. Your **rank position** is where your price stands on the list. Clicks fall away fast down the page."
+   },
+   {
+    "chart": {
+     "id": "ep04-clicks",
+     "type": "bar",
+     "title": "Share of clicks by rank, % (simulated)",
+     "labels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "values": [
+      35,
+      25,
+      17,
+      12,
+      7,
+      4
+     ],
+     "colors": [
+      "gold",
+      "gold",
+      "grey",
+      "grey",
+      "grey",
+      "grey"
+     ],
+     "texts": [
+      "35",
+      "25",
+      "17",
+      "12",
+      "7",
+      "4"
+     ]
+    }
+   },
+   {
+    "p": "Your price is **1,200**, second on the list, with 25% of clicks. Two rivals cut by 5%: 1,240 × 0.95 = **1,178** and 1,260 × 0.95 = **1,197**. Your price has not moved, but you drop from rank 2 to **rank 4**, and your share of clicks falls from 25% to 12%. Across the week your rank slips 2, 2, 2, 3, 4, 4, 4: rank moves before sales do, so watch it every day."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  back to first place",
+    "body": [
+     "Rival C leads at 1,178. The gap to first is 1,200 − 1,178 = **22**, under 2% of your price.",
+     "The smallest cut in whole units that is first is **1,177**: a cut of 23, 1.9%.",
+     "Young drivers' margin per policy now: 1,200 − 360 (30% costs) − 800 (claims) = **40**. At 1,177: costs 30% × 1,177 = 353, so 1,177 − 353 − 800 = **24**.",
+     "First place is bought with margin, so it is worth buying only if the extra sales pay for it."
+    ]
+   },
+   {
+    "h": "Elasticity"
+   },
+   {
+    "p": "**Elasticity** says how strongly sales react to price. At **−3** (illustrative; real elasticities differ by segment and channel, and are measured, not assumed), a 1% price rise cuts conversion by about 3%. **New conversion = conversion × (1 + price change) to the power −3**."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  a 5% cut and a 5% rise",
+    "body": [
+     "A power of −3 means one divided by the cube. **Cut 5%:** 0.95 × 0.95 × 0.95 = 0.8574, so factor = 1 ÷ 0.8574 = **1.166**; conversion = 3.0% × 1.166 = **3.50%**.",
+     "**Rise 5%:** 1.05 × 1.05 × 1.05 = 1.1576, so factor = 1 ÷ 1.1576 = **0.864**; conversion = 3.0% × 0.864 = **2.59%**.",
+     "A 5% cut lifts conversion 16.6%, more than the 15% that 3 × 5 suggests. Cut and rise are not mirror images."
+    ]
+   },
+   {
+    "chart": {
+     "id": "ep04-elastic",
+     "type": "bar",
+     "title": "Conversion after a price move (%)",
+     "labels": [
+      "−5% price",
+      "Today",
+      "+5% price"
+     ],
+     "values": [
+      3.5,
+      3.0,
+      2.59
+     ],
+     "colors": [
+      "gold",
+      "navy",
+      "coral"
+     ],
+     "texts": [
+      "3.50",
+      "3.00",
+      "2.59"
+     ]
+    }
+   }
+  ],
+  [
+   {
+    "h": "Move the price"
+   },
+   {
+    "p": "On 70,000 quotes, margin per policy is price less 30% costs less claims per policy: 605.88 × 0.70 = 424.12, less 366.35 = **57.77**."
+   },
+   {
+    "table": {
+     "header": [
+      "Price",
+      "Conv.",
+      "Sales",
+      "Margin/pol.",
+      "Margin"
+     ],
+     "widths": [
+      0.17,
+      0.17,
+      0.17,
+      0.25,
+      0.24
+     ],
+     "rows": [
+      [
+       "−5%",
+       "3.50%",
+       "2,450",
+       "36.56",
+       "89,572"
+      ],
+      [
+       "0%",
+       "3.00%",
+       "2,100",
+       "57.77",
+       "121,317"
+      ],
+      [
+       "+5%",
+       "2.59%",
+       "1,813",
+       "78.97",
+       "143,173"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "A 5% cut wins 2,450 − 2,100 = **350** more sales but each earns 57.77 − 36.56 = 21.21 less, so margin falls 121,317 − 89,572 = **31,745**. This is one year of new business and an illustrative −3: it shows the trade, not a price to set."
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  chasing volume",
+    "body": [
+     "A rival has cut young-driver prices. Sales propose a 5% cut at elasticity −3, expecting 16.6% more sales. Should it go ahead?",
+     "Young drivers pay 1,200, costs 360, claims 800: margin **40** a policy, 1,000 policies, **40,000** in all.",
+     "After a 5% cut: price 1,140, costs 30% = 342, so 1,140 − 342 − 800 = **−2** a policy. Sales 1,000 × 1.166 = 1,166, each losing 2: **−2,332**.",
+     "The right call is **no**: a segment with no margin to give cannot buy volume with price."
+    ]
+   },
+   {
+    "box": "key",
+    "body": [
+     "Price buys volume only where there is margin to spend. Estimate sales and margin together before pulling the lever, then measure what happened."
+    ]
+   },
+   {
+    "h": "Channels and seasons"
+   },
+   {
+    "table": {
+     "header": [
+      "Channel",
+      "Quotes",
+      "Sales",
+      "Conv.",
+      "Ret.",
+      "Cost/sale"
+     ],
+     "widths": [
+      0.2,
+      0.17,
+      0.15,
+      0.15,
+      0.14,
+      0.19
+     ],
+     "rows": [
+      [
+       "Direct",
+       "10,000",
+       "700",
+       "7.0%",
+       "84%",
+       "90"
+      ],
+      [
+       "Sites",
+       "60,000",
+       "1,400",
+       "2.33%",
+       "76%",
+       "55"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Direct: 700 ÷ 10,000 = 7.0%; renewed 3,570 ÷ 4,250 = 84%. Comparison sites: 1,400 ÷ 60,000 = 2.33%; 3,230 ÷ 4,250 = 76%. Together 10,000 + 60,000 = 70,000 quotes and 700 + 1,400 = 2,100 sales, the book's 3.0%. A comparison-site sale costs less to win (55 against 90) but those customers leave more often. **Judge a channel by the whole journey**, sale and renewals, not conversion alone."
+   },
+   {
+    "chart": {
+     "id": "ep04-season",
+     "type": "bar",
+     "title": "Monthly quotes, thousands (simulated), months 1-12",
+     "labels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     "values": [
+      5.8,
+      5.4,
+      7.0,
+      5.6,
+      5.5,
+      5.4,
+      5.3,
+      5.2,
+      7.3,
+      6.0,
+      5.7,
+      5.8
+     ],
+     "colors": [
+      "grey",
+      "grey",
+      "gold",
+      "grey",
+      "grey",
+      "grey",
+      "grey",
+      "grey",
+      "gold",
+      "grey",
+      "grey",
+      "grey"
+     ],
+     "texts": [
+      "5.8",
+      "5.4",
+      "7.0",
+      "5.6",
+      "5.5",
+      "5.4",
+      "5.3",
+      "5.2",
+      "7.3",
+      "6.0",
+      "5.7",
+      "5.8"
+     ]
+    }
+   },
+   {
+    "p": "**Seasonality** is a pattern that repeats every year. In this simulated year quotes peak in March and September. April's 5,600 against March's 7,000 is 5,600 ÷ 7,000 − 1 = **−20%**: the calendar, not a fault. Compare April with last April, not with March. March and September sales return as renewal invitations a year later."
+   },
+   {
+    "h": "Volumes fell this week"
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  price, market or system?",
+    "body": [
+     "Quotes: 1,190 against a usual 1,400: 1,190 ÷ 1,400 − 1 = **−15%**.",
+     "Check in order. **Price**: did our rank or conversion move? Rank is still 2, conversion 3.0%. **Market**: did requests fall everywhere? All-insurer requests are at 85 against 100, also −15%. **System**: did quotes per request drop? 94.6%, normal.",
+     "It is the **market**: our share of what was asked is unchanged. Cutting price would not bring the missing shoppers back; it would only cheapen the sales we already make."
+    ]
+   },
+   {
+    "box": "remember",
+    "body": [
+     "Diagnose before you act. A rival's cut shows in rank and conversion, the market in all-insurer requests, a system fault in quotes per request."
+    ]
+   },
+   {
+    "box": "try",
+    "body": [
+     "Direct invites 4,250 renewals and 3,570 accept. What is its retention and lapse rate?"
+    ],
+    "answer": "3,570 ÷ 4,250 = **84.0%** retention; lapse = 100% − 84.0% = **16.0%**."
+   },
+   {
+    "box": "try",
+    "body": [
+     "Price rises 2% at elasticity −3 from 3.0% conversion. What conversion, and how many sales on 70,000 quotes?"
+    ],
+    "answer": "1.02 × 1.02 × 1.02 = 1.0612, factor 1 ÷ 1.0612 = 0.942; conversion 3.0% × 0.942 = **2.83%**; sales 70,000 × 2.83% = **1,981**."
+   }
+  ]
+ ],
+ "key_terms": [
+  [
+   "Conversion rate",
+   "the share of quotes that become sales: sales ÷ quotes."
+  ],
+  [
+   "Retention rate",
+   "the share of renewal invitations that end in a renewal; the lapse rate is what remains."
+  ],
+  [
+   "Mid-term cancellation",
+   "a policy ended by the customer before its year is up, so it never reaches a renewal invitation."
+  ],
+  [
+   "Rank position",
+   "where your price stands on a comparison site's list, cheapest first."
+  ],
+  [
+   "Elasticity",
+   "how strongly sales react to price; at −3 a 1% rise cuts conversion about 3%."
+  ],
+  [
+   "Seasonality",
+   "a pattern that repeats across the calendar year, such as quote peaks in particular months."
+  ]
+ ],
+ "check": [
+  {
+   "q": "2,100 sales from 70,000 quotes (74,000 requests). Conversion rate?",
+   "options": [
+    "2.8%",
+    "3.0%",
+    "30%"
+   ]
+  },
+  {
+   "q": "Renewed 6,800 of 8,500 invited, 2,100 new sales. Next year's policies?",
+   "options": [
+    "8,900",
+    "10,600",
+    "8,500"
+   ]
+  },
+  {
+   "q": "Quotes down 15% and all-insurer requests down 15%, rank unchanged. Best call?",
+   "options": [
+    "Cut prices 5%",
+    "It is the market: watch",
+    "Fix the quote system"
+   ]
+  }
+ ],
+ "answers": "1 b (2,100 ÷ 70,000, not ÷ requests), 2 a (6,800 + 2,100), 3 b (the whole market fell and our rank and conversion held).",
+ "formulas": [
+  [
+   "Conversion rate",
+   "sales ÷ quotes",
+   "2,100 ÷ 70,000 = 3.0%"
+  ],
+  [
+   "Retention and lapse",
+   "renewed ÷ invited; lapse = 100% − retention",
+   "6,800 ÷ 8,500 = 80.0%; lapse 20.0%"
+  ],
+  [
+   "Next year's policies",
+   "renewed + new sales, less mid-term cancellations",
+   "6,800 + 2,100 = 8,900 (+4.7%); − 170 = 8,730 (+2.7%)"
+  ],
+  [
+   "Standing still",
+   "sales needed = lapses",
+   "8,500 − 6,800 = 1,700; ÷ 70,000 = 2.4%"
+  ],
+  [
+   "Elasticity",
+   "new conversion = conversion × (1 + price change)^−3",
+   "−5%: 3.0% × 1.166 = 3.50%; +5%: 3.0% × 0.864 = 2.59%"
+  ],
+  [
+   "Margin per policy",
+   "price − running costs − claims per policy",
+   "Young: 1,200 − 360 − 800 = 40; cut 5%: 1,140 − 342 − 800 = −2"
+  ],
+  [
+   "Gap to first place",
+   "your price − leader's price",
+   "1,200 − 1,178 = 22"
+  ],
+  [
+   "Month on month",
+   "this month ÷ last month − 1",
+   "April 5,600 ÷ March 7,000 − 1 = −20%"
+  ],
+  [
+   "Three checks on a fall",
+   "price (rank, conversion), market (all requests), system (quotes per request)",
+   "−15% with rank 2 and requests at 85: the market"
+  ]
+ ]
+}
