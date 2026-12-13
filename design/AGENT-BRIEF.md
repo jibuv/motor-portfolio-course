@@ -1,8 +1,10 @@
 # Brief for episode builders (Episodes 2-16)
 
 You build complete episodes of a film-style self-study course, **Motor Insurance Portfolio
-Management**, on an existing engine. Episode 1 is built and reviewed: it is your reference.
-Copy its structure, quality and conventions exactly.
+Management**, on an existing engine. Episodes 1, 2, 3, 5, 6, 8, 9, 11, 12, 14 and 15 are built, reviewed and registered: they are your
+references (Episode 1 is the cleanest small example; Episodes 5, 6 and 12 show sliders and
+showpieces). Copy their structure, quality and conventions exactly, and reuse their figures
+(`bibleFigures.epNN`) where your episode refers back to them.
 
 ## Read first (in this order)
 1. `SYLLABUS.md` section 8: your episodes' purpose, topics, numbers, showpiece, decisions, quiz
@@ -99,6 +101,12 @@ The colour world CSS already exists (`src/interfaces/styles/epNN.css`, see `desi
   ban on gender-based pricing; the UK's 2023 Consumer Duty), each labelled with market and date.
   No invented statistics, no company or product names in scenes ("a rival", "a partner").
 - **No new dependencies.** Python standard library, plain ES modules.
+
+## Extra check: the overlap scanner
+`node tools/probes/overlap_scan.cjs <your build> <dir> <every scene id>` reports text that overlaps,
+runs off the stage or reaches the caption zone, page by page (writes issues.tsv and screenshots of
+flagged pages). Run it on every scene; fix everything real (a hidden title under an opaque shape is
+a known false alarm).
 
 ## Checking your work (do all of it, for every episode, before reporting)
 1. `node --test tests/unit/content/epNN/` and `sh tools/run_python_tests.sh` pass.
