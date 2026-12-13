@@ -875,10 +875,40 @@
     4,
     4
    ],
-   "gap_to_first": 22
+   "days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+   ],
+   "gap_to_first": 22,
+   "click_share": [
+    35,
+    25,
+    17,
+    12,
+    7,
+    4
+   ],
+   "share_before": 25,
+   "share_after": 12,
+   "leader_price": 1178,
+   "first_price": 1177,
+   "first_cut": 23,
+   "first_cut_pct": 1.9,
+   "loss_cost": 800,
+   "margin_now": 40,
+   "costs_now": 360,
+   "costs_first": 353,
+   "margin_first": 24
   },
   "slider": {
    "elasticity": -3,
+   "cube_down": 0.8574,
+   "cube_up": 1.1576,
    "base_conversion_pct": 3.0,
    "quotes": 70000,
    "avg_premium": 605.88,
@@ -998,6 +1028,19 @@
    "extra_sales_at_cut": 350,
    "margin_lost_at_cut": 31745
   },
+  "young_cut": {
+   "price": 1140,
+   "costs": 342,
+   "loss_cost": 800,
+   "factor": 1.166,
+   "margin": -2,
+   "margin_now": 40,
+   "sales_now": 1000,
+   "sales": 1166,
+   "extra_pct": 16.6,
+   "total_now": 40000,
+   "total": -2332
+  },
   "seasonality": {
    "months": [
     "Jan",
@@ -1035,6 +1078,7 @@
    "apr_vs_mar_pct": -20.0
   },
   "week": {
+   "quote_rate_pct": 94.6,
    "usual": 1400,
    "this_week": 1190,
    "change_pct": -15.0,
@@ -1900,6 +1944,365 @@
   },
   "book_check": 3114000.0
  },
+ "ep07": {
+  "covers": [
+   {
+    "key": "accidental_damage",
+    "name": "Accidental damage",
+    "share_pct": 40,
+    "claims": 1245600,
+    "count": 400,
+    "frequency_per_100": 4.71,
+    "severity": 3114,
+    "freq_trend_pct": 1,
+    "sev_trend_pct": 6,
+    "loss_cost_trend_pct": 7.1,
+    "series": [
+     100.0,
+     101.7,
+     103.5,
+     105.3,
+     107.1
+    ],
+    "contribution_pts": 2.8
+   },
+   {
+    "key": "tp_property",
+    "name": "Third-party property damage",
+    "share_pct": 25,
+    "claims": 778500,
+    "count": 300,
+    "frequency_per_100": 3.53,
+    "severity": 2595,
+    "freq_trend_pct": -2,
+    "sev_trend_pct": 4,
+    "loss_cost_trend_pct": 1.9,
+    "series": [
+     100.0,
+     100.5,
+     100.9,
+     101.4,
+     101.9
+    ],
+    "contribution_pts": 0.5
+   },
+   {
+    "key": "tp_injury",
+    "name": "Third-party bodily injury",
+    "share_pct": 25,
+    "claims": 778500,
+    "count": 50,
+    "frequency_per_100": 0.59,
+    "severity": 15570,
+    "freq_trend_pct": 0,
+    "sev_trend_pct": 8,
+    "loss_cost_trend_pct": 8.0,
+    "series": [
+     100.0,
+     101.9,
+     103.9,
+     105.9,
+     108.0
+    ],
+    "contribution_pts": 2.0
+   },
+   {
+    "key": "theft",
+    "name": "Theft",
+    "share_pct": 5,
+    "claims": 155700,
+    "count": 25,
+    "frequency_per_100": 0.29,
+    "severity": 6228,
+    "freq_trend_pct": -4,
+    "sev_trend_pct": 2,
+    "loss_cost_trend_pct": -2.1,
+    "series": [
+     100.0,
+     99.5,
+     98.9,
+     98.4,
+     97.9
+    ],
+    "contribution_pts": -0.1
+   },
+   {
+    "key": "windscreen",
+    "name": "Windscreen",
+    "share_pct": 5,
+    "claims": 155700,
+    "count": 90,
+    "frequency_per_100": 1.06,
+    "severity": 1730,
+    "freq_trend_pct": 3,
+    "sev_trend_pct": 5,
+    "loss_cost_trend_pct": 8.2,
+    "series": [
+     100.0,
+     102.0,
+     104.0,
+     106.1,
+     108.2
+    ],
+    "contribution_pts": 0.4
+   }
+  ],
+  "claim_count": 865,
+  "severity": 3600,
+  "book": {
+   "trend_pct": 5.6,
+   "loss_ratio_flat_pct": 63.9,
+   "rate_to_hold_pct": 5.6,
+   "loss_ratio_with_rate_pct": 60.5,
+   "exact_loss_ratio_flat_pct": 63.9
+  },
+  "ten_percent": [
+   {
+    "key": "accidental_damage",
+    "name": "Accidental damage",
+    "share_pct": 40,
+    "claims_change_pct": 4.0,
+    "loss_ratio_pct": 62.9,
+    "extra_claims": 124560
+   },
+   {
+    "key": "tp_property",
+    "name": "Third-party property damage",
+    "share_pct": 25,
+    "claims_change_pct": 2.5,
+    "loss_ratio_pct": 62.0,
+    "extra_claims": 77850
+   },
+   {
+    "key": "tp_injury",
+    "name": "Third-party bodily injury",
+    "share_pct": 25,
+    "claims_change_pct": 2.5,
+    "loss_ratio_pct": 62.0,
+    "extra_claims": 77850
+   },
+   {
+    "key": "theft",
+    "name": "Theft",
+    "share_pct": 5,
+    "claims_change_pct": 0.5,
+    "loss_ratio_pct": 60.8,
+    "extra_claims": 15570
+   },
+   {
+    "key": "windscreen",
+    "name": "Windscreen",
+    "share_pct": 5,
+    "claims_change_pct": 0.5,
+    "loss_ratio_pct": 60.8,
+    "extra_claims": 15570
+   }
+  ],
+  "slider": {
+   "cover": "tp_injury",
+   "share_pct": 25,
+   "rows": [
+    {
+     "trend_pct": 0,
+     "claims_change_pct": 0.0,
+     "extra_claims": 0,
+     "loss_ratio_pct": 60.5
+    },
+    {
+     "trend_pct": 1,
+     "claims_change_pct": 0.25,
+     "extra_claims": 7785,
+     "loss_ratio_pct": 60.7
+    },
+    {
+     "trend_pct": 2,
+     "claims_change_pct": 0.5,
+     "extra_claims": 15570,
+     "loss_ratio_pct": 60.8
+    },
+    {
+     "trend_pct": 3,
+     "claims_change_pct": 0.75,
+     "extra_claims": 23355,
+     "loss_ratio_pct": 61.0
+    },
+    {
+     "trend_pct": 4,
+     "claims_change_pct": 1.0,
+     "extra_claims": 31140,
+     "loss_ratio_pct": 61.1
+    },
+    {
+     "trend_pct": 5,
+     "claims_change_pct": 1.25,
+     "extra_claims": 38925,
+     "loss_ratio_pct": 61.3
+    },
+    {
+     "trend_pct": 6,
+     "claims_change_pct": 1.5,
+     "extra_claims": 46710,
+     "loss_ratio_pct": 61.4
+    },
+    {
+     "trend_pct": 7,
+     "claims_change_pct": 1.75,
+     "extra_claims": 54495,
+     "loss_ratio_pct": 61.6
+    },
+    {
+     "trend_pct": 8,
+     "claims_change_pct": 2.0,
+     "extra_claims": 62280,
+     "loss_ratio_pct": 61.7
+    },
+    {
+     "trend_pct": 9,
+     "claims_change_pct": 2.25,
+     "extra_claims": 70065,
+     "loss_ratio_pct": 61.9
+    },
+    {
+     "trend_pct": 10,
+     "claims_change_pct": 2.5,
+     "extra_claims": 77850,
+     "loss_ratio_pct": 62.0
+    },
+    {
+     "trend_pct": 11,
+     "claims_change_pct": 2.75,
+     "extra_claims": 85635,
+     "loss_ratio_pct": 62.2
+    },
+    {
+     "trend_pct": 12,
+     "claims_change_pct": 3.0,
+     "extra_claims": 93420,
+     "loss_ratio_pct": 62.3
+    },
+    {
+     "trend_pct": 13,
+     "claims_change_pct": 3.25,
+     "extra_claims": 101205,
+     "loss_ratio_pct": 62.5
+    },
+    {
+     "trend_pct": 14,
+     "claims_change_pct": 3.5,
+     "extra_claims": 108990,
+     "loss_ratio_pct": 62.6
+    },
+    {
+     "trend_pct": 15,
+     "claims_change_pct": 3.75,
+     "extra_claims": 116775,
+     "loss_ratio_pct": 62.8
+    },
+    {
+     "trend_pct": 16,
+     "claims_change_pct": 4.0,
+     "extra_claims": 124560,
+     "loss_ratio_pct": 62.9
+    },
+    {
+     "trend_pct": 17,
+     "claims_change_pct": 4.25,
+     "extra_claims": 132345,
+     "loss_ratio_pct": 63.1
+    },
+    {
+     "trend_pct": 18,
+     "claims_change_pct": 4.5,
+     "extra_claims": 140130,
+     "loss_ratio_pct": 63.2
+    },
+    {
+     "trend_pct": 19,
+     "claims_change_pct": 4.75,
+     "extra_claims": 147915,
+     "loss_ratio_pct": 63.4
+    },
+    {
+     "trend_pct": 20,
+     "claims_change_pct": 5.0,
+     "extra_claims": 155700,
+     "loss_ratio_pct": 63.5
+    }
+   ]
+  },
+  "large_claim": {
+   "claim": 2500000,
+   "premium": 5150000,
+   "points": 48.5,
+   "loss_ratio_after_pct": 109.0,
+   "trend_points": 1.5,
+   "trend_loss_ratio_pct": 62.0,
+   "times": 32
+  },
+  "quarter": {
+   "claims": 212,
+   "last_total": 763200,
+   "last_severity": 3600,
+   "this_total": 3280700,
+   "this_severity": 15475,
+   "large": 2500000,
+   "others": 211,
+   "others_total": 780700,
+   "others_severity": 3700,
+   "others_change_pct": 2.8,
+   "segment_share_pct": {
+    "young": 23.1,
+    "mature": 37.0,
+    "families": 34.7,
+    "prestige": 5.2
+   }
+  },
+  "weather": {
+   "days": [
+    2,
+    3,
+    2,
+    2,
+    3,
+    2,
+    3,
+    2,
+    2,
+    3,
+    2,
+    2,
+    3,
+    2,
+    2,
+    41,
+    14,
+    6,
+    3,
+    2,
+    3,
+    2,
+    2,
+    3,
+    2,
+    3,
+    2,
+    2,
+    3,
+    2
+   ],
+   "total": 125,
+   "storm_day": 16,
+   "peak": 41,
+   "normal_max": 3,
+   "normal_min": 2
+  },
+  "lever": {
+   "cover": "accidental_damage",
+   "cut_pct": 2,
+   "claims_change_pct": -0.8,
+   "loss_ratio_pct": 60.0
+  }
+ },
  "ep08": {
   "matching": {
    "premium": 1200,
@@ -2288,6 +2691,265 @@
    "leaked": 105,
    "should_decline": 2205,
    "leakage_pct": 4.8
+  }
+ },
+ "ep10": {
+  "channels": {
+   "order": [
+    "direct",
+    "pcw"
+   ],
+   "rows": {
+    "direct": {
+     "name": "Direct (web and phone)",
+     "quotes": 10000,
+     "sales": 700,
+     "conversion_pct": 7.0,
+     "retention_pct": 84.0,
+     "cost_per_sale": 90,
+     "acquisition_total": 63000,
+     "acquisition_pct": 14.9,
+     "combined_pct": 105.4,
+     "first_year_left": -32,
+     "years": 6.3,
+     "lifetime_margin": 365,
+     "lifetime_net": 275,
+     "payback_years": 1.6
+    },
+    "pcw": {
+     "name": "Price-comparison sites",
+     "quotes": 60000,
+     "sales": 1400,
+     "conversion_pct": 2.33,
+     "retention_pct": 76.0,
+     "cost_per_sale": 55,
+     "acquisition_total": 77000,
+     "acquisition_pct": 9.1,
+     "combined_pct": 99.6,
+     "first_year_left": 3,
+     "years": 4.2,
+     "lifetime_margin": 244,
+     "lifetime_net": 189,
+     "payback_years": 0.9
+    }
+   },
+   "avg_premium": 605.88,
+   "loss_ratio_pct": 60.5,
+   "running_costs_pct": 30,
+   "margin_pct": 9.5,
+   "margin": 58,
+   "spend": 140000,
+   "sales": 2100,
+   "new_premium": 1272348,
+   "lifetime_margin_total": 597100,
+   "lifetime_net_total": 457100,
+   "return_per_unit": 4.3
+  },
+  "scheme": {
+   "policies": 2000,
+   "avg_premium": 520,
+   "loss_ratio_pct": 62,
+   "commission_pct": 15,
+   "other_pct": 18,
+   "now": {
+    "premium": 1040000,
+    "claims": 644800,
+    "commission": 156000,
+    "other": 187200,
+    "result": 52000,
+    "combined_pct": 95.0,
+    "margin_pct": 5.0
+   },
+   "break_even_commission_pct": 20,
+   "headroom_pts": 5,
+   "ask_points": 3,
+   "ask_volume_pct": 20,
+   "new_commission_pct": 18,
+   "new_policies": 2400,
+   "ask": {
+    "premium": 1248000,
+    "claims": 773760,
+    "commission": 224640,
+    "other": 224640,
+    "result": 24960,
+    "combined_pct": 98.0,
+    "margin_pct": 2.0
+   },
+   "result_change": -27040,
+   "extra_commission_old": 31200,
+   "extra_premium": 208000,
+   "new_business_profit": 4160,
+   "max_margin_pct": 4.2,
+   "max_commission_pct": 15.8,
+   "extra_points_ok": 0.8,
+   "keep": {
+    "premium": 1248000,
+    "claims": 773760,
+    "commission": 197184,
+    "other": 224640,
+    "result": 52416,
+    "combined_pct": 95.8,
+    "margin_pct": 4.2
+   },
+   "need_premium": 2600000,
+   "need_policies": 5000,
+   "need_volume_pct": 150,
+   "slider": [
+    {
+     "commission_pct": 12,
+     "result": 83200
+    },
+    {
+     "commission_pct": 13,
+     "result": 72800
+    },
+    {
+     "commission_pct": 14,
+     "result": 62400
+    },
+    {
+     "commission_pct": 15,
+     "result": 52000
+    },
+    {
+     "commission_pct": 16,
+     "result": 41600
+    },
+    {
+     "commission_pct": 17,
+     "result": 31200
+    },
+    {
+     "commission_pct": 18,
+     "result": 20800
+    },
+    {
+     "commission_pct": 19,
+     "result": 10400
+    },
+    {
+     "commission_pct": 20,
+     "result": 0
+    },
+    {
+     "commission_pct": 21,
+     "result": -10400
+    },
+    {
+     "commission_pct": 22,
+     "result": -20800
+    },
+    {
+     "commission_pct": 23,
+     "result": -31200
+    },
+    {
+     "commission_pct": 24,
+     "result": -41600
+    }
+   ]
+  },
+  "profit_share": {
+   "share_pct": 20,
+   "paid_share_pct": 70,
+   "volume_bonus_pct": 3,
+   "incurred": 644800,
+   "paid": 451360,
+   "unpaid": 193440,
+   "profit_incurred": 52000,
+   "profit_paid_basis": 245440,
+   "share_incurred": 10400,
+   "share_paid": 49088,
+   "bonus": 31200,
+   "left_incurred": 41600,
+   "left_paid": 2912,
+   "left_bonus": 20800,
+   "paid_loss_ratio_pct": 43.4
+  },
+  "scorecard": {
+   "rows": [
+    {
+     "key": "a",
+     "name": "Partner A",
+     "kind": "affinity scheme",
+     "policies": 2000,
+     "avg_premium": 520,
+     "loss_ratio_pct": 62,
+     "commission_pct": 15,
+     "break_even_commission_pct": 20,
+     "audit_outside": 2,
+     "audit_outside_pct": 4,
+     "premium": 1040000,
+     "claims": 644800,
+     "commission": 156000,
+     "other": 187200,
+     "result": 52000,
+     "combined_pct": 95.0,
+     "margin_pct": 5.0
+    },
+    {
+     "key": "b",
+     "name": "Partner B",
+     "kind": "broker",
+     "policies": 4000,
+     "avg_premium": 500,
+     "loss_ratio_pct": 70,
+     "commission_pct": 15,
+     "break_even_commission_pct": 12,
+     "audit_outside": 9,
+     "audit_outside_pct": 18,
+     "premium": 2000000,
+     "claims": 1400000,
+     "commission": 300000,
+     "other": 360000,
+     "result": -60000,
+     "combined_pct": 103.0,
+     "margin_pct": -3.0
+    },
+    {
+     "key": "c",
+     "name": "Partner C",
+     "kind": "broker",
+     "policies": 800,
+     "avg_premium": 560,
+     "loss_ratio_pct": 56,
+     "commission_pct": 12,
+     "break_even_commission_pct": 26,
+     "audit_outside": 0,
+     "audit_outside_pct": 0,
+     "premium": 448000,
+     "claims": 250880,
+     "commission": 53760,
+     "other": 80640,
+     "result": 62720,
+     "combined_pct": 86.0,
+     "margin_pct": 14.0
+    }
+   ],
+   "by_volume": [
+    "b",
+    "a",
+    "c"
+   ],
+   "by_result": [
+    "c",
+    "a",
+    "b"
+   ],
+   "total_result": 54720,
+   "audit_sample": 50
+  },
+  "authority": {
+   "partner": "Partner B",
+   "sample": 50,
+   "outside": 9,
+   "outside_pct": 18,
+   "underprice_pct": 12,
+   "policies": 4000,
+   "policies_outside": 720,
+   "short_each": 60,
+   "premium_short": 43200,
+   "result": -60000
   }
  },
  "ep11": {
@@ -2969,6 +3631,471 @@
   },
   "optimistic_inflation_pct": 6
  },
+ "ep13": {
+  "customer_value": {
+   "premium": 500,
+   "loss_ratio_pct": 62,
+   "expense_ratio_pct": 20,
+   "acquisition_cost": 80,
+   "margin": 90,
+   "cases": [
+    {
+     "retention_pct": 80,
+     "expected_years": 5.0,
+     "margin_stream": 450,
+     "value": 370
+    },
+    {
+     "retention_pct": 85,
+     "expected_years": 6.67,
+     "margin_stream": 600,
+     "value": 520
+    }
+   ],
+   "stream_uplift_pct": 33,
+   "value_uplift_pct": 41
+  },
+  "series": {
+   "r": 0.8,
+   "terms": [
+    1.0,
+    0.8,
+    0.64,
+    0.51,
+    0.41,
+    0.33,
+    0.26,
+    0.21
+   ],
+   "partial_sums": [
+    1.0,
+    1.8,
+    2.44,
+    2.95,
+    3.36,
+    3.69,
+    3.95,
+    4.16
+   ],
+   "exact_sums": [
+    1.0,
+    1.8,
+    2.44,
+    2.95,
+    3.36,
+    3.69,
+    3.95,
+    4.16
+   ],
+   "limit": 5.0,
+   "one_minus_r": 0.2
+  },
+  "series_85": {
+   "r": 0.85,
+   "terms": [
+    1.0,
+    0.85,
+    0.72,
+    0.61,
+    0.52,
+    0.44,
+    0.38,
+    0.32
+   ],
+   "partial_sums": [
+    1.0,
+    1.85,
+    2.57,
+    3.18,
+    3.7,
+    4.14,
+    4.52,
+    4.84
+   ],
+   "exact_sums": [
+    1.0,
+    1.85,
+    2.57,
+    3.19,
+    3.71,
+    4.15,
+    4.53,
+    4.85
+   ],
+   "limit": 6.67,
+   "one_minus_r": 0.15
+  },
+  "retention_rows": [
+   {
+    "retention_pct": 70,
+    "expected_years": 3.33,
+    "stream": 300,
+    "value": 220
+   },
+   {
+    "retention_pct": 71,
+    "expected_years": 3.45,
+    "stream": 310,
+    "value": 230
+   },
+   {
+    "retention_pct": 72,
+    "expected_years": 3.57,
+    "stream": 321,
+    "value": 241
+   },
+   {
+    "retention_pct": 73,
+    "expected_years": 3.7,
+    "stream": 333,
+    "value": 253
+   },
+   {
+    "retention_pct": 74,
+    "expected_years": 3.85,
+    "stream": 346,
+    "value": 266
+   },
+   {
+    "retention_pct": 75,
+    "expected_years": 4.0,
+    "stream": 360,
+    "value": 280
+   },
+   {
+    "retention_pct": 76,
+    "expected_years": 4.17,
+    "stream": 375,
+    "value": 295
+   },
+   {
+    "retention_pct": 77,
+    "expected_years": 4.35,
+    "stream": 391,
+    "value": 311
+   },
+   {
+    "retention_pct": 78,
+    "expected_years": 4.55,
+    "stream": 409,
+    "value": 329
+   },
+   {
+    "retention_pct": 79,
+    "expected_years": 4.76,
+    "stream": 429,
+    "value": 349
+   },
+   {
+    "retention_pct": 80,
+    "expected_years": 5.0,
+    "stream": 450,
+    "value": 370
+   },
+   {
+    "retention_pct": 81,
+    "expected_years": 5.26,
+    "stream": 474,
+    "value": 394
+   },
+   {
+    "retention_pct": 82,
+    "expected_years": 5.56,
+    "stream": 500,
+    "value": 420
+   },
+   {
+    "retention_pct": 83,
+    "expected_years": 5.88,
+    "stream": 529,
+    "value": 449
+   },
+   {
+    "retention_pct": 84,
+    "expected_years": 6.25,
+    "stream": 563,
+    "value": 483
+   },
+   {
+    "retention_pct": 85,
+    "expected_years": 6.67,
+    "stream": 600,
+    "value": 520
+   },
+   {
+    "retention_pct": 86,
+    "expected_years": 7.14,
+    "stream": 643,
+    "value": 563
+   },
+   {
+    "retention_pct": 87,
+    "expected_years": 7.69,
+    "stream": 692,
+    "value": 612
+   },
+   {
+    "retention_pct": 88,
+    "expected_years": 8.33,
+    "stream": 750,
+    "value": 670
+   },
+   {
+    "retention_pct": 89,
+    "expected_years": 9.09,
+    "stream": 818,
+    "value": 738
+   },
+   {
+    "retention_pct": 90,
+    "expected_years": 10.0,
+    "stream": 900,
+    "value": 820
+   }
+  ],
+  "doors": {
+   "n": 100,
+   "retention_pct": 80,
+   "rows": [
+    {
+     "tenure": 1,
+     "customers": 100,
+     "margin": 9000,
+     "cumulative": 9000,
+     "net": 1000,
+     "net_per_customer": 10
+    },
+    {
+     "tenure": 2,
+     "customers": 80,
+     "margin": 7200,
+     "cumulative": 16200,
+     "net": 8200,
+     "net_per_customer": 82
+    },
+    {
+     "tenure": 3,
+     "customers": 64,
+     "margin": 5760,
+     "cumulative": 21960,
+     "net": 13960,
+     "net_per_customer": 140
+    },
+    {
+     "tenure": 4,
+     "customers": 51,
+     "margin": 4590,
+     "cumulative": 26550,
+     "net": 18550,
+     "net_per_customer": 186
+    },
+    {
+     "tenure": 5,
+     "customers": 41,
+     "margin": 3690,
+     "cumulative": 30240,
+     "net": 22240,
+     "net_per_customer": 222
+    },
+    {
+     "tenure": 6,
+     "customers": 33,
+     "margin": 2970,
+     "cumulative": 33210,
+     "net": 25210,
+     "net_per_customer": 252
+    }
+   ],
+   "acquisition_total": 8000,
+   "full_value": 37000,
+   "share_pct": 68
+  },
+  "cohort": {
+   "n": 2100,
+   "retention_pct": 80,
+   "rows": [
+    {
+     "tenure": 1,
+     "customers": 2100,
+     "margin": 189000,
+     "cumulative": 189000,
+     "net": 21000,
+     "net_per_customer": 10
+    },
+    {
+     "tenure": 2,
+     "customers": 1680,
+     "margin": 151200,
+     "cumulative": 340200,
+     "net": 172200,
+     "net_per_customer": 82
+    },
+    {
+     "tenure": 3,
+     "customers": 1344,
+     "margin": 120960,
+     "cumulative": 461160,
+     "net": 293160,
+     "net_per_customer": 140
+    },
+    {
+     "tenure": 4,
+     "customers": 1075,
+     "margin": 96750,
+     "cumulative": 557910,
+     "net": 389910,
+     "net_per_customer": 186
+    },
+    {
+     "tenure": 5,
+     "customers": 860,
+     "margin": 77400,
+     "cumulative": 635310,
+     "net": 467310,
+     "net_per_customer": 223
+    },
+    {
+     "tenure": 6,
+     "customers": 688,
+     "margin": 61920,
+     "cumulative": 697230,
+     "net": 529230,
+     "net_per_customer": 252
+    }
+   ],
+   "acquisition_total": 168000,
+   "full_value": 777000,
+   "share_pct": 68
+  },
+  "channels": {
+   "rows": [
+    {
+     "key": "direct",
+     "name": "Direct (web and phone)",
+     "retention_pct": 84.0,
+     "expected_years": 6.25,
+     "stream": 563,
+     "cost_per_sale": 90,
+     "value": 473,
+     "sales": 700,
+     "cohort_value": 331100
+    },
+    {
+     "key": "pcw",
+     "name": "Price-comparison sites",
+     "retention_pct": 76.0,
+     "expected_years": 4.17,
+     "stream": 375,
+     "cost_per_sale": 55,
+     "value": 320,
+     "sales": 1400,
+     "cohort_value": 448000
+    }
+   ],
+   "years_gap": 2.08,
+   "value_gap": 153,
+   "value_gap_pct": 48
+  },
+  "addons": {
+   "policies": 8500,
+   "rows": [
+    {
+     "key": "breakdown",
+     "name": "Breakdown",
+     "price": 40,
+     "take_pct": 30,
+     "buyers": 2550,
+     "income": 102000,
+     "paid_pct": 55,
+     "paid_out": 56100,
+     "cost_pct": 25,
+     "running_costs": 25500,
+     "contribution": 20400,
+     "contribution_pct": 20,
+     "per_sale": 8
+    },
+    {
+     "key": "legal",
+     "name": "Legal expenses",
+     "price": 30,
+     "take_pct": 20,
+     "buyers": 1700,
+     "income": 51000,
+     "paid_pct": 35,
+     "paid_out": 17850,
+     "cost_pct": 25,
+     "running_costs": 12750,
+     "contribution": 20400,
+     "contribution_pct": 40,
+     "per_sale": 12
+    },
+    {
+     "key": "courtesy",
+     "name": "Courtesy car",
+     "price": 35,
+     "take_pct": 20,
+     "buyers": 1700,
+     "income": 59500,
+     "paid_pct": 60,
+     "paid_out": 35700,
+     "cost_pct": 20,
+     "running_costs": 11900,
+     "contribution": 11900,
+     "contribution_pct": 20,
+     "per_sale": 7
+    },
+    {
+     "key": "key",
+     "name": "Key cover",
+     "price": 20,
+     "take_pct": 10,
+     "buyers": 850,
+     "income": 17000,
+     "paid_pct": 20,
+     "paid_out": 3400,
+     "cost_pct": 25,
+     "running_costs": 4250,
+     "contribution": 9350,
+     "contribution_pct": 55,
+     "per_sale": 11
+    }
+   ],
+   "income": 229500,
+   "contribution": 62050,
+   "per_policy": 7,
+   "per_policy_1dp": 7.3,
+   "value_with": 405,
+   "value_gain": 35
+  },
+  "pricing": {
+   "discount_pct": 10,
+   "discount": 50,
+   "new_price": 450,
+   "margin_year1": 40,
+   "base_value": 370,
+   "later_stream": 360,
+   "hoped_value": 320,
+   "held_margin": 40,
+   "held_value": 120,
+   "multiple": 3.1,
+   "per_100_full": 37000,
+   "per_100_held": 12000,
+   "stay_anyway": 80,
+   "dead_weight": 4000
+  },
+  "service": {
+   "cac_cut": 10,
+   "cac_after": 70,
+   "value_cut": 380,
+   "gain_cut": 10,
+   "value_service": 520,
+   "gain_service": 150
+  },
+  "claims": 310,
+  "costs": 100,
+  "slider_from": 70,
+  "slider_to": 90
+ },
  "ep14": {
   "claims": {
    "rows": [
@@ -3310,5 +4437,164 @@
     "rule": "the Consumer Duty: good outcomes for retail customers, including fair value"
    }
   ]
+ },
+ "ep16": {
+  "payd": {
+   "fixed": 600,
+   "per_km": 0.06,
+   "base_km": 10000,
+   "base_premium": 1200.0,
+   "flat": 1200,
+   "low_km": 5000,
+   "high_km": 15000,
+   "low_premium": 900.0,
+   "high_premium": 1500.0,
+   "avg_flat": 1200.0,
+   "avg_after": 1050.0,
+   "drop": 150.0,
+   "drop_pct": -12.5,
+   "loss_cost": 800,
+   "lr_before_pct": 66.7,
+   "lr_after_pct": 76.2,
+   "rows": [
+    {
+     "km": 2000,
+     "premium": 720.0
+    },
+    {
+     "km": 3000,
+     "premium": 780.0
+    },
+    {
+     "km": 4000,
+     "premium": 840.0
+    },
+    {
+     "km": 5000,
+     "premium": 900.0
+    },
+    {
+     "km": 6000,
+     "premium": 960.0
+    },
+    {
+     "km": 7000,
+     "premium": 1020.0
+    },
+    {
+     "km": 8000,
+     "premium": 1080.0
+    },
+    {
+     "km": 9000,
+     "premium": 1140.0
+    },
+    {
+     "km": 10000,
+     "premium": 1200.0
+    },
+    {
+     "km": 11000,
+     "premium": 1260.0
+    },
+    {
+     "km": 12000,
+     "premium": 1320.0
+    },
+    {
+     "km": 13000,
+     "premium": 1380.0
+    },
+    {
+     "km": 14000,
+     "premium": 1440.0
+    },
+    {
+     "km": 15000,
+     "premium": 1500.0
+    },
+    {
+     "km": 16000,
+     "premium": 1560.0
+    },
+    {
+     "km": 17000,
+     "premium": 1620.0
+    },
+    {
+     "km": 18000,
+     "premium": 1680.0
+    },
+    {
+     "km": 19000,
+     "premium": 1740.0
+    },
+    {
+     "km": 20000,
+     "premium": 1800.0
+    }
+   ]
+  },
+  "volume": {
+   "extra_pif": 500,
+   "extra_premium": 600000,
+   "extra_claims": 400000,
+   "extra_costs": 180000,
+   "extra_result": 20000,
+   "result_per_policy": 40,
+   "margin_pct": 3.3,
+   "premium_change_pct": 11.7,
+   "extra_capital": 360000,
+   "roc_extra_pct": 5.6,
+   "roc_book_pct": 23.4,
+   "roc_after_pct": 20.8
+  },
+  "rules": {
+   "base_lr_pct": 77.0,
+   "loading_pct": 10,
+   "premium": 110,
+   "inflation_pct": 10,
+   "rows": [
+    {
+     "year": 0,
+     "claims": 77.0,
+     "loss_ratio_pct": 70.0,
+     "combined_pct": 100.0
+    },
+    {
+     "year": 1,
+     "claims": 84.7,
+     "loss_ratio_pct": 77.0,
+     "combined_pct": 107.0
+    },
+    {
+     "year": 2,
+     "claims": 93.2,
+     "loss_ratio_pct": 84.7,
+     "combined_pct": 114.7
+    }
+   ]
+  },
+  "partner": {
+   "fee": 80,
+   "margin": 90,
+   "retention_pct": 70,
+   "expected_years": 3.33,
+   "margin_stream": 300,
+   "value": 220,
+   "typical_value": 370,
+   "typical_retention_pct": 80,
+   "sales": 1000,
+   "fees_paid": 80000,
+   "value_total": 220000,
+   "typical_total": 370000,
+   "shortfall": 150000
+  },
+  "renewal": {
+   "pif": 1800,
+   "gap": 59,
+   "cap_cost": 106200,
+   "cap_cost_pct": 2.1
+  }
  }
 }

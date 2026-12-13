@@ -12,6 +12,7 @@
   --tone-expense: #C9B8A6;   /* expenses and commission */
   --tone-profit: #C8F25A;    /* profit, the underwriting result */
   --tone-plan: #FFF4D6;      /* plan, expected, the reference line */
+  --tone-amber: #FFC23D;     /* a highlight; same as the sun tone, so tone "amber" never renders black */
   --tone-noise: rgba(127, 200, 255, 0.18); /* control-limit bands, noise */
 }
 

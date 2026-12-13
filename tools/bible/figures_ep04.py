@@ -5,7 +5,7 @@ young driver before and after two rivals cut 5% (illustrative prices), the elast
 stops from -5% to +5% with the margin on new business at each, simulated monthly quotes for
 seasonality, and the week whose quotes fell 15%.
 """
-from tiny_book_model import EXPENSE_RATIO, book_figures, pct, rnd
+from tiny_book_model import EXPENSE_RATIO, SEGMENTS, book_figures, pct, rnd
 from tiny_book_more import channels
 from tiny_book_scenarios import elasticity, funnel
 
@@ -18,6 +18,8 @@ RANK_BY_DAY = [2, 2, 2, 3, 4, 4, 4]       # simulated: your rank, Monday to Sund
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 MONTHLY_QUOTES = [5800, 5400, 7000, 5600, 5500, 5400, 5300, 5200, 7300, 6000, 5700, 5800]   # simulated
 USUAL_WEEK, THIS_WEEK, MARKET_INDEX = 1400, 1190, 85
+DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+CLICK_SHARE = [35, 25, 17, 12, 7, 4]      # simulated: share of clicks by rank position 1 to 6 (sums to 100)
 
 
 def funnel_figures():
@@ -41,7 +43,23 @@ def comparison_site():
     rank = lambda rows: next(r["rank"] for r in rows if r["name"] == "You")  # noqa: E731
     return {"our_price": OUR_PRICE, "cut_pct": 5, "cutters": list(CUTTERS), "before": b, "after": a,
             "rank_before": rank(b), "rank_after": rank(a), "rank_by_day": RANK_BY_DAY,
-            "gap_to_first": min(p for _, p in after) and OUR_PRICE - min(p for _, p in after)}
+            "days": DAYS, "gap_to_first": OUR_PRICE - min(p for _, p in after),
+            "click_share": CLICK_SHARE, "share_before": CLICK_SHARE[rank(b) - 1],
+            "share_after": CLICK_SHARE[rank(a) - 1], **first_place(a)}
+
+
+def first_place(after):
+    """The highest whole price that puts us first, and what it does to the young-driver margin."""
+    young = SEGMENTS["young"]
+    loss_cost = rnd(young["freq"] * young["sev"], 0)
+    leader = min(r["price"] for r in after if r["name"] != "You")
+    price = leader - 1
+    costs = rnd(price * EXPENSE_RATIO, 0)
+    now_costs = rnd(OUR_PRICE * EXPENSE_RATIO, 0)
+    return {"leader_price": leader, "first_price": price, "first_cut": OUR_PRICE - price,
+            "first_cut_pct": pct((OUR_PRICE - price) / OUR_PRICE), "loss_cost": loss_cost,
+            "margin_now": OUR_PRICE - now_costs - loss_cost, "costs_now": now_costs,
+            "costs_first": costs, "margin_first": price - costs - loss_cost}
 
 
 def slider():
@@ -61,10 +79,29 @@ def slider():
                       "price": price, "after_costs": after_costs, "margin_per_policy": margin,
                       "margin": rnd(sales * margin, 0)})
     by = {s["change_pct"]: s for s in stops}
-    return {"elasticity": e["elasticity"], "base_conversion_pct": base_conv, "quotes": quotes,
+    return {"elasticity": e["elasticity"], "cube_down": rnd(0.95 ** 3, 4), "cube_up": rnd(1.05 ** 3, 4),
+            "base_conversion_pct": base_conv, "quotes": quotes,
             "avg_premium": avg, "loss_cost": loss_cost, "stops": stops,
             "extra_sales_at_cut": by[-5]["sales"] - by[0]["sales"],
             "margin_lost_at_cut": by[0]["margin"] - by[-5]["margin"]}
+
+
+def young_cut():
+    """A 5% cut in the thinnest segment: more sales, each of them losing money."""
+    young = SEGMENTS["young"]
+    loss_cost = rnd(young["freq"] * young["sev"], 0)
+    price = rnd(OUR_PRICE * 0.95, 0)
+    costs = rnd(price * EXPENSE_RATIO, 0)
+    factor = elasticity()["moves"][0]["factor"]
+    now_costs = rnd(OUR_PRICE * EXPENSE_RATIO, 0)
+    margin_now = OUR_PRICE - now_costs - loss_cost
+    margin = price - costs - loss_cost
+    sales_now = 1000
+    sales = rnd(sales_now * factor, 0)
+    return {"price": price, "costs": costs, "loss_cost": loss_cost, "factor": factor, "margin": margin,
+            "margin_now": margin_now, "sales_now": sales_now, "sales": sales,
+            "extra_pct": rnd((factor - 1) * 100, 1), "total_now": sales_now * margin_now,
+            "total": sales * margin}
 
 
 def seasonality():
@@ -74,7 +111,8 @@ def seasonality():
 
 
 def week():
-    return {"usual": USUAL_WEEK, "this_week": THIS_WEEK, "change_pct": pct(THIS_WEEK / USUAL_WEEK - 1),
+    return {"quote_rate_pct": pct(funnel()["quotes"] / (funnel()["quotes"] + DECLINED + REFERRED)),
+            "usual": USUAL_WEEK, "this_week": THIS_WEEK, "change_pct": pct(THIS_WEEK / USUAL_WEEK - 1),
             "market_index": MARKET_INDEX, "market_change_pct": pct(MARKET_INDEX / 100 - 1),
             "rank": RANKING_RANK, "conversion_pct": funnel()["conversion_pct"]}
 
@@ -84,4 +122,4 @@ RANKING_RANK = 2
 
 def extra():
     return {"funnel": funnel_figures(), "channels": channels(), "site": comparison_site(),
-            "slider": slider(), "seasonality": seasonality(), "week": week()}
+            "slider": slider(), "young_cut": young_cut(), "seasonality": seasonality(), "week": week()}

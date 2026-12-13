@@ -1,17 +1,18 @@
-"""glossary_file.py: write src/content/glossary/glossary.js from the episodes that exist.
+"""glossary_file.py: write src/content/glossary/glossary.js from the registered episodes (courseBuiltIds).
 Each built episode's sheet.js exports epNNGlossary; the glossary joins them (episode number
 attached) with the terms assumed from the pricing and reserving courses, sorted by term.
 Run: python3 tools/checks/glossary_file.py"""
-import glob
 import os
+import re
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 OUT = os.path.join(ROOT, "src", "content", "glossary", "glossary.js")
 
 
 def main():
-    eps = sorted(int(os.path.basename(os.path.dirname(p))[2:]) for p in glob.glob(os.path.join(ROOT, "src", "content", "ep[0-9][0-9]", "sheet.js"))
-                 if "Glossary" in open(p, encoding="utf-8").read())
+    built = open(os.path.join(ROOT, "src", "content", "course", "episodes.js"), encoding="utf-8").read()
+    ids = re.search(r"courseBuiltIds = \[(.*?)\]", built).group(1)
+    eps = sorted(int(x) for x in re.findall(r'"ep(\d\d)"', ids))
     imports = "\n".join(f'import {{ ep{n:02d}Glossary }} from "../ep{n:02d}/sheet.js";' for n in eps)
     lists = "\n".join(f"  [{n}, ep{n:02d}Glossary]," for n in eps)
     js = f'''/**

@@ -7,12 +7,15 @@
 import { ep01Glossary } from "../ep01/sheet.js";
 import { ep02Glossary } from "../ep02/sheet.js";
 import { ep03Glossary } from "../ep03/sheet.js";
+import { ep04Glossary } from "../ep04/sheet.js";
 import { ep05Glossary } from "../ep05/sheet.js";
 import { ep06Glossary } from "../ep06/sheet.js";
 import { ep08Glossary } from "../ep08/sheet.js";
 import { ep09Glossary } from "../ep09/sheet.js";
+import { ep10Glossary } from "../ep10/sheet.js";
 import { ep11Glossary } from "../ep11/sheet.js";
 import { ep12Glossary } from "../ep12/sheet.js";
+import { ep13Glossary } from "../ep13/sheet.js";
 import { ep14Glossary } from "../ep14/sheet.js";
 import { ep15Glossary } from "../ep15/sheet.js";
 import { glossaryAssumed } from "./assumed.js";
@@ -24,12 +27,15 @@ const glossaryByEpisode = [
   [1, ep01Glossary],
   [2, ep02Glossary],
   [3, ep03Glossary],
+  [4, ep04Glossary],
   [5, ep05Glossary],
   [6, ep06Glossary],
   [8, ep08Glossary],
   [9, ep09Glossary],
+  [10, ep10Glossary],
   [11, ep11Glossary],
   [12, ep12Glossary],
+  [13, ep13Glossary],
   [14, ep14Glossary],
   [15, ep15Glossary],
 ];

@@ -6,6 +6,9 @@
  */
 
 import { ep01Questions } from "../ep01/questions.js";
+import { ep04Questions } from "../ep04/questions.js";
+import { ep13Questions } from "../ep13/questions.js";
+import { ep10Questions } from "../ep10/questions.js";
 import { ep02Questions } from "../ep02/questions.js";
 import { ep03Questions } from "../ep03/questions.js";
 import { ep05Questions } from "../ep05/questions.js";
@@ -20,6 +23,9 @@ import { ep15Questions } from "../ep15/questions.js";
 /** Question banks by episode number. */
 const courseQuestionBanks = {
   1: ep01Questions,
+  4: ep04Questions,
+  13: ep13Questions,
+  10: ep10Questions,
   2: ep02Questions,
   3: ep03Questions,
   5: ep05Questions,
