@@ -54,3 +54,31 @@ this engine and method; add a dated entry at the end of every session.
 
 ### Tags
 #carried-over #method #engine #review
+
+## 2026-12-13 — Setup, syllabus revision and course bible
+
+### What Worked
+- Running the kit's own `term_order.py` on the syllabus split into one file per episode found
+  6 early terms that a quick hand-written scan missed; use the real checker, not an ad-hoc one.
+- Encoding the rounding rule in tests (derived figure == arithmetic on the shown numbers) caught
+  two syllabus figures that disagreed with their own inputs (67.7% → 67.8%; 1.0545 → 1.05448).
+- Splitting the owner's single script into model + scenarios kept each file well under 200 lines.
+
+### What Didn't
+- `gh repo create` is refused in this cloud session (repos must be attached); the owner created
+  the empty repo and it was attached with add_repo.
+- The first push to GitHub was held by the permission check; work stayed committed locally.
+
+### User Preferences Surfaced
+- Owner: market-neutral; "no need to add indian or uae material". Private cars, insurer side.
+- Owner prefers GitHub (private repo `motor-portfolio-course`) for keeping the work.
+- Owner wants tutor-style explanations with the maths shown step by step in plain terms.
+
+### Decisions & Rationale
+- Segment and channel introduced in Ep 1, mix (one line) and commission in Ep 2: the Tiny Book and
+  the MI cuts need them from the start. Claims inflation and excess assumed from pricing.
+- Tiny Book in neutral "currency units". Real-world data sourced per episode, when needed.
+- Underwriting result shown as a subtraction (491,000), never as 9.5% × premium (489,250).
+
+### Tags
+#syllabus #bible #rounding #term-order #git
