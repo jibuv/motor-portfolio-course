@@ -1,0 +1,332 @@
+{
+ "episode": 1,
+ "title": "The portfolio manager's job",
+ "station": "The Desk",
+ "subtitle": "What you own, what you can pull, who you call, and the Tiny Book you will use all year",
+ "in_this_chapter": [
+  "Owning results, not reporting them",
+  "The Tiny Book: four segments, one year",
+  "Levers, stakeholders, rhythm, appetite"
+ ],
+ "columns": [
+  [
+   {
+    "h": "The one-line idea"
+   },
+   {
+    "p": "A **portfolio manager** owns the results of a **book**: every policy of one kind an insurer holds. Owning means watching the numbers, explaining every movement, choosing what to change and getting it changed by the team that holds each tool. It is **not** a reporting job."
+   },
+   {
+    "p": "Four things are owned at once: **profit**, **growth**, **customers** and **risk** within appetite."
+   },
+   {
+    "h": "The Tiny Book"
+   },
+   {
+    "p": "One small private-car book, used in every episode: **8,500 policies**, **5,150,000** of premium, running costs **30%** of premium. Small enough to check every figure by hand; the arithmetic is the same for 850,000 policies."
+   },
+   {
+    "table": {
+     "header": [
+      "Segment",
+      "Pol.",
+      "Prem.",
+      "Freq.",
+      "Claim",
+      "LR"
+     ],
+     "widths": [
+      0.26,
+      0.14,
+      0.15,
+      0.12,
+      0.16,
+      0.17
+     ],
+     "rows": [
+      [
+       "Young drivers",
+       "1,000",
+       "1,200",
+       "0.20",
+       "4,000",
+       "66.7%"
+      ],
+      [
+       "Mature drivers",
+       "4,000",
+       "450",
+       "0.08",
+       "3,200",
+       "56.9%"
+      ],
+      [
+       "Families",
+       "3,000",
+       "550",
+       "0.10",
+       "3,400",
+       "61.8%"
+      ],
+      [
+       "Prestige cars",
+       "500",
+       "1,000",
+       "0.09",
+       "6,000",
+       "54.0%"
+      ],
+      [
+       "Book",
+       "8,500",
+       "605.88",
+       "0.1018",
+       "",
+       "60.5%"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "A **segment** is a group of policies with similar risks, priced and watched separately. Each keeps its colour all course: young coral, mature teal, families gold, prestige purple."
+   },
+   {
+    "box": "worked",
+    "body": [
+     "**Loss cost** = frequency × average claim. Young drivers: 0.20 × 4,000 = **800** per policy.",
+     "**Loss ratio** = loss cost ÷ premium: 800 ÷ 1,200 = **66.7%**.",
+     "Left of every 100 of premium after claims and the 30 of costs: 100 − 66.7 − 30 = **3.3**, the thinnest margin in the book."
+    ]
+   },
+   {
+    "box": "watch",
+    "title": "WATCH OUT",
+    "body": [
+     "**The highest premium is not the highest margin.** Young drivers pay the most per policy (1,200) but leave only **40,000** in money. Mature drivers pay 450 and leave **236,000**, the most of any segment."
+    ]
+   },
+   {
+    "h": "What each segment leaves"
+   },
+   {
+    "chart": {
+     "id": "ep01-left",
+     "type": "hbar",
+     "title": "Left after claims and 30% costs",
+     "labels": [
+      "Young drivers",
+      "Mature drivers",
+      "Families",
+      "Prestige cars"
+     ],
+     "values": [
+      40000,
+      236000,
+      135000,
+      80000
+     ],
+     "colors": [
+      "young",
+      "mature",
+      "families",
+      "prestige"
+     ],
+     "texts": [
+      "40,000",
+      "236,000",
+      "135,000",
+      "80,000"
+     ]
+    }
+   },
+   {
+    "p": "Premium − costs − claims, segment by segment: young 1,200,000 − 360,000 − 800,000 = 40,000; mature 1,800,000 − 540,000 − 1,024,000 = 236,000; families 1,650,000 − 495,000 − 1,020,000 = 135,000; prestige 500,000 − 150,000 − 270,000 = 80,000. **Book: 5,150,000 − 1,545,000 − 3,114,000 = 491,000.**"
+   }
+  ],
+  [
+   {
+    "h": "Levers, and who holds them"
+   },
+   {
+    "p": "**Levers** are the things you can change to move results. You hold almost none alone:"
+   },
+   {
+    "bullets": [
+     "**Price**, through the pricing team.",
+     "**Acceptance rules**, through underwriting.",
+     "**Product features and discounts**, through product.",
+     "**Channels and marketing**, through distribution.",
+     "**Claims initiatives**, with the claims team.",
+     "**Reinsurance**, with the reinsurance team."
+    ]
+   },
+   {
+    "box": "key",
+    "body": [
+     "Every lever moves more than one thing. A price rise lifts margin but can lose customers; a tighter rule removes risky customers and their premium. Estimate both effects before pulling, then measure what happened."
+    ]
+   },
+   {
+    "h": "Stakeholders"
+   },
+   {
+    "p": "**Stakeholders** are the teams whose work moves the book or who must agree to a change: pricing, reserving, underwriting, claims, finance, distribution, marketing, data and IT, compliance, risk, reinsurance and senior management."
+   },
+   {
+    "bullets": [
+     "**Pricing** builds the prices.",
+     "**Reserving** estimates what this year's claims will finally cost.",
+     "**Finance** keeps the accounts.",
+     "**Compliance and risk** check a change is fair and within limits.",
+     "**Senior management** sets the targets you answer for."
+    ]
+   },
+   {
+    "box": "worked",
+    "title": "WORKED EXAMPLE  a morning on the desk",
+    "body": [
+     "Volumes −40% overnight → **data and IT** (a broken feed or rating error first). A rival's price move → **pricing**. A 2-million injury claim → **claims** (then reserving and reinsurance). A partner wants more per policy sold → **distribution**."
+    ]
+   },
+   {
+    "h": "The rhythm of the job"
+   },
+   {
+    "p": "**Trading** is the day-to-day work of winning and keeping customers at the right price. The **business rhythm** sets what you look at, and when:"
+   },
+   {
+    "table": {
+     "header": [
+      "Cadence",
+      "The question it asks"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "Daily",
+       "Is anything broken?"
+      ],
+      [
+       "Weekly",
+       "Are we trading to plan?"
+      ],
+      [
+       "Monthly",
+       "Are results on course?"
+      ],
+      [
+       "Quarterly",
+       "What do the new estimates say?"
+      ],
+      [
+       "Annually",
+       "Where next, and with what limits?"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Appetite, and what good looks like"
+   },
+   {
+    "p": "**Appetite** says which customers, and how much risk, the book wants. Growth outside it is not success. **Good** = profitable, growing where intended, fair to customers, and **no surprises** for anyone."
+   },
+   {
+    "box": "remember",
+    "body": [
+     "Diagnose first, then act through the right people: you own the results, other teams own the tools. Changing prices yourself, or waiting for the year-end, are both wrong answers."
+    ]
+   },
+   {
+    "box": "try",
+    "body": [
+     "Families: frequency 0.10, average claim 3,400, premium 550, costs 30%. How much of every 100 of premium is left?"
+    ],
+    "answer": "Loss cost 0.10 × 3,400 = 340; loss ratio 340 ÷ 550 = 61.8%; 100 − 61.8 − 30 = **8.2**."
+   }
+  ]
+ ],
+ "key_terms": [
+  [
+   "Portfolio manager",
+   "owns a book's results: profit, growth, customers and risk."
+  ],
+  [
+   "Book",
+   "every policy of one kind an insurer holds."
+  ],
+  [
+   "Segment",
+   "a group of policies with similar risks, priced and watched separately."
+  ],
+  [
+   "Channel",
+   "a route by which customers buy, such as your website or another firm."
+  ],
+  [
+   "Levers",
+   "the things you can change to move results, through the team that holds each."
+  ],
+  [
+   "Appetite",
+   "which customers, and how much risk, the book wants."
+  ]
+ ],
+ "check": [
+  {
+   "q": "Prestige cars: loss ratio 54.0%, costs 30%. Left of every 100?",
+   "options": [
+    "16.0",
+    "46.0",
+    "24.0"
+   ]
+  },
+  {
+   "q": "Overnight volumes fell 40% with no market news. First call?",
+   "options": [
+    "Pricing",
+    "Data and IT",
+    "Marketing"
+   ]
+  },
+  {
+   "q": "Young drivers grew 30% this month. Best first reading?",
+   "options": [
+    "Great news",
+    "Shrink at once",
+    "Check price and appetite first"
+   ]
+  }
+ ],
+ "answers": "1 a (100 − 54.0 − 30), 2 b (a sudden fall is usually a system or rating fault), 3 c (the thinnest segment growing fast needs a diagnosis).",
+ "formulas": [
+  [
+   "Loss cost",
+   "frequency × average claim",
+   "Young: 0.20 × 4,000 = 800"
+  ],
+  [
+   "Loss ratio",
+   "loss cost ÷ premium, or claims ÷ premium",
+   "800 ÷ 1,200 = 66.7%; book 3,114,000 ÷ 5,150,000 = 60.5%"
+  ],
+  [
+   "Left of every 100",
+   "100 − loss ratio − running costs",
+   "Young: 100 − 66.7 − 30 = 3.3"
+  ],
+  [
+   "What a segment leaves",
+   "premium − costs − claims",
+   "Mature: 1,800,000 − 540,000 − 1,024,000 = 236,000"
+  ],
+  [
+   "Book average premium",
+   "total premium ÷ total policies",
+   "5,150,000 ÷ 8,500 = 605.88"
+  ]
+ ]
+}
