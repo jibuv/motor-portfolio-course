@@ -32,7 +32,9 @@ def gather():
     from tiny_book_scenarios import scenarios
     from tiny_book_more import more
     from figures_lab import lab
-    return {"as_of": AS_OF, "tiny_book": tiny_book(), "scenarios": scenarios(), "tiny_more": more(), "lab": lab()}
+    from figures_capstone import capstone
+    return {"as_of": AS_OF, "tiny_book": tiny_book(), "scenarios": scenarios(), "tiny_more": more(),
+            "lab": lab(), "capstone": capstone()}
 
 
 def plugins(figures):
