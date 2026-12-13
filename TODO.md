@@ -1,0 +1,95 @@
+# TODO - Motor Insurance Portfolio Management course
+
+## Goal
+Build the 16-episode, film-style, self-study course "Motor Insurance Portfolio Management" on
+the course kit: every figure from the Tiny Book script, no term before its episode, step mode,
+More info notes, a 15-question quiz and cheat sheet per episode, plus The Index, The Lab, The
+Forum (case bank + capstone) and Results. One offline file: `dist/index.html`.
+
+## Owner decisions (2026-12-13)
+1. **Market:** market-neutral. Owner (2026-12-13): "no need to add indian or uae material".
+   The syllabus's existing dated examples (UK, EU) stay, labelled with market and date.
+2. **Products:** private cars only (no fleet, commercial vehicles, motorcycles or two-wheelers;
+   these are mentioned only as "out of scope" where a learner would wonder).
+3. **Role:** insurer-side portfolio manager.
+4. **Case bank:** real public sources (annual reports, results presentations, regulator
+   publications, industry statistics); the capstone uses simulated data.
+5. **Python:** notebooks optional and light (pandas, matplotlib), not assessed.
+6. **Syllabus:** the owner's 16-episode syllabus is the base, with the term-order fixes below.
+7. **Currency:** the Tiny Book stays in neutral "currency units" (not AED or INR), so it fits
+   any market (approved 2026-12-13).
+
+## Environment lock
+- **Python:** 3 (standard library only); no virtual environment needed or found.
+- **Node:** 22.23 (built-in test runner). Chromium + Playwright for page screenshots.
+- **Entry points:** `python3 build/build.py`, `npm test`, `sh tools/run_python_tests.sh`,
+  `python3 tools/checks/term_order.py`, `node tools/probes/page_shots.cjs`.
+- **Status:** the engine builds and all tests pass (checked 2026-12-13).
+- No new dependencies without the owner's approval.
+
+## Project layout
+As delivered by the kit (see `ENGINE.md`): `src/{domain,application,infrastructure,interfaces,
+schemas,content}`, `tests/` mirroring `src/`, `tools/{bible,checks,probes}`, `design/`,
+`dist/` (generated). Episode content in `src/content/epNN/`; per-episode figures in
+`tools/bible/figures_epNN.py`. Files kept under ~200 lines.
+
+## Tasks
+
+### 0. Keeping the work safe
+- [ ] GitHub repository (owner's choice): set it up, commit and push after each task.
+
+### 1. Decisions and syllabus
+- [ ] Fill `COURSE-DESIGN.md` Part 2 with the decisions above.
+- [ ] Replace the template `SYLLABUS.md` with the owner's syllabus, then apply the fixes:
+  - [ ] Term order: introduce **segment** and **channel** (basic meaning) in Ep 1-2; add a
+        short **mix** introduction in Ep 2 (Ep 6 keeps the depth: price-volume-mix,
+        adverse selection); move **claims inflation** to "assumed from pricing"; reword Ep 1's
+        numbers so **combined ratio** is named in Ep 2; reword **conversion** in Ep 3.
+  - [ ] Spine gaps: add sales (4), growth strategy (6), assumption (12).
+  - [ ] Section 16 open questions marked as answered.
+- [ ] Owner approves the revised syllabus (checkpoint).
+
+### 2. Course bible
+- [ ] Move `tiny_book.py` into `tools/bible/` as modules (book model, scenarios), each <200 lines.
+- [ ] Wire it into `make_figures.py`; generate `bible-figures.json` and `figures.js`.
+- [ ] Reconcile tests (`tests/unit/tools/bible/`): segment sums equal book totals, price walk
+      multiplies exactly, rounding rule (figures shown are computed from the rounded numbers beside them),
+      scenes say which book (before or after the mix shift) they use.
+- [ ] Fill `tools/checks/spine.py` from the revised spine; write the spine table into the bible.
+- [ ] Dated market data file for the syllabus's real-world examples (each fact with source URL
+      and date read; nothing invented; anything unverifiable is dropped).
+- [ ] Bible document: story and map (16 stations), running example, plants and payoffs.
+
+### 3. Look and feel
+- [ ] Visual design plan: a colour world for each of the 16 episodes, the trading-floor calendar map, motion rules.
+- [ ] Engineering brief: shared scene parts for the Tiny Book (segment blocks, funnel, gauges).
+
+### 4. Pilot (checkpoint)
+- [ ] Episode 1 (The Desk) end to end, including the Tiny Book introduction page and the home map.
+- [ ] Screenshots of every page reviewed; owner reviews the look before the rest is built.
+
+### 5. Episodes 2-16, one at a time (each: design → scenes → More info → 15 questions →
+cheat sheet → register → tests, term check, build, page screenshots → status to owner)
+- [ ] Ep 2 The Ledger   - [ ] Ep 3 The Control Room   - [ ] Ep 4 The Funnel
+- [ ] Ep 5 The Price Board   - [ ] Ep 6 The Mixing Room   - [ ] Ep 7 The Claims Floor
+- [ ] Ep 8 The Window   - [ ] Ep 9 The Gate   - [ ] Ep 10 The Partners' Room
+- [ ] Ep 11 The Lever Room   - [ ] Ep 12 The Planning Table   - [ ] Ep 13 The Customer Lounge
+- [ ] Ep 14 The Vault   - [ ] Ep 15 The Committee Room   - [ ] Ep 16 The Horizon
+
+### 6. Beyond the episodes
+- [ ] The Index (glossary from every sheet plus dated extra terms).
+- [ ] The Lab: 4 build-from-scratch exercises, 4 guides (commands checked against official docs).
+- [ ] The Forum: 15-20 real cases, every quote logged with URL and date.
+- [ ] Capstone: a year of simulated Tiny Book trading, released month by month.
+
+### 7. Release
+- [ ] Page-by-page review of the whole course; full checks; `CHANGELOG.md`; `LEARNINGS.md`.
+
+## Notes & Risks
+- **Market facts must be verified:** nothing real-world goes on screen without a dated source;
+  this needs web access from this environment (to be checked in task 2).
+- **Scale:** 16 episodes is large. Episodes are built one at a time; running several agents
+  side by side (PLAYBOOK) only if the owner asks for it.
+- **Temporary container:** everything is pushed to GitHub after each task (task 0).
+- **Rule note:** before this plan, only the kit's own unpack, build, test and figure scripts
+  were run (as its README instructs); nothing else was changed.
