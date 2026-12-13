@@ -64,29 +64,31 @@ schemas,content}`, `tests/` mirroring `src/`, `tools/{bible,checks,probes}`, `de
 - [x] Bible document: story and map (16 stations), running example, plants and payoffs.
 
 ### 3. Look and feel
-- [ ] Visual design plan: a colour world for each of the 16 episodes, the trading-floor calendar map, motion rules.
-- [ ] Engineering brief: shared scene parts for the Tiny Book (segment blocks, funnel, gauges).
+- [x] Visual design plan: a colour world for each of the 16 episodes, the trading-floor calendar map, motion rules.
+- [x] Engineering brief: shared scene parts for the Tiny Book (segment blocks, funnel, gauges).
 
 ### 4. Pilot (checkpoint)
-- [ ] Episode 1 (The Desk) end to end, including the Tiny Book introduction page and the home map.
-- [ ] Screenshots of every page reviewed; owner reviews the look before the rest is built.
+- [x] Episode 1 (The Desk) end to end, including the Tiny Book introduction page and the home map.
+- [x] Screenshots of every page reviewed; owner reviews the look before the rest is built.
 
 ### 5. Episodes 2-16, one at a time (each: design → scenes → More info → 15 questions →
 cheat sheet → register → tests, term check, build, page screenshots → status to owner)
-- [ ] Ep 2 The Ledger   - [ ] Ep 3 The Control Room   - [ ] Ep 4 The Funnel
-- [ ] Ep 5 The Price Board   - [ ] Ep 6 The Mixing Room   - [ ] Ep 7 The Claims Floor
-- [ ] Ep 8 The Window   - [ ] Ep 9 The Gate   - [ ] Ep 10 The Partners' Room
-- [ ] Ep 11 The Lever Room   - [ ] Ep 12 The Planning Table   - [ ] Ep 13 The Customer Lounge
-- [ ] Ep 14 The Vault   - [ ] Ep 15 The Committee Room   - [ ] Ep 16 The Horizon
+- [x] Ep 2 The Ledger   - [x] Ep 3 The Control Room   - [x] Ep 4 The Funnel
+- [x] Ep 5 The Price Board   - [x] Ep 6 The Mixing Room   - [x] Ep 7 The Claims Floor
+- [x] Ep 8 The Window   - [x] Ep 9 The Gate   - [x] Ep 10 The Partners' Room
+- [x] Ep 11 The Lever Room   - [x] Ep 12 The Planning Table   - [x] Ep 13 The Customer Lounge
+- [x] Ep 14 The Vault   - [x] Ep 15 The Committee Room   - [x] Ep 16 The Horizon
 
 ### 6. Beyond the episodes
-- [ ] The Index (glossary from every sheet plus dated extra terms).
-- [ ] The Lab: 4 build-from-scratch exercises, 4 guides (commands checked against official docs).
-- [ ] The Forum: 15-20 real cases, every quote logged with URL and date.
-- [ ] Capstone: a year of simulated Tiny Book trading, released month by month.
+- [x] The Index (glossary from every sheet plus dated extra terms).
+- [x] The Lab: 4 build-from-scratch exercises, 4 guides (commands checked against official docs).
+- [x] The Forum: 15-20 real cases, every quote logged with URL and date.
+- [x] Capstone: a year of simulated Tiny Book trading, released month by month.
 
 ### 7. Release
-- [ ] Page-by-page review of the whole course; full checks; `CHANGELOG.md`; `LEARNINGS.md`.
+- [ ] Page-by-page review of the whole course by eye (automated overlap scan done on every scene; sampled by eye).
+- [x] Full checks; `CHANGELOG.md`; `LEARNINGS.md`.
+- [ ] Push to GitHub when the owner says.
 
 ## Discovered Tasks
 - [x] Term check found 6 more early terms in the syllabus (commission, customer outcomes, excess,

@@ -19,6 +19,7 @@ import { ep12Glossary } from "../ep12/sheet.js";
 import { ep13Glossary } from "../ep13/sheet.js";
 import { ep14Glossary } from "../ep14/sheet.js";
 import { ep15Glossary } from "../ep15/sheet.js";
+import { ep16Glossary } from "../ep16/sheet.js";
 import { glossaryAssumed } from "./assumed.js";
 
 /** When the glossary was last brought up to date. */
@@ -40,6 +41,7 @@ const glossaryByEpisode = [
   [13, ep13Glossary],
   [14, ep14Glossary],
   [15, ep15Glossary],
+  [16, ep16Glossary],
 ];
 
 /** Every entry, sorted by term. */

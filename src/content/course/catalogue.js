@@ -5,6 +5,7 @@
  */
 
 import { ep01Episode } from "../ep01/episode.js";
+import { ep16Episode } from "../ep16/episode.js";
 import { ep07Episode } from "../ep07/episode.js";
 import { ep04Episode } from "../ep04/episode.js";
 import { ep13Episode } from "../ep13/episode.js";
@@ -23,7 +24,7 @@ import { practiceEpisodes } from "../practice/practice.js";
 import { forumCaseFiles, forumCapstone } from "../forum/forum.js";
 
 /** The episodes in course order: register each new one here. */
-export const coursePlayableEpisodes = [ep01Episode, ep02Episode, ep03Episode, ep04Episode, ep05Episode, ep06Episode, ep07Episode, ep08Episode, ep09Episode, ep10Episode, ep11Episode, ep12Episode, ep13Episode, ep14Episode, ep15Episode];
+export const coursePlayableEpisodes = [ep01Episode, ep02Episode, ep03Episode, ep04Episode, ep05Episode, ep06Episode, ep07Episode, ep08Episode, ep09Episode, ep10Episode, ep11Episode, ep12Episode, ep13Episode, ep14Episode, ep15Episode, ep16Episode];
 
 /**
  * Look a playable episode up by its id.

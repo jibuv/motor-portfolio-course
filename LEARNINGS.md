@@ -82,3 +82,33 @@ this engine and method; add a dated entry at the end of every session.
 
 ### Tags
 #syllabus #bible #rounding #term-order #git
+
+## 2026-12-13 — Episodes 2-16, The Lab, The Forum, The Index
+
+### What Worked
+- A written brief (design/AGENT-BRIEF.md) plus Episode 1 as a reference let builders work in parallel
+  on their own files; the integrator registered episodes with tools/checks/register_episode.py.
+- Shared figures defined once (tiny_book_more.py: channels, covers) kept episodes consistent.
+- The overlap scanner (tools/probes/overlap_scan.cjs) checked every page of 180+ scenes cheaply;
+  screenshot grids of four pages at half size made sampling by eye affordable.
+- Running the real term checker, not an ad-hoc scan, caught early terms the hand scan missed.
+
+### What Didn't
+- Five parallel builders hit the account's 5-hour usage limit together; work was saved but paused.
+- Banned words ("lesson", "next scene") slipped into More info; the shared test caught them.
+- `--tone-amber` did not exist (amber text rendered black); now defined in tiny_book.css.
+- A More info given as a bare list of paragraphs renders as one word: use { title, text }.
+- Two "next year's plan" figures disagreed (Episode 12 earned basis vs Lab 4 written basis);
+  Lab 4 is now labelled as the written view with Episode 12's figure beside it.
+
+### User Preferences Surfaced
+- Owner: push to GitHub only when told ("only commit to github after i say"); local commits are fine.
+- Owner: delegate to Sonnet (or Haiku for light work) agents, not the most expensive model.
+- Owner wants plain status updates without starting work when asked for one.
+
+### Decisions & Rationale
+- Long quoted quiz prompts set smaller (engine change) rather than cutting real quotes.
+- Glossary generated from registered episodes only, so half-built episodes never leak in.
+
+### Tags
+#integration #agents #review #engine
