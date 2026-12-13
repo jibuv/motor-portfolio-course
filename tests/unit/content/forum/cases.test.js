@@ -14,7 +14,7 @@ const log = readFileSync(new URL("../../../../design/forum-sources.md", import.m
 
 test("five case files, in order, with their labels and world", () => {
   assert.equal(forumCaseFiles.length, 5);
-  assert.equal(forumCapstone, null);
+  assert.equal(forumCapstone.id, "capstone");
   forumCaseFiles.forEach((file, index) => {
     assert.equal(file.id, `case${index + 1}`);
     assert.equal(file.number, index + 1);

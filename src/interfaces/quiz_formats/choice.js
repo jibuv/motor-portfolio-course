@@ -14,7 +14,7 @@ const quizChoiceX = 260;
 const quizChoiceWidth = 1080;
 const quizChoiceTop = 264;
 /** Where the options start after a prompt of three lines or more. */
-const quizChoiceTopAfterLong = 296;
+const quizChoiceTopAfterLong = 316;
 const quizChoiceHeight = 84;
 const quizChoiceGap = 14;
 const quizChoiceFontSize = 26;

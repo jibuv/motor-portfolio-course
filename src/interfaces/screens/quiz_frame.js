@@ -52,12 +52,27 @@ export function quizFrameRender(options) {
   if (question.source) {
     // A case quotes a real page: name it, and link to it in a new tab.
     const link = svgEl("a", { href: question.source.url, target: "_blank", rel: "noopener", class: "quiz-source" }, frame);
-    svgText(`Source: ${question.source.label} ↗`, { x: 1490, y: 124, "text-anchor": "end" }, link);
+    // Below the Lock in tab, centred, so it never meets the concept line or a long prompt.
+    svgText(`Source: ${question.source.label} ↗`, { x: 800, y: 882, "text-anchor": "middle" }, link);
   }
-  const lines = textWrapLines(question.prompt, 1380,
-    (text) => text.length * quizFrameAdvance * quizFramePromptSize);
+  // A long prompt (a quoted case, say) is set smaller so it still fits in three lines' height.
+  const wrapAt = (size) => textWrapLines(question.prompt, 1380, (text) => text.length * quizFrameAdvance * size);
+  let lines = wrapAt(quizFramePromptSize);
+  let size = quizFramePromptSize;
+  let lead = 46;
+  if (lines.length > 3) {
+    size = 30;
+    lead = 36;
+    lines = wrapAt(size);
+  }
+  if (lines.length > 4) {
+    size = 26;
+    lead = 31;
+    lines = wrapAt(size);
+  }
   lines.forEach((line, lineIndex) => {
-    svgText(line, { class: "quiz-prompt", x: 110, y: 176 + lineIndex * 46 }, frame);
+    const node = svgText(line, { class: "quiz-prompt", x: 110, y: 176 + lineIndex * lead }, frame);
+    if (size !== quizFramePromptSize) node.style.fontSize = `${size}px`;
   });
 
   const group = svgEl("g", { class: "quiz-area" }, frame);

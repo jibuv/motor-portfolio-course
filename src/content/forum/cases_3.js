@@ -5,10 +5,10 @@
  * page's own; rng only shuffles options.
  */
 
-const CURIA = { label: "Court of Justice of the EU, Press release No 12/11, Test-Achats (1 March 2011)", url: "https://curia.europa.eu/jcms/upload/docs/application/pdf/2011-03/cp110012en.pdf" };
-const GIPP = { label: "FCA press release, loyalty penalty measures in home and motor insurance (28 May 2021)", url: "https://www.fca.org.uk/news/press-releases/fca-confirms-measures-protect-customers-loyalty-penalty-home-motor-insurance-markets" };
-const EP252 = { label: "FCA, EP25/2: An evaluation of our GIPP remedies (July 2025)", url: "https://www.fca.org.uk/publication/corporate/ep25-2.pdf" };
-const DUTY = { label: "FCA press release, impending Consumer Duty deadline (10 May 2023)", url: "https://www.fca.org.uk/news/press-releases/fca-warns-impending-consumer-duty-deadline" };
+const case3SrcCuria = { label: "Court of Justice of the EU, Press release No 12/11, Test-Achats (1 March 2011)", url: "https://curia.europa.eu/jcms/upload/docs/application/pdf/2011-03/cp110012en.pdf" };
+const case3SrcGipp = { label: "FCA press release, loyalty penalty measures in home and motor insurance (28 May 2021)", url: "https://www.fca.org.uk/news/press-releases/fca-confirms-measures-protect-customers-loyalty-penalty-home-motor-insurance-markets" };
+const case3SrcEp252 = { label: "FCA, EP25/2: An evaluation of our GIPP remedies (July 2025)", url: "https://www.fca.org.uk/publication/corporate/ep25-2.pdf" };
+const case3SrcDuty = { label: "FCA press release, impending Consumer Duty deadline (10 May 2023)", url: "https://www.fca.org.uk/news/press-releases/fca-warns-impending-consumer-duty-deadline" };
 
 /** A choice question with shuffled options. */
 function c3Choice(rng, q, options, answer) {
@@ -16,7 +16,7 @@ function c3Choice(rng, q, options, answer) {
 }
 /** Case 17: what Test-Achats forbids. */
 export function case5Q1(rng) {
-  return c3Choice(rng, { id: "case5-q1", concept: "Gender and insurance pricing in the EU", fromEpisode: 15, source: CURIA,
+  return c3Choice(rng, { id: "case5-q1", concept: "Gender and insurance pricing in the EU", fromEpisode: 15, source: case3SrcCuria,
     prompt: "The EU Court of Justice: “Taking the gender of the insured individual into account as a risk factor in insurance contracts constitutes discrimination”, and the exemption “is invalid with effect from 21 December 2012.” What changed for an EU motor book?",
     explain: "From 21 December 2012, sex could no longer be used to make one person's premium differ from another's. Premiums still differ by the other risk factors; the rule is unisex premiums and benefits, not one price for all." },
   [["unisex", "From 21 December 2012, premiums may not differ because of the customer's sex", "Right: the ruling ends sex as a pricing factor."],
@@ -25,7 +25,7 @@ export function case5Q1(rng) {
 }
 /** Case 17: what to watch after a factor is removed. */
 export function case5Q2(rng) {
-  return c3Choice(rng, { id: "case5-q2", concept: "Removing a factor moves the mix", fromEpisode: 6, source: CURIA,
+  return c3Choice(rng, { id: "case5-q2", concept: "Removing a factor moves the mix", fromEpisode: 6, source: case3SrcCuria,
     prompt: "After 21 December 2012 an insurer may no longer price by sex, so prices move towards an average for groups that differed. Under “the rule of unisex premiums and benefits”, what should the portfolio manager watch most closely?",
     explain: "Moving to a shared price makes the cheaper-risk group dearer and the dearer-risk group cheaper. Customers respond, so the book's mix can drift towards the group whose price fell. Watch the mix, conversion and loss ratio by group, and price on lawful factors." },
   [["mix", "Shifts in the mix of new business and loss ratio, as customers respond to the new prices", "Right: a price move towards the average invites mix shift."],
@@ -34,7 +34,7 @@ export function case5Q2(rng) {
 }
 /** Case 18: what the ban does to the new-business model. */
 export function case5Q3(rng) {
-  return c3Choice(rng, { id: "case5-q3", concept: "Renewal margin can no longer fund cheap new business", fromEpisode: 13, source: GIPP,
+  return c3Choice(rng, { id: "case5-q3", concept: "Renewal margin can no longer fund cheap new business", fromEpisode: 13, source: case3SrcGipp,
     prompt: "The FCA, on its rules for home and motor: “Many firms offer below-cost prices to attract new customers.” Under the new rules: “It is likely that firms will no longer offer unsustainably low-priced deals to some customers.” Why?",
     explain: "Below-cost new business was paid for by raising prices on renewals year after year. Once a renewal price may not exceed the new-customer price, the later margin cannot be taken, so each customer's lifetime value must come from a price that covers the risk from the first year." },
   [["ltv", "Losses on new customers can no longer be recouped by walking up their renewal prices", "Right: the rule removes the later margin the cheap deal relied on."],
@@ -43,7 +43,7 @@ export function case5Q3(rng) {
 }
 /** Case 18: the new price gap. */
 export function case5Q4() {
-  return { id: "case5-q4", concept: "Price gap between new and renewing customers", fromEpisode: 15, format: "numeric", source: EP252, unit: "£", tolerance: 0.01,
+  return { id: "case5-q4", concept: "Price gap between new and renewing customers", fromEpisode: 15, format: "numeric", source: case3SrcEp252, unit: "£", tolerance: 0.01,
     prompt: "The FCA's evaluation of its rules (in force from 1 January 2022): “Insurers were required to offer renewing customers a price no higher than what they would pay as a new customer.” And: “Before our reforms, new customers were paying an average of £20.76 more than existing customers.” Then new customers' price “rose by £111.14”, existing customers' “by only £22.71”. What is the new gap (£)?",
     picture: { kind: "table", title: "FCA, motor, average price", header: ["", "Before", "After"], rows: [["New customer", "£458.24", "£569.38"], ["Existing customer", "£437.48", "£460.19"]] },
     answer: 109.19,
@@ -51,7 +51,7 @@ export function case5Q4() {
 }
 /** Case 18: why a bigger gap counts as success. */
 export function case5Q5(rng) {
-  return c3Choice(rng, { id: "case5-q5", concept: "Fair pricing follows risk, not tenure", fromEpisode: 15, source: EP252,
+  return c3Choice(rng, { id: "case5-q5", concept: "Fair pricing follows risk, not tenure", fromEpisode: 15, source: case3SrcEp252,
     prompt: "The FCA judged the wider gap a good outcome: “In the motor market, renewing customers pose significantly lower risks on average compared to new customers.” Why?",
     explain: "Before the rules, loyal customers paid about the same as new ones despite lower risk: price walking. After them, new customers pay more, matching their higher risk, and renewing customers are no longer overcharged. Fair means priced on risk, not on how likely someone is to stay." },
   [["risk", "Renewing customers are lower risk, so paying less than new customers matches risk", "Right: the old near-equal prices hid an overcharge on loyal customers."],
@@ -60,7 +60,7 @@ export function case5Q5(rng) {
 }
 /** Case 19: product quality is part of value. */
 export function case5Q6(rng) {
-  return c3Choice(rng, { id: "case5-q6", concept: "Fair value includes what the cover pays", fromEpisode: 15, source: EP252,
+  return c3Choice(rng, { id: "case5-q6", concept: "Fair value includes what the cover pays", fromEpisode: 15, source: case3SrcEp252,
     prompt: "The FCA: “In the motor market, we observe an increase in compulsory excess levels after the GIPP reforms came into force, meaning firms are less willing to pay out for the same premium level.” Under the Consumer Duty, why does this matter to a fair-value assessment?",
     explain: "Value is what the customer gets for the price. A higher compulsory excess at the same premium pays out less, so value falls even though the price did not rise. The FCA notes its analysis is not causal, but the assessment must still look at the product, not only the price." },
   [["value", "Value is cover for price: a higher excess at the same premium is less value", "Right: price held, cover shrank."],
@@ -71,7 +71,7 @@ export function case5Q6(rng) {
 export function case5Q7(rng) {
   const items = [["claims", "Claims paid as a share of premium", true], ["excess", "Excess levels and how they changed", true], ["complaints", "Complaints and declined claims", true],
     ["addons", "Add-on take-up and how often add-ons pay out", true], ["share", "The insurer's share price", false], ["ads", "The number of adverts run", false]];
-  return { id: "case5-q7", concept: "Evidence of fair value", fromEpisode: 13, format: "multiSelect", source: DUTY,
+  return { id: "case5-q7", concept: "Evidence of fair value", fromEpisode: 13, format: "multiSelect", source: case3SrcDuty,
     prompt: "The FCA: “The Duty will mean that consumers should receive communications they can understand, products and services that meet their needs and offer fair value, and they get the customer support they need, when they need it.” Which belong in a motor fair-value assessment? Select all that apply.",
     options: rng.shuffle(items.map(([id, text, yes]) => ({ id, text, why: yes ? "Yes: it shows what customers get for what they pay." : "No: it says nothing about value to customers." }))),
     answer: items.filter((i) => i[2]).map((i) => i[0]),
@@ -79,7 +79,7 @@ export function case5Q7(rng) {
 }
 /** Case 20: before-and-after is not the effect. */
 export function case5Q8(rng) {
-  return c3Choice(rng, { id: "case5-q8", concept: "Measure an action against a counterfactual", fromEpisode: 11, source: EP252,
+  return c3Choice(rng, { id: "case5-q8", concept: "Measure an action against a counterfactual", fromEpisode: 11, source: case3SrcEp252,
     prompt: "Existing motor customers' prices rose £22.71, yet the FCA estimated the rules lowered motor prices: “The average fall in prices for motor customers was calculated at £6.63 per policy.” Its method: “Our causal analysis estimated the impact of our reforms on prices, holding other factors that may influence prices (such as inflation) constant.” Why both?",
     explain: "A before-and-after change mixes the action with everything else that moved, here high inflation. The effect of an action is the difference from what would have happened without it, the counterfactual. Prices rose overall, yet were about £6.63 lower than they would otherwise have been." },
   [["cf", "The effect is measured against what prices would have been without the rules, not against the old prices", "Right: with inflation, a rise can still be a saving."],
@@ -88,7 +88,7 @@ export function case5Q8(rng) {
 }
 /** Case 20: payouts that fall because claims are young. */
 export function case5Q9(rng) {
-  return c3Choice(rng, { id: "case5-q9", concept: "Immature data looks like improvement", fromEpisode: 3, source: EP252,
+  return c3Choice(rng, { id: "case5-q9", concept: "Immature data looks like improvement", fromEpisode: 3, source: case3SrcEp252,
     prompt: "The FCA's data showed motor payouts falling after 2023, and it explained: “we anticipate that several claims from March 2023 onwards will not have been settled and are associated with a value of £0.” A colleague's chart shows motor payouts falling in the latest months. What do you say?",
     explain: "Recent claims are not yet settled, so paid amounts start low and grow. A fall in the latest months is often immaturity, not improvement. Compare periods at the same age (development), or use incurred and reserving's estimates of the final cost." },
   [["young", "The latest claims are not yet settled, so compare at the same age or use estimates of the final cost", "Right: an immature period always looks cheap."],

@@ -13,9 +13,10 @@
 import { forumCaseFile1, forumCaseFile2 } from "./cases_1.js";
 import { forumCaseFile3, forumCaseFile4 } from "./cases_2.js";
 import { forumCaseFile5 } from "./cases_3.js";
+import { forumCapstoneEpisode } from "./capstone.js";
 
 /** The case files, easiest first. */
 export const forumCaseFiles = [forumCaseFile1, forumCaseFile2, forumCaseFile3, forumCaseFile4, forumCaseFile5];
 
-/** The capstone episode, or null until it is built. */
-export const forumCapstone = null;
+/** The capstone episode: a simulated year with the Tiny Book. */
+export const forumCapstone = forumCapstoneEpisode;

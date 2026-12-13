@@ -4,12 +4,12 @@
  * design/forum-sources.md. Figures are the page's own; rng only shuffles options.
  */
 
-const FCAMFR = { label: "FCA, Motor insurance claims analysis, multi-firm review (July 2025)", url: "https://www.fca.org.uk/publication/multi-firm-reviews/motor-insurance-claims-analysis-multi-firm-review-2025.pdf" };
-const MIT = { label: "Department for Transport, Motor Insurance Taskforce: Final Report and Actions (December 2025)", url: "https://assets.publishing.service.gov.uk/media/6954d41b6a4ea67a402a835c/motor-insurance-taskforce-final-report.pdf" };
-const PGR2 = { label: "Progressive, Letter to Shareholders, second quarter 2023", url: "https://s202.q4cdn.com/605347829/files/doc_financials/2023/Q2/q2-23-Progressive.pdf" };
-const PGR3 = { label: "Progressive, Letter to Shareholders, third quarter 2023", url: "https://s202.q4cdn.com/605347829/files/doc_financials/2023/q3/interactive/assets/downloads/Progressive-2023-Q3.pdf" };
-const IAG = { label: "IAG, FY24 Results announcement (21 August 2024)", url: "https://announcements.asx.com.au/asxpdf/20240821/pdf/066tqvnqgt12s5.pdf" };
-const SCAM = { label: "FCA, Insurance and warranty scams (consumer page)", url: "https://www.fca.org.uk/consumers/insurance-warranty-scams" };
+const case2SrcFcamfr = { label: "FCA, Motor insurance claims analysis, multi-firm review (July 2025)", url: "https://www.fca.org.uk/publication/multi-firm-reviews/motor-insurance-claims-analysis-multi-firm-review-2025.pdf" };
+const case2SrcMit = { label: "Department for Transport, Motor Insurance Taskforce: Final Report and Actions (December 2025)", url: "https://assets.publishing.service.gov.uk/media/6954d41b6a4ea67a402a835c/motor-insurance-taskforce-final-report.pdf" };
+const case2SrcPgr2 = { label: "Progressive, Letter to Shareholders, second quarter 2023", url: "https://s202.q4cdn.com/605347829/files/doc_financials/2023/Q2/q2-23-Progressive.pdf" };
+const case2SrcPgr3 = { label: "Progressive, Letter to Shareholders, third quarter 2023", url: "https://s202.q4cdn.com/605347829/files/doc_financials/2023/q3/interactive/assets/downloads/Progressive-2023-Q3.pdf" };
+const case2SrcIag = { label: "IAG, FY24 Results announcement (21 August 2024)", url: "https://announcements.asx.com.au/asxpdf/20240821/pdf/066tqvnqgt12s5.pdf" };
+const case2SrcScam = { label: "FCA, Insurance and warranty scams (consumer page)", url: "https://www.fca.org.uk/consumers/insurance-warranty-scams" };
 
 /** A choice question with shuffled options. */
 function c2Choice(rng, q, options, answer) {
@@ -20,7 +20,7 @@ function c2Choice(rng, q, options, answer) {
 
 /** Case 9: claims cost per policy from frequency and average cost. */
 export function case3Q1() {
-  return { id: "case3-q1", concept: "Claims cost per policy = frequency × average claim", fromEpisode: 7, format: "numeric", source: FCAMFR, unit: "£", tolerance: 1.5,
+  return { id: "case3-q1", concept: "Claims cost per policy = frequency × average claim", fromEpisode: 7, format: "numeric", source: case2SrcFcamfr, unit: "£", tolerance: 1.5,
     prompt: "The FCA: “overall claims frequency dropped from 12.8% in 2019 to 11.9% in 2023 (a 7% reduction).” The average claim cost was £3,293 in 2023. What is the claims cost per policy in 2023 (£, whole pounds)?",
     picture: { kind: "table", title: "FCA sample of 12 firms", header: ["", "2019", "2023"], rows: [["Claims frequency", "12.8%", "11.9%"], ["Average claim cost", "£2,410", "£3,293"], ["Claims cost per policy", "£309", "?"]] },
     answer: 392,
@@ -28,7 +28,7 @@ export function case3Q1() {
 }
 /** Case 9: which side drove it. */
 export function case3Q2(rng) {
-  return c2Choice(rng, { id: "case3-q2", concept: "Frequency or severity?", fromEpisode: 7, source: FCAMFR,
+  return c2Choice(rng, { id: "case3-q2", concept: "Frequency or severity?", fromEpisode: 7, source: case2SrcFcamfr,
     prompt: "The FCA: “the average claim cost increased by 37% over the same period (from £2,410 in 2019 to £3,293 in 2023), resulting in claims cost per policy increasing from £309 in 2019 to £391 in 2023.” What drove the rise?",
     explain: "Frequency fell (12.8% to 11.9%) while severity rose 37%: 0.93 × 1.37 = 1.27, matching £309 to £391 (+27%). The trend is all in the cost of each claim." },
   [["sev", "Severity: each claim cost more, while frequency fell", "Right: −7% frequency and +37% severity give about +27%."],
@@ -37,14 +37,14 @@ export function case3Q2(rng) {
 }
 /** Case 10: bodily injury, fewer but dearer claims. */
 export function case3Q3() {
-  return { id: "case3-q3", concept: "Total cost = count × average", fromEpisode: 7, format: "numeric", source: FCAMFR, unit: "%", tolerance: 0.4,
+  return { id: "case3-q3", concept: "Total cost = count × average", fromEpisode: 7, format: "numeric", source: case2SrcFcamfr, unit: "%", tolerance: 0.4,
     prompt: "On bodily injury the FCA wrote: “a reduction in the number of bodily injury claims being more than offset by a larger rise in the average cost of claims.” Claims fell 41% (291,741 to 172,243) and the average cost rose 81% (£9,295 to £16,803). By how much did total bodily injury cost change (%), to one decimal?",
     answer: 6.8,
     explain: "Multiply the changes: 0.59 × 1.81 = 1.068, a rise of about 6.8% (the FCA's table rounds to 7%, £2.7bn to £2.9bn). Fewer claims, each much dearer." };
 }
 /** Case 10: why recent bodily injury may be understated. */
 export function case3Q4(rng) {
-  return c2Choice(rng, { id: "case3-q4", concept: "Long-tail claims develop late", fromEpisode: 2, source: FCAMFR,
+  return c2Choice(rng, { id: "case3-q4", concept: "Long-tail claims develop late", fromEpisode: 2, source: case2SrcFcamfr,
     prompt: "The FCA warned: “Large bodily injury claims often take much longer to develop and settle, so the costs may be understated for more recent years.” What should a portfolio manager do with the 2023 bodily injury figure?",
     explain: "Recent accident years are immature: large injury claims are reported, reserved and settled over years, so today's figure will likely grow. Use reserving's estimate of the final cost and watch how the year develops." },
   [["ult", "Treat it as immature: use reserving's estimate of the final cost and watch it develop", "Right: recent years of long-tail claims usually grow."],
@@ -53,14 +53,14 @@ export function case3Q4(rng) {
 }
 /** Case 11: theft cost per policy. */
 export function case3Q5() {
-  return { id: "case3-q5", concept: "Change in cost per policy", fromEpisode: 7, format: "numeric", source: FCAMFR, unit: "%", tolerance: 0.5,
+  return { id: "case3-q5", concept: "Change in cost per policy", fromEpisode: 7, format: "numeric", source: case2SrcFcamfr, unit: "%", tolerance: 0.5,
     prompt: "On vehicle theft the FCA wrote: “Together, this amounts to a 70% increase in claim cost per policy from £13.52 to £22.95.” Check it: what is the increase (%), to one decimal?",
     answer: 69.7,
     explain: "22.95 ÷ 13.52 = 1.697, an increase of 69.7%, which the FCA rounds to 70%." };
 }
 /** Case 11: which driver was larger. */
 export function case3Q6(rng) {
-  return c2Choice(rng, { id: "case3-q6", concept: "Splitting a trend into frequency and severity", fromEpisode: 7, source: FCAMFR,
+  return c2Choice(rng, { id: "case3-q6", concept: "Splitting a trend into frequency and severity", fromEpisode: 7, source: case2SrcFcamfr,
     prompt: "The FCA: theft “Average claims costs increased by 49% from £7,013 in 2019 to £10,420 in 2023”, and “theft claims frequency only increased by 14% (or 0.03 percentage points) from 0.19% in 2019 to 0.22%”. Which drove most of the 70%?",
     explain: "1.14 × 1.49 = 1.70: both matter, but severity (+49%, partly dearer vehicles) is the larger part. Frequency is +14% (keyless theft). Levers differ: security rules and loadings for frequency, vehicle values and recoveries for severity." },
   [["sev", "Severity, +49%, the larger part; frequency added 14%", "Right: 1.14 × 1.49 ≈ 1.70."],
@@ -69,14 +69,14 @@ export function case3Q6(rng) {
 }
 /** Case 12: replacement vehicles. */
 export function case3Q7() {
-  return { id: "case3-q7", concept: "Growth of a claims head", fromEpisode: 7, format: "numeric", source: MIT, unit: "%", tolerance: 0.2,
+  return { id: "case3-q7", concept: "Growth of a claims head", fromEpisode: 7, format: "numeric", source: case2SrcMit, unit: "%", tolerance: 0.2,
     prompt: "The Taskforce: “The FCA’s analysis found that the cost of replacement vehicles rose considerably over the period, increasing by almost 50% from £473 million to £699 million”. What is the exact increase (%), to one decimal?",
     answer: 47.8,
     explain: "699 ÷ 473 = 1.478, an increase of 47.8%, “almost 50%”." };
 }
 /** Case 12: the lever. */
 export function case3Q8(rng) {
-  return c2Choice(rng, { id: "case3-q8", concept: "Cycle time drives hire cost", fromEpisode: 7, source: MIT,
+  return c2Choice(rng, { id: "case3-q8", concept: "Cycle time drives hire cost", fromEpisode: 7, source: case2SrcMit,
     prompt: "The report adds that “lead times before work begins have doubled and repair times have increased by 36%, which mean that cars have to be hired for longer to meet consumers’ needs.” Which lever best attacks this cost?",
     explain: "Hire cost is days × daily rate. The days grew because cars waited longer to be repaired, so the biggest lever is cycle time: repair network capacity, parts and the time before work starts. The daily rate matters too, but it is not where most of the growth came from." },
   [["cycle", "Cut cycle time: work with the repair network on lead times and repair days", "Right: the hire days grew because repairs took longer."],
@@ -85,7 +85,7 @@ export function case3Q8(rng) {
 }
 /** Case 12: two figures for one quarter. */
 export function case3Q9(rng) {
-  return c2Choice(rng, { id: "case3-q9", concept: "Reconcile before you report", fromEpisode: 3, source: MIT,
+  return c2Choice(rng, { id: "case3-q9", concept: "Reconcile before you report", fromEpisode: 3, source: case2SrcMit,
     prompt: "One report gives: “The average annual premium paid by motorists fell by £56 between Q3 of 2024 and Q3 of 2025, from £607 to £551.” Later: “The average premium for Q3 2025 was £551, compared to £612 in the same quarter in 2024.” You need the Q3 2024 figure for a paper. What do you do?",
     explain: "The same quarter appears as £607 and £612 (a fall of £56 or £61). Before using either, go to the underlying source (here the ABI tracker), check which basis and release each figure comes from, and cite that one. Do not average or pick the convenient one." },
   [["check", "Check the underlying source and basis, then use and cite one figure", "Right: reconcile first; two numbers for one fact is a warning."],
@@ -97,14 +97,14 @@ export function case3Q9(rng) {
 
 /** Case 13: average premium from premium and policy growth. */
 export function case4Q1() {
-  return { id: "case4-q1", concept: "Premium growth = policy growth × average premium growth", fromEpisode: 4, format: "numeric", source: PGR2, unit: "%", tolerance: 0.2,
+  return { id: "case4-q1", concept: "Premium growth = policy growth × average premium growth", fromEpisode: 4, format: "numeric", source: case2SrcPgr2, unit: "%", tolerance: 0.2,
     prompt: "Progressive, Q2 2023: “For the second quarter, Personal Lines NPW were up 22% over the same period last year, with PIF growth up 13%.” Roughly how much did premium per policy rise (%), to one decimal?",
     answer: 8,
     explain: "1.22 ÷ 1.13 = 1.080, about 8.0% more premium per policy. Rough, since written premium and policies in force are timed differently, but it splits growth into volume (13%) and price and mix (8%)." };
 }
 /** Case 13: growing while short of target. */
 export function case4Q2(rng) {
-  return c2Choice(rng, { id: "case4-q2", concept: "Growth against the profit target", fromEpisode: 1, source: PGR2,
+  return c2Choice(rng, { id: "case4-q2", concept: "Growth against the profit target", fromEpisode: 1, source: case2SrcPgr2,
     prompt: "In the same letter: “Our second quarter Personal Lines CR was 99.5, bringing our YTD CR to a 99.1, which did not meet our stated enterprise goal of a calendar year 96 CR.” Volume was growing fast. What is the sound response?",
     explain: "Growth at 99.1 against a 96 target adds business that does not earn the target margin. Progressive slowed new business and took rate: “we pulled back our media spend in the second quarter, which had about a 2 point favorable impact on our Personal Lines CR for the second quarter.”" },
   [["slow", "Slow growth and take rate until the book is back at its target", "Right: profit first; Progressive cut media spend and raised rates."],
@@ -115,7 +115,7 @@ export function case4Q2(rng) {
 export function case4Q3(rng) {
   const items = [["fewer", "Fewer new customers came in", true], ["stay", "Existing customers stayed longer", true], ["rate", "Premium rose faster than policy count, helped by rate", true],
     ["conv", "Every channel converted better", false], ["accident", "The fall in applications was an accident", false]];
-  return { id: "case4-q3", concept: "Reading the funnel", fromEpisode: 4, format: "multiSelect", source: PGR3,
+  return { id: "case4-q3", concept: "Reading the funnel", fromEpisode: 4, format: "multiSelect", source: case2SrcPgr3,
     prompt: "Progressive, Q3 2023: “We grew premiums despite an intended slowdown in new business applications, which dropped 15% for the quarter”, and “our estimated policy life expectancy (PLE) for our personal auto products increased about 8% in the quarter.” Policies in force grew 11%. Which statements fit? Select all that apply.",
     options: rng.shuffle(items.map(([id, text, yes]) => ({ id, text, why: yes ? "Fits the letter." : id === "conv" ? "Not shown: applications fell, and the letter says both Agency and Direct new applications were down." : "No: the letter calls the slowdown “intended”." }))),
     answer: items.filter((i) => i[2]).map((i) => i[0]),
@@ -123,7 +123,7 @@ export function case4Q3(rng) {
 }
 /** Case 14: mix hides the trend. */
 export function case4Q4(rng) {
-  return c2Choice(rng, { id: "case4-q4", concept: "A mix shift can hide a trend", fromEpisode: 6, source: PGR3,
+  return c2Choice(rng, { id: "case4-q4", concept: "A mix shift can hide a trend", fromEpisode: 6, source: case2SrcPgr3,
     prompt: "On commercial auto: “However, we experienced a more moderate increase in total commercial auto severity due to a shift in our mix of business.” What must you check before calling the claims trend easier?",
     explain: "A total can improve because the book moved towards segments with cheaper claims, while each segment's own trend is unchanged. Compare severity within each segment, like for like, before concluding." },
   [["seg", "Severity within each segment, like for like", "Right: separate the mix effect from the trend."],
@@ -132,7 +132,7 @@ export function case4Q4(rng) {
 }
 /** Case 15: a bank partner channel after big increases. */
 export function case4Q5(rng) {
-  return c2Choice(rng, { id: "case4-q5", concept: "Watching a partner channel", fromEpisode: 10, source: IAG,
+  return c2Choice(rng, { id: "case4-q5", concept: "Watching a partner channel", fromEpisode: 10, source: case2SrcIag,
     prompt: "IAG New Zealand's bank partner channel: “Key personal lines portfolios in this channel saw over 20% average premium increases, with stable renewal rates for home contents but modest declines in home and motor renewals.” What belongs on the partner scorecard next?",
     explain: "After large increases, watch motor renewal rates against plan and the partner's expectations, the profit the increases bought, and customer outcomes (complaints, value). A partner can push back, or move its book, if its customers leave." },
   [["card", "Motor renewal rates against plan, the margin gained, complaints, and the partner's view", "Right: volume, profit, customers and the relationship."],
@@ -141,7 +141,7 @@ export function case4Q5(rng) {
 }
 /** Case 15: reported against underlying. */
 export function case4Q6(rng) {
-  return c2Choice(rng, { id: "case4-q6", concept: "Reserve releases flatter a calendar year", fromEpisode: 2, source: IAG,
+  return c2Choice(rng, { id: "case4-q6", concept: "Reserve releases flatter a calendar year", fromEpisode: 2, source: case2SrcIag,
     prompt: "IAG's intermediated business: “The reported insurance margin was 11.2% (FY23: 7.7%) which included prior year net reserve releases.” Its underlying margin was 9.6%. Which better shows this year's underwriting?",
     explain: "Reserve releases are money set aside for past years' claims and no longer needed: they lift this year's reported result but say nothing about this year's business. The underlying 9.6% is the better guide." },
   [["under", "The underlying 9.6%", "Right: it leaves out the help from past years' reserves."],
@@ -152,7 +152,7 @@ export function case4Q6(rng) {
 export function case4Q7(rng) {
   const items = [["shared", "Many new policies sharing one email, phone or payment card", true], ["young", "A burst of young-driver sales through one route, many cancelled soon after", true],
     ["docs", "Customers calling with documents that do not match your records", true], ["tenure", "Long-standing customers renewing as usual", false], ["rival", "A rival cutting prices", false]];
-  return { id: "case4-q7", concept: "Spotting ghost broking", fromEpisode: 9, format: "multiSelect", source: SCAM,
+  return { id: "case4-q7", concept: "Spotting ghost broking", fromEpisode: 9, format: "multiSelect", source: case2SrcScam,
     prompt: "The FCA: “Ghost brokers are criminals posing as legitimate insurance brokers. They sell fake or invalid insurance policies, often for cars, at seemingly cheap prices.” “These fraudsters often use social media to target young drivers”. Which signs in your own new business would you investigate? Select all that apply.",
     options: rng.shuffle(items.map(([id, text, yes]) => ({ id, text, why: yes ? "Worth investigating: it fits how ghost brokers buy and resell cover." : "Not a sign of ghost broking." }))),
     answer: items.filter((i) => i[2]).map((i) => i[0]),
