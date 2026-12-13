@@ -60,11 +60,11 @@ function columns(e) {
 function keyTerms(e) {
   const half = PAGE_W / 2;
   const line = { style: BorderStyle.SINGLE, size: 4, color: C.rule };
-  const rows = [new TableRow({ children: [cell([new Paragraph({ children: [...runs("KEY TERMS", { bold: true, size: 17, color: C.white }), ...runs("   word-for-word from the course", { bold: true, size: 15, color: C.band })] })], { w: PAGE_W, span: 2, fill: C.navy })] })];
+  const rows = [new TableRow({ cantSplit: true, children: [cell([new Paragraph({ keepNext: true, children: [...runs("KEY TERMS", { bold: true, size: 17, color: C.white }), ...runs("   word-for-word from the course", { bold: true, size: 15, color: C.band })] })], { w: PAGE_W, span: 2, fill: C.navy })] })];
   for (let i = 0; i < e.key_terms.length; i += 2) {
-    rows.push(new TableRow({ children: [0, 1].map((k) => {
+    rows.push(new TableRow({ cantSplit: true, children: [0, 1].map((k) => {
       const t = e.key_terms[i + k];
-      return cell([para(t ? `**${t[0]}** ${t[1]}` : "", { size: 17, after: 0 })], { w: half, borders: { top: NONE, left: NONE, right: NONE, bottom: line }, margins: { top: 60, bottom: 60, left: 140, right: 140 } });
+      return cell([para(t ? `**${t[0]}** ${t[1]}` : "", { size: 17, after: 0, keepNext: i === 0 })], { w: half, borders: { top: NONE, left: NONE, right: NONE, bottom: line }, margins: { top: 60, bottom: 60, left: 140, right: 140 } });
     }) }));
   }
   return table([half, half], rows);
@@ -74,9 +74,9 @@ function check(e) {
   const w = Math.floor(PAGE_W / 3);
   const ws = [w, w, PAGE_W - 2 * w];
   return table(ws, [
-    new TableRow({ children: [cell([para("CHECK YOURSELF", { bold: true, size: 17, color: C.white, after: 0 })], { w: PAGE_W, span: 3, fill: C.blue })] }),
-    new TableRow({ children: e.check.map((q, i) => cell([para(`**${i + 1}. ${q.q}**`, { size: 17, after: 60 }),
-      para(q.options.map((o, k) => `${"abc"[k]}) ${o}`).join("   "), { size: 16, color: C.muted, after: 0 })], { w: ws[i], fill: C.tryBlue })) }),
+    new TableRow({ cantSplit: true, children: [cell([para("CHECK YOURSELF", { bold: true, size: 17, color: C.white, after: 0, keepNext: true })], { w: PAGE_W, span: 3, fill: C.blue })] }),
+    new TableRow({ cantSplit: true, children: e.check.map((q, i) => cell([para(`**${i + 1}. ${q.q}**`, { size: 17, after: 60, keepNext: true }),
+      para(q.options.map((o, k) => `${"abc"[k]}) ${o}`).join("   "), { size: 16, color: C.muted, after: 0, keepNext: true })], { w: ws[i], fill: C.tryBlue })) }),
     new TableRow({ children: [cell([para(`Answers: ${e.answers}`, { size: 15, color: C.muted, after: 0 })], { w: PAGE_W, span: 3, fill: C.tryBlue })] }),
   ]);
 }
@@ -86,7 +86,7 @@ function chapter(e) {
   return [
     { type: SectionType.NEXT_PAGE, cols: 1, children: [band(e), para("", { after: 60 })] },
     { type: SectionType.CONTINUOUS, cols: 2, children: columns(e) },
-    { type: SectionType.CONTINUOUS, cols: 1, children: [para("", { after: 60 }), keyTerms(e), para("", { after: 0, size: 6 }), check(e)] },
+    { type: SectionType.CONTINUOUS, cols: 1, children: [para("", { after: 60, keepNext: true }), keyTerms(e), para("", { after: 0, size: 6, keepNext: true }), check(e)] },
   ];
 }
 

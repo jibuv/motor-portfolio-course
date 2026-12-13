@@ -44,7 +44,7 @@ function runs(text, o = {}) {
 }
 
 function para(text, o = {}) {
-  return new Paragraph({ children: runs(text, o), alignment: o.align, spacing: { before: o.before ?? 0, after: o.after ?? 70, line: o.line ?? 264, lineRule: LineRuleType.AUTO }, keepNext: o.keepNext, indent: o.indent });
+  return new Paragraph({ children: runs(text, o), alignment: o.align, keepLines: o.keepLines, spacing: { before: o.before ?? 0, after: o.after ?? 70, line: o.line ?? 264, lineRule: LineRuleType.AUTO }, keepNext: o.keepNext, indent: o.indent });
 }
 
 function heading(text) {
@@ -87,7 +87,7 @@ function smallTable(spec, width) {
   const widths = spec.widths ? spec.widths.map((f) => Math.round(f * width)) : Array(n).fill(Math.floor(width / n));
   widths[n - 1] += width - widths.reduce((a, b) => a + b, 0);
   const line = { style: BorderStyle.SINGLE, size: 4, color: C.rule };
-  const row = (cells, head) => new TableRow({ children: cells.map((t, i) => cell([para(String(t), { size: 17, bold: head, color: head ? C.white : C.ink, after: 0 })],
+  const row = (cells, head) => new TableRow({ tableHeader: head, cantSplit: true, children: cells.map((t, i) => cell([para(String(t), { size: 17, bold: head, color: head ? C.white : C.ink, after: 0, keepNext: head })],
     { w: widths[i], fill: head ? C.navy : undefined, margins: { top: 40, bottom: 40, left: 80, right: 80 }, borders: { top: NONE, left: NONE, right: NONE, bottom: line } })) });
   return [table(widths, [row(spec.header, true), ...spec.rows.map((r) => row(r, false))]), para("", { after: 60 })];
 }

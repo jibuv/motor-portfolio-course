@@ -1,0 +1,132 @@
+{
+ "episode": 14,
+ "title": "Reinsurance, capital and risk appetite",
+ "station": "The Vault",
+ "subtitle": "What protection pays and costs, how much money the book ties up, and the limits it must stay inside",
+ "in_this_chapter": [
+  "Layers, quota share and net cost",
+  "Capital and return on capital",
+  "Testing a proposal against appetite"
+ ],
+ "columns": [
+  [
+   {"h": "The one-line idea"},
+   {"p": "**Reinsurance** is insurance for insurers: another company takes part of the book's claims in return for a premium. Three questions come with it: how large a single loss the book can bear, how much money it must hold back against bad years (**capital**), and which risks it may take at all (**risk appetite**). Manage the **net** result, and test the **bad year**, not only the average one."},
+   {"h": "Why the book needs it"},
+   {"box": "worked", "title": "WORKED EXAMPLE  one claim against the year", "body": [
+    "In October a third-party bodily injury claim is reserved at **2,500,000**: a pedestrian needing care for life. In some markets a court can order regular payments instead of a lump sum (a **periodic payment order**): 1,000,000 + 50,000 × 30 years = 1,000,000 + 1,500,000 = **2,500,000**.",
+    "The Tiny Book's result is 5,150,000 − 1,545,000 − 3,114,000 = **491,000**. The claim is 2,500,000 ÷ 491,000, about **five times** the whole year's result."
+   ]},
+   {"h": "Excess of loss: retention and layers"},
+   {"p": "**Excess of loss** pays the part of each claim above a threshold. The **retention** is what you keep first. A **layer** is written **limit xs retention**: it pays the part of a claim between its bottom and its top. Here the layer is **1m xs 1m**: it pays from 1,000,000 up to 2,000,000."},
+   {"box": "key", "title": "THE RECOVERY RULE", "body": [
+    "Recovery = **min( max( claim − retention, 0 ), limit )**. Below the retention nothing; above the layer's top, the extra **comes back to you**. Each claim is tested on its own: small claims never add up to reach the layer."
+   ]},
+   {"box": "worked", "title": "WORKED EXAMPLE  the 2,500,000 claim", "body": [
+    "First 1,000,000: yours (retention). Next 1,000,000: the layer pays. The last 500,000 is above the layer, so it comes back to you.",
+    "Recovery 1,000,000; your net cost 2,500,000 − 1,000,000 = **1,500,000**.",
+    "Add a second layer, **3m xs 2m**. It pays 2,500,000 − 2,000,000 = 500,000. Total recovery 1,000,000 + 500,000 = 1,500,000; you pay 2,500,000 − 1,500,000 = **1,000,000**, just your retention. Each layer costs premium and catches one slice."
+   ]},
+   {"chart": {"id": "ep14-layers", "type": "hbar", "title": "Who pays the 2,500,000 claim (1m xs 1m)", "labels": ["You: retention", "Layer 1m xs 1m", "Above the layer"], "values": [1000000, 1000000, 500000], "colors": ["gold", "green", "coral"], "texts": ["1,000,000", "1,000,000", "500,000"]}},
+   {"box": "worked", "title": "WORKED EXAMPLE  two more claims, same layer", "body": [
+    "**1,400,000**: 1,400,000 − 1,000,000 = 400,000, below the 1,000,000 limit, so recovery **400,000** and you keep 1,000,000.",
+    "**600,000**: below the retention, so recovery **0** and you keep 600,000.",
+    "Total recovery **400,000**; you keep 1,600,000 of 2,000,000."
+   ]},
+   {"box": "watch", "title": "WATCH OUT", "body": [
+    "The layer does not pay the whole claim, and it does not pay its full limit on every claim. Check each claim against the **retention** first, then the **limit**."
+   ]}
+  ],
+  [
+   {"h": "Quota share: gross to net"},
+   {"p": "**Quota share** is proportional: the reinsurer takes the same share of every policy's premium and every claim, large or small. Here **30%**. You still sell and run every policy, so the reinsurer pays a **commission**, here 30% of the premium it receives."},
+   {"table": {"header": ["Item", "Gross", "Ceded", "Net"], "widths": [0.25, 0.25, 0.25, 0.25], "rows": [
+    ["Premium", "5,150,000", "1,545,000", "3,605,000"],
+    ["Claims", "3,114,000", "934,200", "2,179,800"],
+    ["Costs", "1,545,000", "463,500", "1,081,500"],
+    ["Result", "491,000", "147,300", "343,700"]
+   ]}},
+   {"box": "worked", "title": "WORKED EXAMPLE  taking the book from gross to net", "body": [
+    "Ceded premium: 30% × 5,150,000 = 1,545,000; you keep 3,605,000. Ceded claims: 30% × 3,114,000 = 934,200; you keep 2,179,800.",
+    "Commission: 30% × 1,545,000 = 463,500, so net costs 1,545,000 − 463,500 = **1,081,500**.",
+    "Net result: 3,605,000 − 2,179,800 − 1,081,500 = **343,700**, exactly 70% of the gross 491,000."
+   ]},
+   {"box": "key", "body": [
+    "**Quota share gives away profit along with risk.** Excess of loss pays only the large part of large claims; quota share shares everything."
+   ]},
+   {"h": "What protection costs"},
+   {"p": "Protection is not free. Assume the 1m xs 1m layer costs **103,000** a year: 2% of the 5,150,000 premium. In an average year it is expected to pay back **60,000**. The difference is the **net cost of cover**: the reinsurer's price for taking the swings."},
+   {"chart": {"id": "ep14-cost", "type": "waterfall", "title": "Gross result to net result", "labels": ["Gross", "Layer price", "Expected recoveries", "Net"], "values": [491000, -103000, 60000, 448000], "colors": ["navy", "coral", "green", "blue"], "texts": ["491,000", "-103,000", "+60,000", "448,000"], "zoom": true}},
+   {"box": "worked", "body": [
+    "Net cost = 103,000 − 60,000 = **43,000**, or 0.8% of premium. Net result = 491,000 − 43,000 = **448,000**."
+   ]},
+   {"box": "watch", "title": "WATCH OUT", "body": [
+    "Judging segments on **gross** results only. Large injury claims come mostly from some segments, such as young drivers, so they use more of the cover. **Charge them their share** of its cost to see their true margin."
+   ]},
+   {"h": "Capital and return on capital"},
+   {"p": "**Capital** is money held back to absorb bad years: a run of large claims, a hailstorm, claims inflation. Money locked up as capital cannot be used elsewhere, so its owners expect a return. **Return on capital** = result ÷ capital. The rule here is an illustration: 60 of capital per 100 of premium for young drivers, whose results swing most, and 35 for the rest."}
+  ],
+  [
+   {"table": {"header": ["Segment", "Premium", "Per 100", "Capital"], "widths": [0.3, 0.25, 0.17, 0.28], "rows": [
+    ["Young", "1,200,000", "60", "720,000"],
+    ["Mature", "1,800,000", "35", "630,000"],
+    ["Families", "1,650,000", "35", "577,500"],
+    ["Prestige", "500,000", "35", "175,000"],
+    ["Book", "5,150,000", "", "2,102,500"]
+   ]}},
+   {"box": "worked", "title": "WORKED EXAMPLE  volatile growth lowers the return", "body": [
+    "Return on capital: 491,000 ÷ 2,102,500 = **23.4%**.",
+    "Young drivers grow from 1,000 to 1,500 policies: premium 1,800,000, capital 1,800,000 × 60 ÷ 100 = 1,080,000. Result rises to 511,000 (up 20,000) but capital rises to 2,462,500 (up 360,000).",
+    "New return: 511,000 ÷ 2,462,500 = **20.8%**. More result, lower return."
+   ]},
+   {"chart": {"id": "ep14-roc", "type": "bar", "title": "Return on capital", "labels": ["Before", "After young growth"], "values": [23.4, 20.8], "colors": ["green", "coral"], "texts": ["23.4%", "20.8%"]}},
+   {"h": "The risk appetite statement"},
+   {"p": "A **risk appetite statement** turns how much risk into limits the board agrees. Illustrated limits: **one claim 1,500,000 net**, **one region 25%** of policies, **one weather event 300,000 net**. **Concentration** is too much of the book in one place or kind of risk. **Accumulation** is many claims from one event adding up."},
+   {"box": "worked", "title": "WORKED EXAMPLE  a hailstorm today", "body": [
+    "Region: 2,000 of 8,500 policies = **23.5%**, inside 25%.",
+    "Hail damages 10% of those cars at 2,500: 200 claims × 2,500 = **500,000**, though no claim is large. No claim reaches the 1,000,000 retention, so the per-claim layer pays **nothing**.",
+    "An **event cover** of 250,000 xs 250,000 pays 500,000 − 250,000 = 250,000. You keep 500,000 − 250,000 = **250,000**, inside the 300,000 limit."
+   ]},
+   {"box": "key", "title": "KEY IDEA  growth in the hail region, within appetite?", "body": [
+    "Distribution proposes 1,000 more policies, all in the region. Region: 3,000 ÷ 9,500 = **31.6%**, over 25%. Hail: 300 claims × 2,500 = 750,000; the cover stops at 250,000, so you keep **500,000**, over 300,000.",
+    "**No: two limits broken.** More premium is not the test."
+   ]},
+   {"box": "key", "title": "KEY IDEA  raise the retention to save premium?", "body": [
+    "Offer: 0.5m xs 1.5m at 63,000 instead of 103,000. Saving 40,000, but expected recoveries fall from 60,000 to 30,000, so you keep 30,000 more. Average year: 40,000 − 30,000 = **10,000** better.",
+    "Bad year: the 2,500,000 claim recovers only 500,000 and costs **2,000,000** net, over the 1,500,000 limit, and the year ends 500,000 − 40,000 = **460,000 worse**.",
+    "**Test it on an average year and a bad year.** Keep the 1,000,000 retention."
+   ]},
+   {"box": "remember", "body": [
+    "At the renewal, reinsurers price on what you tell them: large-loss history, exposure by region, the young-driver mix, growth plans and claims inflation. Manage the net result, stay within appetite, keep capital in view."
+   ]},
+   {"box": "try", "body": [
+    "Prestige cars: result 80,000 (500,000 − 150,000 − 270,000), capital 35 per 100 of premium. Return on capital?"
+   ], "answer": "Capital 500,000 × 35 ÷ 100 = 175,000; return 80,000 ÷ 175,000 = **45.7%**."}
+  ]
+ ],
+ "key_terms": [
+  ["Excess of loss", "reinsurance paying the part of a claim (or event) above a threshold, up to a limit."],
+  ["Retention", "the amount of each claim the insurer keeps before reinsurance pays."],
+  ["Quota share", "reinsurance taking a fixed share of every policy's premium and claims."],
+  ["Capital", "money held back to absorb bad years; its owners expect a return."],
+  ["Risk appetite statement", "the board's limits on how much risk the book may carry."],
+  ["Accumulation", "many claims from one event adding up, such as a hailstorm."]
+ ],
+ "check": [
+  {"q": "A 1,400,000 claim hits a 1m xs 1m layer. What does the reinsurer pay?", "options": ["400,000", "1,000,000", "1,400,000"]},
+  {"q": "Quota share of 30% on a gross result of 491,000. Net result?", "options": ["343,700", "147,300", "491,000"]},
+  {"q": "200 hail claims of 2,500 each. What does a per-claim layer starting at 1,000,000 pay?", "options": ["Nothing", "250,000", "500,000"]}
+ ],
+ "answers": "1 a (1,400,000 − 1,000,000), 2 a (70% of 491,000), 3 a (no single claim reaches the retention; only an event cover helps).",
+ "formulas": [
+  ["Layer recovery", "min( max( claim − retention, 0 ), limit )", "2,500,000 through 1m xs 1m: recovery 1,000,000, net 1,500,000"],
+  ["Net cost of a claim", "claim − all recoveries", "2,500,000 − 1,500,000 = 1,000,000 with a second layer"],
+  ["Quota share net result", "gross result × (1 − share)", "491,000 × 70% = 343,700"],
+  ["Commission", "commission % × ceded premium", "30% × 1,545,000 = 463,500"],
+  ["Net cost of cover", "price − expected recoveries", "103,000 − 60,000 = 43,000"],
+  ["Capital", "premium × capital per 100 ÷ 100", "1,200,000 × 60 ÷ 100 = 720,000"],
+  ["Return on capital", "result ÷ capital", "491,000 ÷ 2,102,500 = 23.4%"],
+  ["Region share", "policies in region ÷ policies in book", "3,000 ÷ 9,500 = 31.6% against a 25% limit"],
+  ["Event recovery", "event total − event retention, up to the limit", "500,000 − 250,000 = 250,000"]
+ ]
+}

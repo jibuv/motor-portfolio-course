@@ -1,0 +1,125 @@
+{
+ "episode": 15,
+ "title": "Conduct, regulation and governance",
+ "station": "The Committee Room",
+ "subtitle": "Run the book fairly, with evidence behind every decision and a record that shows it",
+ "in_this_chapter": [
+  "Fair pricing and the renewal rule",
+  "Product governance and complaints",
+  "The committee paper and its challenges"
+ ],
+ "columns": [
+  [
+   {"h": "The one-line idea"},
+   {"p": "A book must be run **fairly**, **within the rules** and with **decisions that can be explained later**. **Conduct risk** is the risk that the way the book is run harms customers. A **committee** means no single person decides what customers pay."},
+   {"bullets": [
+    "**Fair pricing**: differences in price follow risk and cost, not a customer's loyalty, inertia or vulnerability. It does not mean everyone pays the same.",
+    "**Customer outcomes**: what customers actually get from the product, price and service, judged from their side.",
+    "**Vulnerable customer**: someone whose health, life events, money troubles or low confidence make harm more likely, for example a bereaved customer renewing a late partner's policy."
+   ]},
+   {"h": "Price differentials by tenure"},
+   {"p": "A **price differential** is the gap between what two groups pay for the same risk. The **equivalent new-business price** (ENBP) is what a new customer with the same risk would pay through the same channel. Figures are simulated."},
+   {"table": {"header": ["Tenure", "Pol.", "Prem.", "ENBP", "Gap", "Diff."], "widths": [0.27, 0.14, 0.13, 0.14, 0.14, 0.18], "rows": [
+    ["New", "2,100", "570", "570", "0", "0.0%"],
+    ["2 to 3 yrs", "2,400", "595", "578", "17", "2.9%"],
+    ["4 to 6 yrs", "2,200", "620", "585", "35", "6.0%"],
+    ["7 yrs or more", "1,800", "645", "586", "59", "10.1%"]
+   ]}},
+   {"box": "worked", "title": "WORKED EXAMPLE  reading the table", "body": [
+    "The four groups hold 2,100 + 2,400 + 2,200 + 1,800 = **8,500** policies, the whole Tiny Book, bringing in 5,150,000.",
+    "Gap = price − ENBP: 645 − 586 = **59**. Differential = 645 ÷ 586 − 1 = **10.1%**.",
+    "The gap grows with tenure: 17, 35, 59. Customers of seven years or more pay 10.1% more than a new customer with the same risk."
+   ]},
+   {"chart": {"id": "ep15-gap", "type": "bar", "title": "Gap to the new-business price", "labels": ["New", "2-3", "4-6", "7+"], "values": [0, 17, 35, 59], "colors": ["grey", "gold", "gold", "coral"], "texts": ["0", "17", "35", "59"]}},
+   {"box": "watch", "title": "WATCH OUT", "body": [
+    "**Charging loyalty is not a reason.** A differential needs a reason in risk or cost that is real, measured and documented. A gap that exists because loyal customers rarely compare prices is exactly what fair-pricing rules target."
+   ]},
+   {"box": "key", "title": "KEY IDEA  the most this renewal may be", "body": [
+    "A seven-year customer is quoted **645** to renew. Under the UK rule of January 2022, the most it may cost is the ENBP: **586**.",
+    "The quote comes down by 645 − 586 = **59**, which is 9.1% of the quote. The rule compares like with like: same risk, same channel.",
+    "Not 645 (the quote), not 570 (the new-customer average), and not no limit. Where no such rule exists, the same check is still the evidence a committee asks for."
+   ]},
+   {"h": "Rules, three dated examples"},
+   {"table": {"header": ["Where", "Date", "Rule"], "widths": [0.16, 0.24, 0.6], "rows": [
+    ["EU", "Dec 2012", "No price difference between women and men for the same risk"],
+    ["UK", "Jan 2022", "A renewal price may not exceed the ENBP"],
+    ["UK", "Jul 2023", "Consumer Duty: good outcomes, fair value, care for vulnerable customers"]
+   ]}},
+   {"p": "A banned factor must not creep back in through a **proxy**, a variable that mostly tracks it, such as a job title that tracks gender. Pricing teams test for this and the committee asks to see the test."}
+  ],
+  [
+   {"h": "Product governance and fair value"},
+   {"p": "**Product governance** is how a product is designed, approved, sold and reviewed, with an owner and a regular review. It starts with the **target market**: who the product is for, and who it is not for. Sales outside it are a warning."},
+   {"p": "A **fair-value assessment** asks whether what customers pay is reasonable for what they get: claims paid back, cover, service, cancellation terms, costs and commission."},
+   {"box": "worked", "title": "WORKED EXAMPLE  the add-on that pays back little", "body": [
+    "The core cover pays back **60.5** of every 100 of premium in claims.",
+    "The add-on: 2,000 sold at 30 = **60,000** premium; claims paid 7,200; 7,200 ÷ 60,000 = **12.0** per 100.",
+    "A number that low asks why: are customers unaware of the cover, is it hard to claim, or is most of the price commission?"
+   ]},
+   {"h": "Complaints are an early signal"},
+   {"p": "A **complaint** is a customer saying something went wrong. Count them **by theme**, every month, as you count claims. They move before the results do."},
+   {"chart": {"id": "ep15-complaints", "type": "line", "title": "Complaints a month, Jun to Nov", "labels": ["Jun", "Jul", "Aug", "Sep", "Oct", "Nov"], "series": [{"name": "Renewal price", "values": [8, 9, 7, 9, 18, 24], "color": "coral"}, {"name": "Claims handling", "values": [14, 13, 15, 14, 15, 13], "color": "blue"}, {"name": "Everything else", "values": [6, 5, 6, 7, 6, 6], "color": "grey"}]}},
+   {"p": "Renewal-price complaints rose from **8 to 24**, three times as many (24 ÷ 8 = 3.0), while the other themes stayed flat. Something changed in renewal pricing: **read a sample, find the cause, report what you did**."},
+   {"h": "Data use"},
+   {"p": "Use only data collected lawfully and for a purpose customers were told about. No banned factor, and no stand-in that rebuilds one."},
+   {"h": "The pricing committee"},
+   {"p": "The **pricing committee** approves changes to prices and pricing models on the evidence: typically a chair with pricing, actuarial, compliance, risk and finance. It meets on a fixed rhythm and minutes every decision. You present the paper; they challenge. **A good paper answers before it is asked.**"},
+   {"bullets": [
+    "**Sign-off**: a named person's recorded approval of their part.",
+    "**Audit trail**: the record of who decided what, when, on which evidence (paper, data and code versions, sign-offs, minutes).",
+    "**Model risk**: a model can be wrong, out of date or used for something it was not built for. It is managed by independent validation, monitoring against actual claims, a model inventory with owners, and written limits on use."
+   ]}
+  ],
+  [
+   {"h": "The paper and its four challenges"},
+   {"p": "A paper states the **proposal**, its **evidence**, its **impact**, the **fairness checks** and who has **signed off**. This one asks for **+8% rate** next year."},
+   {"box": "worked", "title": "WORKED EXAMPLE  why +8%?", "body": [
+    "Claims inflation runs at 10%, but only 4% of an 8% rate is earned next year.",
+    "Year 1: 60.5% × 1.10 ÷ 1.04 = **64.0%**. Year 2 with no further rate: 60.5% × 1.10² ÷ 1.08 = **67.8%**.",
+    "Gap: 1.10 ÷ 1.08 − 1 = **1.85%** a year uncovered. The evidence supports the rise and shows it is not enough alone: the paper should say what else is planned."
+   ]},
+   {"chart": {"id": "ep15-lr", "type": "bar", "title": "Loss ratio with +8% and 10% inflation", "labels": ["Now", "Year 1", "Year 2"], "values": [60.5, 64.0, 67.8], "colors": ["claims", "claims", "claims"], "texts": ["60.5%", "64.0%", "67.8%"]}},
+   {"box": "worked", "title": "WORKED EXAMPLE  what will it do?", "body": [
+    "If every customer stayed, premium would rise by 5,150,000 × 8% = **412,000**. The impact assessment then counts those expected to leave, and the customers whose price rises by more than a threshold: that is where complaints and lapses come from."
+   ]},
+   {"box": "key", "title": "KEY IDEA  is it fair, and evidenced well enough to approve?", "body": [
+    "Part A: +8% rate for everyone. Part B: a **4% loading** on long-tenure renewals, because they rarely shop around.",
+    "With B these renewals pay 645 × 1.04 = **670.8**. Against 586: gap 670.8 − 586 = **84.8**; 670.8 ÷ 586 − 1 = **14.5%**, up from 10.1%.",
+    "**Approve A, reject B.** Claims inflation evidences A. B's reason is inertia, not risk or cost: it fails fair pricing, and under the UK rule it would breach it outright. Approving both ignores the missing evidence; rejecting both leaves prices below cost, which is not a good outcome either."
+   ]},
+   {"box": "remember", "body": [
+    "**Missing evidence means defer, not approve.** A committee can defer, approve with conditions, or reject, and the minutes say why. Here the conditions are monthly renewal price checks and complaints reported by theme; they come back each quarter."
+   ]},
+   {"box": "watch", "title": "WATCH OUT", "body": [
+    "**Compliance is a design input, not a final stamp.** Optimising a price first and asking compliance to approve it at the end makes a 'no' expensive, so the pressure is to say yes. Build the fairness checks in from the start. Undocumented decisions are the other classic failure: a year later nobody can say why a price was set."
+   ]},
+   {"box": "try", "body": [
+    "A customer of 4 to 6 years is quoted 620; the ENBP is 585. What is the most the renewal may be, and what is the differential?"
+   ], "answer": "At most **585**; the quote is 620 − 585 = 35 too high, a differential of 620 ÷ 585 − 1 = **6.0%**."}
+  ]
+ ],
+ "key_terms": [
+  ["Conduct risk", "the risk that the way the book is run harms customers."],
+  ["Price differential", "the gap between what two groups pay for the same risk."],
+  ["Fair-value assessment", "a check that what customers pay is reasonable for what they get."],
+  ["Pricing committee", "the group that approves price changes on the evidence."],
+  ["Audit trail", "the record of who decided what, when, on which evidence."],
+  ["Model risk", "the risk that a model is wrong, out of date or misused."]
+ ],
+ "check": [
+  {"q": "A renewal is quoted 645; the equivalent new-business price is 586. Most it may be?", "options": ["586", "645", "570"]},
+  {"q": "A paper adds a 4% loading to a 645 renewal. The loaded price?", "options": ["649.00", "670.80", "586.00"]},
+  {"q": "Renewal-price complaints go from 8 to 24 a month, other themes flat. First step?", "options": ["Treat as noise", "Read a sample, find the cause", "Wait for the year-end"]}
+ ],
+ "answers": "1 a (the renewal is capped at the equivalent new-business price), 2 b (645 × 1.04), 3 b (complaints by theme are an early signal; diagnose before acting).",
+ "formulas": [
+  ["Price gap", "price − equivalent new-business price", "645 − 586 = 59"],
+  ["Differential", "price ÷ ENBP − 1", "645 ÷ 586 − 1 = 10.1%"],
+  ["Renewal cap (UK, Jan 2022)", "renewal price ≤ ENBP", "Quote 645 comes down to 586, a cut of 9.1%"],
+  ["Claims paid back per 100", "claims ÷ premium × 100", "7,200 ÷ 60,000 = 12.0, against 60.5 for the core"],
+  ["Loss ratio, next year", "loss ratio × inflation ÷ earned rate factor", "60.5% × 1.10 ÷ 1.04 = 64.0%"],
+  ["Rate gap", "inflation factor ÷ rate factor − 1", "1.10 ÷ 1.08 − 1 = 1.85% a year"],
+  ["Premium impact if all stay", "premium × rate", "5,150,000 × 8% = 412,000"],
+  ["Loading effect", "price × (1 + loading), then compare with ENBP", "645 × 1.04 = 670.8; 670.8 ÷ 586 − 1 = 14.5%"]
+ ]
+}

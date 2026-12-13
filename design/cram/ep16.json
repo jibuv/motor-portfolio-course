@@ -1,0 +1,127 @@
+{
+ "episode": 16,
+ "title": "What is changing, and the classic failures",
+ "station": "The Horizon",
+ "subtitle": "Prepare for structural change, diagnose the ten classic failures, and run the checklist on a rhythm",
+ "in_this_chapter": [
+  "Electric, connected, usage-based, weather",
+  "Ten repair tickets: symptom to cause",
+  "The checklist and your operating rhythm"
+ ],
+ "columns": [
+  [
+   {"h": "The one-line idea"},
+   {"p": "Every structural change lands on numbers you already know: **how often** claims happen, **what each costs**, **who** the customers are and **how they buy**. The classic failures are the same few causes in disguise. Do not wait for certainty, and do not act on everything at once: **act where a cause is measured, watch what sits inside the noise, plan for the structural**."},
+   {"h": "What is changing"},
+   {"bullets": [
+    "**Electric vehicle**: specialist parts and skills, battery damage and cars written off sooner can push the average claim up. Measure them as a separate group, by cover, and watch repair time too.",
+    "**Driver assistance and autonomous features**: assisted braking may prevent some crashes, so frequency may fall, but cameras and radar in bumpers and windscreens cost more to repair and recalibrate. Compare cars with and without, cover by cover, before changing prices.",
+    "**Connected car and telematics**: the car sends data on where, when and how it is driven. Customers must agree to its use and it must be stored safely.",
+    "**Changing ownership**: fleets, platforms and subscriptions hold the policy, and embedded insurance sells cover at checkout. A partner may hold the customer and the data, so the terms decide whether the book earns a margin.",
+    "**Climate volatility**: weather claims swing more from year to year."
+   ]},
+   {"box": "worked", "title": "WORKED EXAMPLE  a storm year", "body": [
+    "In the plan, one storm of **150,000** cuts next year's result from 331,418 to 331,418 − 150,000 = **181,418**."
+   ]},
+   {"h": "Pay-as-you-drive"},
+   {"p": "**Usage-based insurance** prices by how, or how much, a car is used. **Pay-as-you-drive** is the simplest: a fixed part plus a price per kilometre. Illustration for a young driver: **600 + 0.06 per km**."},
+   {"table": {"header": ["Distance", "Price", "Sum"], "widths": [0.34, 0.26, 0.4], "rows": [
+    ["5,000 km", "900", "600 + 300"],
+    ["10,000 km", "1,200", "600 + 600"],
+    ["15,000 km", "1,500", "600 + 900"]
+   ]}},
+   {"box": "watch", "title": "WATCH OUT", "body": [
+    "At a flat 1,200, low-mileage drivers pay too much and may switch. If only the **low-mileage half** switches, the average premium falls from 1,200 to **1,050** (down 12.5%) while claims stay at 800 a policy. The loss ratio rises from 800 ÷ 1,200 = 66.7% to 800 ÷ 1,050 = **76.2%**: the premium drops, the claims do not."
+   ]}
+  ],
+  [
+   {"h": "Ten repair tickets"},
+   {"p": "Each classic failure is a **symptom**; the job is to diagnose the **cause** from the numbers you already hold."},
+   {"box": "key", "title": "1  Growth: policies up, result barely moves", "body": [
+    "500 more young-driver policies bring 600,000 premium (up 11.7%) and the loss ratio rises 60.5% → 61.1%, yet the result is up only **20,000**: 500 × 40 = 20,000.",
+    "On 360,000 more capital that is **5.6%**, against **23.4%** for the book. **Growth bought in the weakest segment.** Growth must earn at least the book's return on capital."
+   ]},
+   {"chart": {"id": "ep16-roc", "type": "hbar", "title": "Return on capital", "labels": ["The book", "The extra growth"], "values": [23.4, 5.6], "colors": ["green", "coral"], "texts": ["23.4%", "5.6%"]}},
+   {"box": "key", "title": "2  Rate behind claims inflation", "body": [
+    "Rate 8% against inflation 10%: 1.10 ÷ 1.08 = 1.0185, a gap of **1.85%** a year. Only 4% of the rate is earned in year 1, so the loss ratio runs 60.5% × 1.10 ÷ 1.04 = **64.0%**, then **67.8%** in year 2.",
+    "Size rate to the claims trend, not a good month."
+   ]},
+   {"box": "key", "title": "3  Mix drift unnoticed", "body": [
+    "No rate change, yet average premium rose from 605.88 to 638.89: a factor of **1.05448**, or +5.45%. It is **mix**, not price. Young drivers grew from 23.3% to 31.3% of premium and the loss ratio rose 60.5% → 61.1%, **0.6 points**."
+   ]},
+   {"box": "key", "title": "4  Acting on noise", "body": [
+    "Young drivers have 83.33 policies a month at frequency 0.20: expected 16.67 claims, standard deviation √16.67 = **4.08**. A month with 25 claims is (25 − 16.67) ÷ 4.08 = **2.04 sd**.",
+    "About 1 month in 30 by chance, so across a year it is common: **34%**. One month outside the band is a prompt to look, not to reprice. **Act when it repeats.**"
+   ]},
+   {"box": "key", "title": "5  Matching a rival into losses", "body": [
+    "A rival cuts young-driver prices 5% and we match: price 1,140; margin 1,140 − 800 − 342 = **−2** a policy. Sales rise 16.6% to 116.6, but total margin falls from 100 × 40 = **4,000** to **−233**. Each extra sale loses, so **holding was right**."
+   ]},
+   {"box": "key", "title": "6  A year flattered by old claims", "body": [
+    "The calendar-year loss ratio is **57.6%**, better than this accident year's **60.5%**, only because 150,000 of earlier claims was released: 2.9 points of premium. The accident-year view is the true picture of this year's business."
+   ]}
+  ],
+  [
+   {"box": "key", "title": "7  Rules out of date", "body": [
+    "A rule loads a risk group by 10% to reach a 70% loss ratio. Claims have risen 10% a year since and nobody reviewed it. Against a price held at 110: claims 77.0 → 84.7 → 93.2, loss ratio **70.0% → 77.0% → 84.7%**."
+   ]},
+   {"box": "key", "title": "8  Partner terms that pay for volume", "body": [
+    "A partner is paid 80 a sale; retention 70% against 80% typical. Value: 90 ÷ 0.30 = 300, less 80 = **220**, not **370**. On 1,000 sales that is 220,000 against 370,000: **150,000** less."
+   ]},
+   {"chart": {"id": "ep16-partner", "type": "hbar", "title": "Value per customer", "labels": ["Typical customer", "This partner"], "values": [370, 220], "colors": ["green", "coral"], "texts": ["370", "220"]}},
+   {"box": "key", "title": "9  Renewal pricing", "body": [
+    "Price complaints rise from 8 to 24 a month while claims complaints stay flat, and customers of 7+ years pay 645 against 586: 10.1% more. Renewals run ahead of new-business prices, which is a conduct risk as well as a margin one.",
+    "UK, January 2022: a renewal may not exceed the new-business price. That takes 59 off each of 1,800 renewals: **106,200**. An extra 4% loading would widen the gap to 14.5%."
+   ]},
+   {"box": "key", "title": "10  Plans built on hope", "body": [
+    "Result 18,450 against plan 34,400, a shortfall of **15,950**. The plan assumed a loss ratio of 62.0%; the actual was 65.5%, and the trend said 64.0%.",
+    "34,400 − 1,600 (volume) − 14,350 (loss ratio) = **18,450**. Nearly all the miss is the assumption."
+   ]},
+   {"chart": {"id": "ep16-plan", "type": "waterfall", "title": "Plan result to actual result", "labels": ["Plan", "Volume", "Loss ratio", "Actual"], "values": [34400, -1600, -14350, 18450], "colors": ["navy", "coral", "coral", "blue"], "texts": ["34,400", "-1,600", "-14,350", "18,450"]}},
+   {"h": "The portfolio checklist"},
+   {"p": "Ten questions asked of every movement **before acting**: Where is the growth coming from? Is rate ahead of the claims trend? Has the mix moved? Is this inside the noise? Is the year flattered by old claims? Does matching pay at break-even? When were rules and loadings reviewed? Do partner terms pay for value? Are renewals fair against new business? Are plan assumptions tested?"},
+   {"table": {"header": ["Act now", "Watch", "Plan ahead"], "widths": [0.34, 0.33, 0.33], "rows": [
+    ["Rate gap 1.85%", "25 claims = 2.04 sd", "Electric vehicle claim costs"],
+    ["Young share 31.3%", "Rival's 5% cut: hold", "Storm year: −150,000"],
+    ["Partner 220 v 370", "Calendar 57.6% v 60.5%", "Pay-as-you-drive mix"]
+   ]}},
+   {"h": "Your operating rhythm"},
+   {"bullets": [
+    "**Weekly**: the trading call.",
+    "**Monthly**: the MI pack, control charts and triggers.",
+    "**Quarterly**: the reforecast, test read-outs and partner scorecards.",
+    "**Yearly**: the plan, the reinsurance renewal, committee papers and this checklist."
+   ]},
+   {"box": "remember", "body": [
+    "Waiting for certainty means every month is another month of loss. Acting on everything means you cannot tell which change worked. Sort what the checklist finds: **act** where the cause is measured and the money matters, **watch** what sits inside the noise bands, **plan** for the structural. Put each question on the rhythm so it is caught early."
+   ]},
+   {"box": "try", "body": [
+    "A partner is paid 80 a sale, margin 90 a year, retention 75%. What is the value per customer, and is it above the typical 370?"
+   ], "answer": "Expected years 1 ÷ 0.25 = 4.00; stream 90 × 4.00 = 360; value 360 − 80 = **280**, below 370."}
+  ]
+ ],
+ "key_terms": [
+  ["Electric vehicle", "a car driven by a battery; repair, battery damage and total losses can lift the average claim."],
+  ["Telematics", "data from the car about where, when and how it is driven."],
+  ["Usage-based insurance", "cover whose price follows how, or how much, the car is used."],
+  ["Climate volatility", "weather claims that swing more from year to year."],
+  ["Operating rhythm", "your own regular calendar of reviews and decisions, from weekly to yearly."],
+  ["Portfolio checklist", "the short list of questions asked of every movement before acting."]
+ ],
+ "check": [
+  {"q": "A month shows 25 claims against 16.67 expected (sd 4.08). Best reading?", "options": ["Reprice now", "2.04 sd: watch for a repeat", "Prior-year release"]},
+  {"q": "Pay-as-you-drive: 600 fixed plus 0.06 a km. Price at 15,000 km?", "options": ["1,200", "1,500", "900"]},
+  {"q": "Average premium up 5.45% with no rate change. Cause?", "options": ["Mix drift", "Rate", "Noise"]}
+ ],
+ "answers": "1 b (a month 2 sd out is a prompt to look; act on a pattern), 2 b (600 + 0.06 × 15,000 = 600 + 900), 3 a (more young drivers lift the average premium and the loss ratio).",
+ "formulas": [
+  ["Rate gap", "inflation factor ÷ rate factor − 1", "1.10 ÷ 1.08 = 1.0185: 1.85% a year"],
+  ["Mix effect on average premium", "after average ÷ before average", "638.89 ÷ 605.88 = 1.05448, +5.45%"],
+  ["Noise", "(claims − expected) ÷ standard deviation", "(25 − 16.67) ÷ 4.08 = 2.04 sd"],
+  ["Return on capital of growth", "extra result ÷ extra capital", "20,000 ÷ 360,000 = 5.6%, against 23.4%"],
+  ["Margin after matching", "price − loss cost − costs", "1,140 − 800 − 342 = −2"],
+  ["Partner value", "margin ÷ (1 − retention) − fee", "90 ÷ 0.30 − 80 = 220, against 370"],
+  ["Pay-as-you-drive", "fixed + price per km × km", "600 + 0.06 × 10,000 = 1,200"],
+  ["Accident-year view", "calendar-year claims + release", "2,964,000 + 150,000 = 3,114,000: 60.5%"],
+  ["Plan miss", "plan − volume effect − loss ratio effect", "34,400 − 1,600 − 14,350 = 18,450"]
+ ]
+}

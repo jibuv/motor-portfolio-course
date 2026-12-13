@@ -87,7 +87,7 @@ function formulaSheet(P, f) {
   const C = P.C;
   const ws = [2300, 4100, 3778];
   const line = { style: BorderStyle.SINGLE, size: 4, color: C.rule };
-  const row = (cells, head) => new TableRow({ cantSplit: true, children: cells.map((t, i) => P.cell([P.para(String(t), { size: 17, bold: head || i === 0, color: head ? C.white : C.ink, after: 0 })],
+  const row = (cells, head) => new TableRow({ cantSplit: true, tableHeader: head, children: cells.map((t, i) => P.cell([P.para(String(t), { size: 17, bold: head || i === 0, color: head ? C.white : C.ink, after: 0, keepNext: head })],
     { w: ws[i], fill: head ? C.navy : undefined, margins: { top: 50, bottom: 50, left: 100, right: 100 }, borders: { top: P.NONE, left: P.NONE, right: P.NONE, bottom: line } })) });
   const out = [new Paragraph({ children: [new PageBreak()] }), banner(P, "Formula sheet", "Every formula from the course, with the course's own numbers"), P.para("", { after: 120 })];
   for (const group of f.groups) {
@@ -96,7 +96,8 @@ function formulaSheet(P, f) {
   }
   out.push(P.para("**The Tiny Book at a glance**", { size: 21, color: C.navy, before: 200, keepNext: true }), ...P.smallTable(f.tiny_book, P.PAGE_W));
   out.push(new Paragraph({ children: [new PageBreak()] }), P.para("**Notes**", { size: 22, color: C.navy }));
-  for (let i = 0; i < 28; i += 1) out.push(new Paragraph({ border: { bottom: { style: BorderStyle.SINGLE, size: 4, color: C.rule, space: 1 } }, spacing: { before: 260, after: 0 }, children: [] }));
+  const ruled = { style: BorderStyle.SINGLE, size: 4, color: C.rule };
+  out.push(P.table([P.PAGE_W], Array.from({ length: 30 }, () => new TableRow({ height: { value: 440, rule: "atLeast" }, children: [P.cell([P.para("", { after: 0 })], { w: P.PAGE_W, borders: { top: P.NONE, left: P.NONE, right: P.NONE, bottom: ruled } })] }))));
   return out;
 }
 
